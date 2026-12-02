@@ -107,8 +107,10 @@
     const ort = m ? `Kl. ${m[1]} ${m[2].toUpperCase()} · ${m[3].replace(/-/g, " ")}` : t;
     return k ? `${ort} · Stunde ${k.stunde ?? m?.[4] ?? ""}: ${k.titel}` : `${ort}${m ? " · " + m[4] : ""}`;
   }
-  const lzText = (t, i) => DB.katalog[t]?.lernziele?.[i] || `Lernziel ${i + 1}`;
-  const fehlerText = (t, id) => DB.katalog[t]?.fehlertypen?.[id] || id;
+  // Brüche und HTML aus Lernziel-/Fehlertexten in reinen Text umwandeln (z. B. Trapezformel)
+  const klartext = s => String(s ?? "").replace(/<span class=['"]bruch['"]><span>(.*?)<\/span><span>(.*?)<\/span><\/span>/g, "($1) / $2").replace(/<[^>]+>/g, "");
+  const lzText = (t, i) => klartext(DB.katalog[t]?.lernziele?.[i]) || `Lernziel ${i + 1}`;
+  const fehlerText = (t, id) => klartext(DB.katalog[t]?.fehlertypen?.[id]) || id;
   const name = k => DB.namen[k] ? `${esc(DB.namen[k])} <span class="klein">(${esc(k)})</span>` : esc(k);
   const datumDE = d => d.split("-").reverse().join(".");
 

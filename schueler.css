@@ -123,3 +123,7 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 2r
 .beispielaufgabe { background: #fff; border: 2px solid #1c7ed6; border-radius: 12px; padding: .5rem .8rem; margin-top: .5rem; }
 .beispielaufgabe strong:first-child { color: #1c7ed6; }
 .beispielaufgabe .schritte { font-family: ui-monospace, "Cascadia Mono", monospace; line-height: 1.6; margin-top: .3rem; }
+
+/* Bruch (z. B. Trapezformel) */
+.bruch { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; margin: 0 .15em; line-height: 1.15; font-size: .95em; }
+.bruch > span:first-child { border-bottom: 1.5px solid currentColor; padding: 0 .2em; }

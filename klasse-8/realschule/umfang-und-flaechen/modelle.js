@@ -105,7 +105,7 @@
       r.ecken = c > 0 ? [A, B, C, D] : [A, B, D];
       r.seiten = c > 0 ? [["a", a], ["b", laenge(B, C)], ["c", c], ["d", laenge(D, A)]] : [["a", a], ["b", laenge(B, D)], ["d", laenge(D, A)]];
       r.hoehe = { von: D, fuss: [v, 0], verlaengern: v < 0 || v > a };
-      r.A = (a + c) / 2 * h; r.formelA = `A = (a + c) : 2 · h = (${z(a)} + ${z(c)}) : 2 · ${z(h)}`;
+      r.A = (a + c) / 2 * h; r.formelA = `A = <span class='bruch'><span>a + c</span><span>2</span></span> · h = <span class='bruch'><span>${z(a)} + ${z(c)}</span><span>2</span></span> · ${z(h)}`;
       r.u = a + c + laenge(B, C) + laenge(D, A);
       r.formelU = `u = a + b + c + d = ${z(a)} + ${z(laenge(B, C), 1)} + ${z(c)} + ${z(laenge(D, A), 1)}`;
       r.trick = { typ: "drehen", kopie: [C, B, [a + c, 0], [a + v + c, h]], ganz: [A, [a + c, 0], [a + c + v, h], D],
