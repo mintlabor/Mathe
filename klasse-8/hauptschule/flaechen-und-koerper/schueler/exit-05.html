@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exit-Ticket: Wo ist die Höhe? – Stunde 5</title>
+<link rel="stylesheet" href="../../../../schueler.css">
+<style>.frage svg { width: min(100%, 380px); height: auto; display: block; margin: .4rem 0; }</style>
+</head>
+<body>
+<header><div class="inner">
+  <div class="pfad"><a href="./">🗺️ Lernlandkarte</a> › <a href="stunde-05.html">Stunde 5</a> › Exit-Ticket</div>
+  <h1>🎫 Exit-Ticket</h1>
+  <p class="untertitel">Stunde 5 · Wo ist die Höhe?</p>
+</div></header>
+<main>
+  <div id="exit"></div>
+</main>
+<script type="application/json" id="exit-daten">
+{
+  "lernziele": [
+    {
+      "text": "Ich kann die Höhe zu einer Grundseite mit dem Geodreieck einzeichnen.",
+      "foerdern": "Zettel Nr. 2–3 + Schülerseite ● Basis",
+      "fordern": "Zettel Nr. 6"
+    },
+    {
+      "text": "Ich kann die Höhe messen und damit den Flächeninhalt berechnen.",
+      "foerdern": "Zettel Nr. 3 + [BUCH: Parallelo 8, S. 128 Nr. __]",
+      "fordern": "Zettel Nr. 5 + [BUCH: Parallelo 8, S. 130 Nr. __]"
+    }
+  ],
+  "fehlertypen": {
+    "seite": "Schräge Seite als Höhe genommen",
+    "massstab": "Maßstab nicht umgerechnet",
+    "halb": "Vergessen, durch 2 zu teilen"
+  },
+  "fragen": [
+    {
+      "lz": 0,
+      "typ": "auswahl",
+      "frage": "Was stimmt über die Höhe h im Dreieck?",
+      "optionen": [
+        "Sie steht senkrecht (90°) auf der Grundseite.",
+        "Sie ist immer die längste Seite.",
+        "Sie ist eine schräge Seite des Dreiecks."
+      ],
+      "loesung": 0,
+      "erklaerung": "Die Höhe steht senkrecht auf g.",
+      "fehler": {
+        "1": "seite",
+        "2": "seite"
+      }
+    },
+    {
+      "lz": 0,
+      "typ": "auswahl",
+      "frage": "Welche Linie ist die Höhe zur Grundseite?<svg class=\"\" viewBox=\"0 0 234 156\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Inter, system-ui, sans-serif\"><rect width=\"234\" height=\"156\" fill=\"#fff\"/><g stroke=\"#d5dbe3\" stroke-width=\"1\"><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"156\"/><line x1=\"26\" y1=\"0\" x2=\"26\" y2=\"156\"/><line x1=\"52\" y1=\"0\" x2=\"52\" y2=\"156\"/><line x1=\"78\" y1=\"0\" x2=\"78\" y2=\"156\"/><line x1=\"104\" y1=\"0\" x2=\"104\" y2=\"156\"/><line x1=\"130\" y1=\"0\" x2=\"130\" y2=\"156\"/><line x1=\"156\" y1=\"0\" x2=\"156\" y2=\"156\"/><line x1=\"182\" y1=\"0\" x2=\"182\" y2=\"156\"/><line x1=\"208\" y1=\"0\" x2=\"208\" y2=\"156\"/><line x1=\"234\" y1=\"0\" x2=\"234\" y2=\"156\"/><line x1=\"0\" y1=\"0\" x2=\"234\" y2=\"0\"/><line x1=\"0\" y1=\"26\" x2=\"234\" y2=\"26\"/><line x1=\"0\" y1=\"52\" x2=\"234\" y2=\"52\"/><line x1=\"0\" y1=\"78\" x2=\"234\" y2=\"78\"/><line x1=\"0\" y1=\"104\" x2=\"234\" y2=\"104\"/><line x1=\"0\" y1=\"130\" x2=\"234\" y2=\"130\"/><line x1=\"0\" y1=\"156\" x2=\"234\" y2=\"156\"/></g><polygon points=\"26,130 208,130 78,26\" fill=\"#eaf3fe\" stroke=\"#1f5fd1\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"78\" y1=\"26\" x2=\"130\" y2=\"130\" stroke=\"#ef7d1a\" stroke-width=\"2.5\" stroke-dasharray=\"7 4\"/><line x1=\"78\" y1=\"26\" x2=\"169\" y2=\"130\" stroke=\"#ef7d1a\" stroke-width=\"2.5\" stroke-dasharray=\"7 4\"/><line x1=\"78\" y1=\"26\" x2=\"78\" y2=\"130\" stroke=\"#ef7d1a\" stroke-width=\"2.5\" stroke-dasharray=\"7 4\"/><text x=\"130\" y=\"148.6\" font-size=\"16\" fill=\"#ef7d1a\" text-anchor=\"middle\" font-weight=\"700\">1</text><text x=\"169\" y=\"148.6\" font-size=\"16\" fill=\"#ef7d1a\" text-anchor=\"middle\" font-weight=\"700\">2</text><text x=\"78\" y=\"148.6\" font-size=\"16\" fill=\"#ef7d1a\" text-anchor=\"middle\" font-weight=\"700\">3</text></svg>",
+      "optionen": [
+        "Linie 1",
+        "Linie 2",
+        "Linie 3"
+      ],
+      "loesung": 2,
+      "erklaerung": "Linie 3 trifft die Grundseite senkrecht.",
+      "fehler": {
+        "0": "seite",
+        "1": "seite"
+      }
+    },
+    {
+      "lz": 1,
+      "typ": "zahl",
+      "frage": "Plan: 1 Kästchen = 10 m. Die Grundseite ist 6 Kästchen lang, die Höhe 3 Kästchen. Wie groß ist das Feld in m²?",
+      "einheit": "m²",
+      "loesung": 900,
+      "erklaerung": "g = 60 m, h = 30 m; A = 60 · 30 : 2 = 900 m²",
+      "fehler": [
+        {
+          "wert": 9,
+          "id": "massstab"
+        },
+        {
+          "wert": 1800,
+          "id": "halb"
+        },
+        {
+          "wert": 90,
+          "id": "massstab"
+        }
+      ]
+    }
+  ],
+  "titel": "Wo ist die Höhe?",
+  "stunde": 5
+}
+</script>
+<script src="../../../../qr.js"></script>
+<script src="../../../../exit-ticket.js"></script>
+</body>
+</html>

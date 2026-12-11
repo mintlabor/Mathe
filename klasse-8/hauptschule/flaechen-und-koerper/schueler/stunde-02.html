@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Üben: Wie viele Hektar? – Stunde 2</title>
+<link rel="stylesheet" href="../../../../schueler.css">
+<style>
+  .zref { display: inline-block; font-size: .8em; font-weight: 700; color: #1b3a8a; background: #eaf3fe; border: 1px solid #b9d5f5; border-radius: 8px; padding: 0 .45em; margin-bottom: .25em; }
+  .bild svg { width: min(100%, 420px); height: auto; display: block; margin: .4rem 0; }
+  .zettel-link { display: inline-block; background: #fff8d6; border: 1.5px solid #e0b000; border-radius: 10px; padding: .35rem .8rem; font-weight: 700; text-decoration: none; color: #4d3d00; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <div class="pfad"><a href="./">🗺️ Lernlandkarte</a> › Stunde 2</div>
+  <h1>Üben: Wie viele Hektar?</h1>
+  <p class="untertitel">Stunde 2 · Flächeneinheiten umrechnen</p>
+</div></header>
+<main>
+  <div class="box">
+    <strong>📚 Wörter für heute:</strong> Flächeneinheit · mm² · cm² · dm² · m² · a (Ar) · ha (Hektar) · km² · Umrechnungszahl 100 · benachbart (direkt daneben)<br>
+    <span class="klein">💬 So kannst du es aufschreiben: „Gegeben ist …, gesucht ist … . Ich rechne …“</span>
+  </div>
+  <p><a class="zettel-link" href="../zettel/stunde-02.pdf" target="_blank">📄 Übungszettel zum Ausdrucken (PDF)</a>
+     <span class="klein">Auf dem Zettel stehen dieselben Aufgaben mit denselben Nummern – mit Platz zum Rechnen, Hilfekarten und Lösungen.</span></p>
+  <div id="ziele"></div>
+
+  <h2>✏️ Aufgaben</h2>
+  <div class="box merkkasten">
+    <h3>📘 Merke</h3>
+    <p>Benachbarte Flächeneinheiten haben die <b>Umrechnungszahl 100</b>. In die kleinere Einheit: <b>· 100</b>. In die größere Einheit: <b>: 100</b>.</p>
+    <div class="formel">mm² ← cm² ← dm² ← m² ← a ← ha ← km²<br><small>jeder Schritt: 100</small></div>
+    <div class="beispielaufgabe">
+      <strong>Beispiel:</strong> 30 000 m² in ha
+      <div class="schritte">30 000 m² : 100 = 300 a<br>300 a : 100 = 3 ha</div>
+    </div>
+  </div>
+  <p class="klein">Rechne jede Aufgabe zuerst im Heft oder auf dem Zettel. Trage dann dein Ergebnis ein und prüfe es. Nur die Zahl eintragen, die Einheit steht schon da.</p>
+  <div id="niveaus"></div>
+  <div id="fortschritt"></div>
+  <div id="aufgaben"></div>
+
+  <h2>📖 Weiterarbeit im Buch</h2>
+  <div class="box buch">
+    <h3>Parallelo 8</h3>
+    <ul><li>● Basis: [BUCH: Parallelo 8, S. 126 Nr. __]</li><li>●● Standard: [BUCH: Parallelo 8, S. 127 Nr. __]</li><li>●●● Profi: [BUCH: Parallelo 8, S. 127 Nr. __]</li></ul>
+    <p class="klein">Fertig mit den Aufgaben oben? Dann rechne im Buch weiter.</p>
+  </div>
+
+  <h2>Wie sicher bist du jetzt?</h2>
+  <div id="ampel"></div>
+  <p><a href="exit-02.html">🎫 Weiter zum Exit-Ticket →</a> · <a href="./">← Lernlandkarte</a></p>
+</main>
+<script>
+// Erzeugt mit _quelle/bauen.py – Aufgaben = Übungszettel stunde-02.pdf (gleiche Nummern)
+window.SEITE = {
+  "speicher": "mathe-k8-hs-fk",
+  "stunde": 2,
+  "lernziele": [
+    "die Flächeneinheiten von mm² bis km² kennen",
+    "Flächen in die benachbarte Einheit umrechnen"
+  ],
+  "ichKann": [
+    "Ich kenne die Flächeneinheiten von mm² bis km².",
+    "Ich kann eine Fläche in die benachbarte Einheit umrechnen."
+  ],
+  "aufgaben": [
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 1 · Fit bleiben</span><br>🔀 Fit bleiben: Ein Rechteck ist 12 m lang und 5 m breit. Berechne den Flächeninhalt. ",
+      "loesung": 60,
+      "tipps": [
+        "A = a · b"
+      ],
+      "erklaerung": "A = 12 m · 5 m = <b>60 m²</b>",
+      "einheit": "m²"
+    },
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 2a · In die kleinere Einheit</span><br>Rechne um: 4 cm² = ? mm²",
+      "loesung": 400,
+      "tipps": [
+        "Schau auf die Einheiten-Reihe (Seite 1).",
+        "Ein Schritt nach <b>rechts</b> (kleinere Einheit): <span class='math'>· 100</span>",
+        "Ein Schritt nach <b>links</b> (größere Einheit): <span class='math'>: 100</span>"
+      ],
+      "erklaerung": "4 · 100 = <b>400 mm²</b>",
+      "einheit": "mm²"
+    },
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 2b · In die kleinere Einheit</span><br>Rechne um: 7 m² = ? dm²",
+      "loesung": 700,
+      "tipps": [
+        "Schau auf die Einheiten-Reihe (Seite 1).",
+        "Ein Schritt nach <b>rechts</b> (kleinere Einheit): <span class='math'>· 100</span>",
+        "Ein Schritt nach <b>links</b> (größere Einheit): <span class='math'>: 100</span>"
+      ],
+      "erklaerung": "7 · 100 = <b>700 dm²</b>",
+      "einheit": "dm²"
+    },
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 2c · In die kleinere Einheit</span><br>Rechne um: 3 ha = ? a",
+      "loesung": 300,
+      "tipps": [
+        "Schau auf die Einheiten-Reihe (Seite 1).",
+        "Ein Schritt nach <b>rechts</b> (kleinere Einheit): <span class='math'>· 100</span>",
+        "Ein Schritt nach <b>links</b> (größere Einheit): <span class='math'>: 100</span>"
+      ],
+      "erklaerung": "3 · 100 = <b>300 a</b>",
+      "einheit": "a"
+    },
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 2d · In die kleinere Einheit</span><br>Rechne um: 2 dm² = ? cm²",
+      "loesung": 200,
+      "tipps": [
+        "Schau auf die Einheiten-Reihe (Seite 1).",
+        "Ein Schritt nach <b>rechts</b> (kleinere Einheit): <span class='math'>· 100</span>",
+        "Ein Schritt nach <b>links</b> (größere Einheit): <span class='math'>: 100</span>"
+      ],
+      "erklaerung": "2 · 100 = <b>200 cm²</b>",
+      "einheit": "cm²"
+    },
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 3a · In die größere Einheit</span><br>Rechne um: 500 mm² = ? cm²",
+      "loesung": 5,
+      "tipps": [
+        "Schau auf die Einheiten-Reihe (Seite 1).",
+        "Ein Schritt nach <b>rechts</b> (kleinere Einheit): <span class='math'>· 100</span>",
+        "Ein Schritt nach <b>links</b> (größere Einheit): <span class='math'>: 100</span>"
+      ],
+      "erklaerung": "500 : 100 = <b>5 cm²</b>",
+      "einheit": "cm²"
+    },
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 3b · In die größere Einheit</span><br>Rechne um: 900 dm² = ? m²",
+      "loesung": 9,
+      "tipps": [
+        "Schau auf die Einheiten-Reihe (Seite 1).",
+        "Ein Schritt nach <b>rechts</b> (kleinere Einheit): <span class='math'>· 100</span>",
+        "Ein Schritt nach <b>links</b> (größere Einheit): <span class='math'>: 100</span>"
+      ],
+      "erklaerung": "900 : 100 = <b>9 m²</b>",
+      "einheit": "m²"
+    },
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 3c · In die größere Einheit</span><br>Rechne um: 600 m² = ? a",
+      "loesung": 6,
+      "tipps": [
+        "Schau auf die Einheiten-Reihe (Seite 1).",
+        "Ein Schritt nach <b>rechts</b> (kleinere Einheit): <span class='math'>· 100</span>",
+        "Ein Schritt nach <b>links</b> (größere Einheit): <span class='math'>: 100</span>"
+      ],
+      "erklaerung": "600 : 100 = <b>6 a</b>",
+      "einheit": "a"
+    },
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 3d · In die größere Einheit</span><br>Rechne um: 800 a = ? ha",
+      "loesung": 8,
+      "tipps": [
+        "Schau auf die Einheiten-Reihe (Seite 1).",
+        "Ein Schritt nach <b>rechts</b> (kleinere Einheit): <span class='math'>· 100</span>",
+        "Ein Schritt nach <b>links</b> (größere Einheit): <span class='math'>: 100</span>"
+      ],
+      "erklaerung": "800 : 100 = <b>8 ha</b>",
+      "einheit": "ha"
+    },
+    {
+      "niveau": 2,
+      "typ": "auswahl",
+      "frage": "<span class=\"zref\">📄 Zettel 4a · Welche Einheit passt?</span><br>Welche Einheit passt zum Display eines Handys?",
+      "loesung": 0,
+      "tipps": [
+        "Stell dir die Fläche vor.",
+        "Passt sie auf deine Hand? → cm²",
+        "Ein Zimmer? → m² · Ein Feld? → ha",
+        "Ein ganzes Land? → km²"
+      ],
+      "erklaerung": "<b>cm²</b> (etwa 100 cm²)",
+      "optionen": [
+        "cm²",
+        "m²",
+        "ha"
+      ]
+    },
+    {
+      "niveau": 2,
+      "typ": "auswahl",
+      "frage": "<span class=\"zref\">📄 Zettel 4b · Welche Einheit passt?</span><br>Welche Einheit passt zum Boden eines Klassenraums?",
+      "loesung": 1,
+      "tipps": [
+        "Stell dir die Fläche vor.",
+        "Passt sie auf deine Hand? → cm²",
+        "Ein Zimmer? → m² · Ein Feld? → ha",
+        "Ein ganzes Land? → km²"
+      ],
+      "erklaerung": "<b>m²</b> (etwa 60 m²)",
+      "optionen": [
+        "mm²",
+        "m²",
+        "km²"
+      ]
+    },
+    {
+      "niveau": 2,
+      "typ": "auswahl",
+      "frage": "<span class=\"zref\">📄 Zettel 4c · Welche Einheit passt?</span><br>Welche Einheit passt zu einem Acker?",
+      "loesung": 2,
+      "tipps": [
+        "Stell dir die Fläche vor.",
+        "Passt sie auf deine Hand? → cm²",
+        "Ein Zimmer? → m² · Ein Feld? → ha",
+        "Ein ganzes Land? → km²"
+      ],
+      "erklaerung": "<b>ha</b>",
+      "optionen": [
+        "cm²",
+        "dm²",
+        "ha"
+      ]
+    },
+    {
+      "niveau": 2,
+      "typ": "auswahl",
+      "frage": "<span class=\"zref\">📄 Zettel 4d · Welche Einheit passt?</span><br>Welche Einheit passt zur Fläche des Landes Niedersachsen?",
+      "loesung": 2,
+      "tipps": [
+        "Stell dir die Fläche vor.",
+        "Passt sie auf deine Hand? → cm²",
+        "Ein Zimmer? → m² · Ein Feld? → ha",
+        "Ein ganzes Land? → km²"
+      ],
+      "erklaerung": "<b>km²</b>",
+      "optionen": [
+        "m²",
+        "a",
+        "km²"
+      ]
+    },
+    {
+      "niveau": 2,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 5a · Mit Komma</span><br>Rechne um: 2,5 m² = ? dm²",
+      "loesung": 250,
+      "tipps": [
+        "Mit Komma geht es genauso.",
+        "<span class='math'>· 100</span>: Komma 2 Stellen nach <b>rechts</b>.",
+        "<span class='math'>: 100</span>: Komma 2 Stellen nach <b>links</b>."
+      ],
+      "erklaerung": "2,5 · 100 = <b>250 dm²</b>",
+      "einheit": "dm²"
+    },
+    {
+      "niveau": 2,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 5b · Mit Komma</span><br>Rechne um: 350 cm² = ? dm²",
+      "loesung": 3.5,
+      "tipps": [
+        "Mit Komma geht es genauso.",
+        "<span class='math'>· 100</span>: Komma 2 Stellen nach <b>rechts</b>.",
+        "<span class='math'>: 100</span>: Komma 2 Stellen nach <b>links</b>."
+      ],
+      "erklaerung": "350 : 100 = <b>3,5 dm²</b>",
+      "einheit": "dm²"
+    },
+    {
+      "niveau": 2,
+      "typ": "auswahl",
+      "frage": "<span class=\"zref\">📄 Zettel 6a · Fehlerdetektiv</span><br>Tom rechnet: <span class='math'>6 m² = 60 dm²</span> <b>a)</b> Was hat Tom falsch gemacht?",
+      "loesung": 0,
+      "tipps": [
+        "Wie viele dm² passen in 1 m²?",
+        "1 m = 10 dm, also 10 Reihen mit je 10 dm².",
+        "Das sind <span class='math'>10 · 10 = ?</span>"
+      ],
+      "erklaerung": "Tom hat mit 10 multipliziert. Bei Flächeneinheiten ist die Umrechnungszahl 100.",
+      "optionen": [
+        "Er hat mit 10 statt mit 100 multipliziert.",
+        "Er hätte durch 100 teilen müssen.",
+        "Alles ist richtig."
+      ]
+    },
+    {
+      "niveau": 2,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 6b · Fehlerdetektiv</span><br>Rechne richtig: 6 m² = ? dm²",
+      "loesung": 600,
+      "tipps": [
+        "Wie viele dm² passen in 1 m²?",
+        "1 m = 10 dm, also 10 Reihen mit je 10 dm².",
+        "Das sind <span class='math'>10 · 10 = ?</span>"
+      ],
+      "erklaerung": "6 · 100 = <b>600 dm²</b>",
+      "einheit": "dm²"
+    },
+    {
+      "niveau": 3,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 7a · Der Acker</span><br>Ein Acker ist rechteckig: 400 m lang und 125 m breit. Saatgut kostet 90 € pro Hektar. <b>a)</b> Berechne den Flächeninhalt in m².",
+      "loesung": 50000,
+      "tipps": [
+        "Erst <span class='math'>A = a · b</span> in m².",
+        "Dann zwei Schritte nach links: m² → a → ha (jedes Mal : 100).",
+        "Zum Schluss: ha · 90 €."
+      ],
+      "erklaerung": "A = 400 m · 125 m = <b>50 000 m²</b>",
+      "einheit": "m²"
+    },
+    {
+      "niveau": 3,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 7b · Der Acker</span><br>Ein Acker ist rechteckig: 400 m lang und 125 m breit. Saatgut kostet 90 € pro Hektar. <b>b)</b> Rechne in ha um.",
+      "loesung": 5,
+      "tipps": [
+        "Erst <span class='math'>A = a · b</span> in m².",
+        "Dann zwei Schritte nach links: m² → a → ha (jedes Mal : 100).",
+        "Zum Schluss: ha · 90 €."
+      ],
+      "erklaerung": "50 000 m² : 100 = 500 a; 500 a : 100 = <b>5 ha</b>",
+      "einheit": "ha"
+    },
+    {
+      "niveau": 3,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 7c · Der Acker</span><br>Ein Acker ist rechteckig: 400 m lang und 125 m breit. Saatgut kostet 90 € pro Hektar. <b>c)</b> Was kostet das Saatgut?",
+      "loesung": 450,
+      "tipps": [
+        "Erst <span class='math'>A = a · b</span> in m².",
+        "Dann zwei Schritte nach links: m² → a → ha (jedes Mal : 100).",
+        "Zum Schluss: ha · 90 €."
+      ],
+      "erklaerung": "5 · 90 € = <b>450 €</b>. Antwort: Das Saatgut kostet 450 €.",
+      "einheit": "€"
+    },
+    {
+      "niveau": 3,
+      "typ": "auswahl",
+      "frage": "<span class=\"zref\">📄 Zettel 8 · Was ist größer?</span><br>Drei Wiesen: <b>4 000 m²</b> · <b>45 a</b> · <b>0,5 ha</b> Welche Wiese ist am größten? Rechne alle in m² um.",
+      "loesung": 2,
+      "tipps": [
+        "Rechne alles in m² um.",
+        "45 a: ein Schritt nach rechts → · 100",
+        "0,5 ha: zwei Schritte nach rechts → · 100 · 100"
+      ],
+      "erklaerung": "45 a = 4 500 m² · 0,5 ha = 50 a = 5 000 m². Am größten: <b>0,5 ha</b>.",
+      "optionen": [
+        "4 000 m²",
+        "45 a",
+        "0,5 ha"
+      ]
+    }
+  ]
+};
+</script>
+<script src="../../../../schueler.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exit-Ticket: Wimpel für das Schulfest – Stunde 7</title>
+<link rel="stylesheet" href="../../../../schueler.css">
+<style>.frage svg { width: min(100%, 380px); height: auto; display: block; margin: .4rem 0; }</style>
+</head>
+<body>
+<header><div class="inner">
+  <div class="pfad"><a href="./">🗺️ Lernlandkarte</a> › <a href="stunde-07.html">Stunde 7</a> › Exit-Ticket</div>
+  <h1>🎫 Exit-Ticket</h1>
+  <p class="untertitel">Stunde 7 · Wimpel für das Schulfest</p>
+</div></header>
+<main>
+  <div id="exit"></div>
+</main>
+<script type="application/json" id="exit-daten">
+{
+  "lernziele": [
+    {
+      "text": "Ich kann Sachaufgaben mit Dreiecken in Schritten lösen.",
+      "foerdern": "Zettel Nr. 4–5 + Schülerseite ● Basis",
+      "fordern": "Zettel Nr. 7 + [BUCH: Parallelo 8, S. 130 Nr. __]"
+    },
+    {
+      "text": "Ich kann aus A und g die Höhe h berechnen.",
+      "foerdern": "Zettel Nr. 2–3",
+      "fordern": "Zettel Nr. 8 + Schülerseite ●●● Profi"
+    }
+  ],
+  "fehlertypen": {
+    "halb": "Vergessen, durch 2 zu teilen",
+    "anzahl": "Nur ein Dreieck berechnet (Anzahl vergessen)",
+    "mal2": "Beim Rückwärtsrechnen das · 2 vergessen"
+  },
+  "fragen": [
+    {
+      "lz": 0,
+      "typ": "zahl",
+      "frage": "Ein Wimpel hat g = 10 cm und h = 20 cm. Wie viel cm² Stoff brauchen 10 Wimpel?",
+      "einheit": "cm²",
+      "loesung": 1000,
+      "erklaerung": "Ein Wimpel: 10 · 20 : 2 = 100 cm²; 10 Wimpel: 1 000 cm²",
+      "fehler": [
+        {
+          "wert": 2000,
+          "id": "halb"
+        },
+        {
+          "wert": 100,
+          "id": "anzahl"
+        },
+        {
+          "wert": 200,
+          "id": "anzahl"
+        }
+      ]
+    },
+    {
+      "lz": 1,
+      "typ": "zahl",
+      "frage": "Ein Dreieck hat A = 28 cm² und g = 7 cm. Berechne h.",
+      "einheit": "cm",
+      "loesung": 8,
+      "erklaerung": "28 · 2 = 56; 56 : 7 = 8 cm",
+      "fehler": [
+        {
+          "wert": 4,
+          "id": "mal2"
+        }
+      ]
+    },
+    {
+      "lz": 1,
+      "typ": "zahl",
+      "frage": "Ein Dreieck hat A = 40 m² und h = 8 m. Berechne g.",
+      "einheit": "m",
+      "loesung": 10,
+      "erklaerung": "40 · 2 = 80; 80 : 8 = 10 m",
+      "fehler": [
+        {
+          "wert": 5,
+          "id": "mal2"
+        }
+      ]
+    }
+  ],
+  "titel": "Wimpel für das Schulfest",
+  "stunde": 7
+}
+</script>
+<script src="../../../../qr.js"></script>
+<script src="../../../../exit-ticket.js"></script>
+</body>
+</html>

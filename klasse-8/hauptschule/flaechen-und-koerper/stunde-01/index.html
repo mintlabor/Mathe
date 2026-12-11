@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stunde 1: Zaun oder Boden? – Flächen- und Körperberechnung</title>
+<link rel="stylesheet" href="../../../../praesentation.css?v=15">
+<style>
+  .exit-qr { display: flex; gap: 1.5rem; align-items: center; }
+  .exit-qr [data-qr] svg { width: 200px; height: 200px; display: block; border-radius: 8px; }
+  .skizze { width: min(100%, 560px); height: auto; max-height: 30vh; display: block; margin: .3rem auto; flex-shrink: 0; }
+  .skizze-gross { width: min(100%, 760px); height: auto; max-height: 42vh; display: block; margin: .3rem auto; }
+  .material-wiederholt .skizze { max-height: 19vh; }
+  ol.aufgaben .klein { font-size: .75em; color: #5b6475; }
+  .platzhalter { background: #fff3bf; border-radius: 4px; padding: 0 .3rem; font-family: ui-monospace, monospace; font-size: .9em; }
+</style>
+</head>
+<!-- Erzeugt mit _quelle/bauen.py aus inhalt_s01.py – Änderungen bitte dort machen. -->
+<body data-problemfrage="Wie viel Zaun und wie viele Säcke Sand brauchen wir für den Hühnerauslauf?"
+      data-phasen='[["Abrufen", 3], ["Problem", 7], ["Erarbeitung", 11], ["Ideen vergleichen", 5], ["Sicherung", 6], ["Übung", 7], ["Reflexion", 6]]'>
+
+<div class="leiste">
+  <div class="pfad"><a href="../../../../">Start</a> › <a href="../../../">Klasse 8</a> › <a href="../../">Hauptschule</a> › <a href="../">Flächen- und Körperberechnung</a> › Stunde 1</div>
+</div>
+
+<aside class="wortspeicher"
+  data-woerter='["Rechteck", "Quadrat", "Länge a", "Breite b", "Umfang u (der Rand)", "Flächeninhalt A (die Fläche innen)", "m und m²"]'
+  data-saetze='["Ich vermute, dass …", "Ich habe so gerechnet: …", "Das sieht man daran, dass …", "Ich stimme zu / nicht zu, weil …"]'></aside>
+
+<div class="buehne">
+
+  <section class="folie" data-phase="Abrufen" data-sozialform="EA" data-ipad="rot">
+    <div class="kennung">Flächen- und Körperberechnung · Stunde 1 · Warm-up</div>
+    <h2>Was weißt du noch?</h2>
+    <p class="auftrag">Welche Einheit passt zur Größe eines Zimmerbodens?</p>
+    <div data-abstimmung='["m (Meter)", "m² (Quadratmeter)", "kg (Kilogramm)", "€ (Euro)"]' data-loesung="1"></div>
+    <div class="hinweis">Erste Stunde der Einheit: Vorwissen aktivieren. Alle halten gleichzeitig die ABCD-Karte hoch. Begründung per 🎲.</div>
+  </section>
+
+  <section class="folie" data-phase="Problem" data-minuten="2">
+    <div class="kennung">Problem<span class="leitmodell">Leitmodell: Rechteck-Trick</span></div>
+    <h2>Der neue Hühnerauslauf</h2>
+    <div class="problem">
+      <div class="label">Situation</div><br>
+      Auf dem Hof bekommen die Hühner einen neuen Auslauf. Er ist ein Rechteck: 6 m lang und 4 m breit. Rundherum kommt ein Zaun. Auf den Boden kommt Sand. Ein Sack Sand reicht für 2 m².
+    </div>
+    <div class="frage-gross">Wie viel Zaun und wie viele Säcke Sand brauchen wir für den Hühnerauslauf?</div>
+    <svg class="skizze" viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" font-family="Inter, system-ui, sans-serif"><rect width="320" height="240" fill="#fff"/><g stroke="#d5dbe3" stroke-width="1"><line x1="0" y1="0" x2="0" y2="240"/><line x1="40" y1="0" x2="40" y2="240"/><line x1="80" y1="0" x2="80" y2="240"/><line x1="120" y1="0" x2="120" y2="240"/><line x1="160" y1="0" x2="160" y2="240"/><line x1="200" y1="0" x2="200" y2="240"/><line x1="240" y1="0" x2="240" y2="240"/><line x1="280" y1="0" x2="280" y2="240"/><line x1="320" y1="0" x2="320" y2="240"/><line x1="0" y1="0" x2="320" y2="0"/><line x1="0" y1="40" x2="320" y2="40"/><line x1="0" y1="80" x2="320" y2="80"/><line x1="0" y1="120" x2="320" y2="120"/><line x1="0" y1="160" x2="320" y2="160"/><line x1="0" y1="200" x2="320" y2="200"/><line x1="0" y1="240" x2="320" y2="240"/></g><polygon points="40,200 280,200 280,40 40,40" fill="#fff4d6" stroke="#ef7d1a" stroke-width="4" stroke-linejoin="round"/><text x="160" y="227.25" font-size="15" fill="#18222f" text-anchor="middle" font-weight="700">6 m</text><text x="284.8" y="125.25" font-size="15" fill="#18222f" text-anchor="start" font-weight="700">4 m</text><text x="160" y="130.5" font-size="30" fill="#18222f" text-anchor="middle" font-weight="700">🐔</text></svg>
+    <div class="hinweis">Frage vorlesen lassen. Vermutung per Handzeichen an der Tafel festhalten – Auflösung am Ende.</div>
+  </section>
+
+  <section class="folie" data-phase="Problem" data-minuten="2">
+    <div class="kennung">Problem · Was fehlt uns?</div>
+    <h2>Können wir das schon?</h2>
+    <div class="bekannt-gesucht">
+      <div class="bekannt">Länge a = 6 m · Breite b = 4 m<br>1 Sack Sand reicht für 2 m²</div>
+      <div class="gesucht">Länge des Zauns<br>Anzahl der Säcke Sand</div>
+    </div>
+    <div class="luecke schritt">Der Zaun ist der <b>Rand</b>. Der Sand liegt auf der <b>Fläche innen</b>. Das sind zwei verschiedene Rechnungen – welche gehört wozu?</div>
+    <div class="lernziele schritt">
+      <div class="titel">🎯 Heute lernst du …</div>
+      <ul><li>Ich kann Umfang und Flächeninhalt unterscheiden.</li><li>Ich kann Umfang und Flächeninhalt von Rechteck und Quadrat berechnen.</li></ul>
+    </div>
+    <div class="hinweis">„Was fehlt uns noch?“ erst von Schülern formulieren lassen (🎲), dann aufdecken.</div>
+  </section>
+
+  <section class="folie" data-phase="Problem" data-minuten="3" data-sozialform="PA">
+    <div class="kennung">Eigene Lösung</div>
+    <h2>Was meinst du?</h2>
+    <div class="auftrag aufgabe-wiederholt"><strong>Die Aufgabe:</strong> Auf dem Hof bekommen die Hühner einen neuen Auslauf. Er ist ein Rechteck: 6 m lang und 4 m breit. Rundherum kommt ein Zaun. Auf den Boden kommt Sand. Ein Sack Sand reicht für 2 m².<br><strong>Frage:</strong> Wie viel Zaun und wie viele Säcke Sand brauchen wir für den Hühnerauslauf?</div>
+    <div data-denkzeit="60" data-text="Wie lang wird der Zaun? Wie viele Säcke Sand brauchen wir? Schreibe deine Rechnung auf."></div>
+    <div data-methode="tps" data-minuten="1,1,1"></div>
+    <div data-tipps>
+      <div class="tipp">Zeichne den Auslauf auf Karopapier: 1 Kästchen = 1 m.</div>
+      <div class="tipp">Zaun: Fahre einmal um den Rand. Sand: Zähle die Kästchen innen.</div>
+    </div>
+    <div class="hinweis">Erwartet: 6 + 4 = 10 m (nur zwei Seiten) oder 6 · 4 = 24 m Zaun (Umfang und Fläche vermischt). Nicht korrigieren – beim Vergleichen aufgreifen.</div>
+  </section>
+
+  <section class="folie" data-phase="Erarbeitung" data-minuten="6" data-sozialform="GA">
+    <div class="kennung">Erarbeitung · Gruppen<span class="eis" data-eis="E"></span></div>
+    <h2>Rand oder Fläche?</h2>
+    <p class="auftrag">Baut den Auslauf im Kleinen nach (1 Kästchen = 1 m). Findet heraus: Wie lang ist der Rand? Wie viele Kästchen sind innen?</p>
+    <div class="wahlkarten"><div class="wahlkarte"><div class=icon>🧵</div><b>Legen</b>Mit einer Schnur den Rand legen, mit Papierquadraten die Fläche auslegen</div><div class="wahlkarte"><div class=icon>✏️</div><b>Zeichnen</b>Den Auslauf auf Karopapier zeichnen, Rand farbig nachfahren, Kästchen zählen</div></div>
+    <div class="hinweis">Materialkiste je Gruppe: Karopapier, 24 Papierquadrate (2 cm × 2 cm), Schnur, Buntstifte. Herumgehen und 2–4 verschiedene Lösungen mit 📷 fotografieren.</div>
+  </section>
+
+  <section class="folie" data-phase="Erarbeitung" data-minuten="5">
+    <div class="kennung">Erarbeitung · Was passiert, wenn …?<span class="eis" data-eis="IS"></span></div>
+    <h2>Was passiert, wenn …?</h2>
+    <p class="auftrag">Vermute zuerst, dann prüfe am Modell. Schreibe deine Antworten ins Heft.</p>
+    <div data-figur='{"typ": "rechteck", "a": 6, "b": 4, "regler": ["a", "b"], "zeige": ["flaeche", "umfang"]}'></div>
+    <div class="vernetzen schritt">Mache den Auslauf 1 m länger. Wie viel mehr Zaun brauchst du? Wie viel mehr Fläche gibt es? Mache aus dem Rechteck ein Quadrat: Welche Formel wird einfacher?</div>
+  </section>
+
+  <section class="folie" data-phase="Ideen vergleichen" data-layout="einspaltig">
+    <div class="kennung">Ideen vergleichen · Eure Lösungen</div>
+    <h2>Was ist gleich, was ist anders?</h2>
+    <p class="auftrag">Wer hat 10 m, wer 20 m, wer 24 m Zaun? Wer hat recht? Haltet eure Karte hoch.</p>
+    <div data-loesungswand="4"></div>
+    <p class="satzhilfe">Lösung … ist richtig, weil … · Bei Lösung … ist der Fehler …</p>
+    <div class="hinweis">„Freischalten“ erst hier. Gezielt zeigen: 6 + 4 = 10 m (nur zwei Seiten) · 6 · 4 = 24 (Fläche statt Rand) · 2 · 6 + 2 · 4 = 20 m. Fotos werden nicht gespeichert.</div>
+  </section>
+
+  <section class="folie" data-sozialform="EA" data-phase="Sicherung">
+    <div class="kennung">Sicherung<span class="eis" data-eis="EIS"></span></div>
+    <h2>Umfang und Flächeninhalt</h2>
+    <p class="auftrag">Schreibe den Merkkasten ins Heft. Löse dann das Lückenbeispiel.</p>
+    <div class="merk">
+      <h3>Merke</h3>
+      <ul><li><b>Umfang u</b> = Länge des Randes. Einheit: m, cm.</li><li><b>Flächeninhalt A</b> = Größe der Fläche innen. Einheit: m², cm².</li></ul>
+      <div class="formel">Rechteck: u = 2 · a + 2 · b &nbsp;&nbsp; A = a · b<br>Quadrat: u = 4 · a &nbsp;&nbsp; A = a · a</div>
+      <div class="beispielaufgabe schritt"><b>Musterbeispiel:</b> Hühnerauslauf a = 6 m, b = 4 m
+        <div class="schritte">u = 2 · 6 m + 2 · 4 m = 12 m + 8 m = 20 m<br>A = 6 m · 4 m = 24 m²<br>24 : 2 = 12 → 12 Säcke Sand</div>
+      </div>
+    </div>
+    <div class="lueckenbeispiel schritt"><strong>Jetzt du:</strong> Quadrat mit a = 5 m: u = 4 · ___ = ___ m · A = ___ · ___ = ___ m²</div>
+    <div class="hinweis">Lösung Lückenbeispiel: u = 4 · 5 = 20 m · A = 5 · 5 = 25 m². Per 🎲 kontrollieren.</div>
+  </section>
+
+  <section class="folie" data-ipad="gruen" data-phase="Übung">
+    <div class="kennung">Übung<span class="eis" data-eis="S"></span></div>
+    <h2>Jetzt rechnest du!</h2>
+    <p class="auftrag">Rechne auf dem Zettel oder im Heft – so weit du kommst. Die Nummern sind dieselben wie auf dem Zettel.</p>
+    <ol class="aufgaben">
+      <li data-niveau="1" data-loesung="u = 2 · 8 cm + 2 · 3 cm = 16 cm + 6 cm = 22 cm   A = 8 cm · 3 cm = 24 cm²"><span class="klein">Zettel 1a:</span> Rechteck mit a = 8 cm und b = 3 cm. Berechne den <b>Umfang u</b>.</li>
+      <li data-niveau="1" data-loesung="u = 4 · 6 cm = 24 cm   A = 6 cm · 6 cm = 36 cm²"><span class="klein">Zettel 2a:</span> Quadrat mit a = 6 cm. Berechne den <b>Flächeninhalt A</b>.</li>
+      <li data-niveau="2" data-loesung="A = 40 m · 20 m = 800 m²"><span class="klein">Zettel 4b:</span> Kleinfeld 40 m lang, 20 m breit. Wie groß ist die Fläche?</li>
+      <li data-niveau="2" data-loesung="u = 2 · 5 cm + 2 · 3 cm = 10 cm + 6 cm = 16 cm"><span class="klein">Zettel 5b:</span> Mia rechnet für a = 5 cm, b = 3 cm: u = 5 + 3 = 8 cm. Rechne richtig.</li>
+      <li data-niveau="3" data-loesung="100 · 8 € = 800 €. Antwort: Der Zaun kostet 800 €."><span class="klein">Zettel 6b:</span> Quadratische Koppel, Seite 25 m. 1 m Zaun kostet 8 €. Was kostet der Zaun?</li>
+    </ol>
+    <p class="klein">Weiter: 📄 <a href="../zettel/stunde-01.pdf" target="_blank">Übungszettel (PDF)</a> · <a class="schuelerlink" href="../schueler/stunde-01.html" target="_blank">📱 Schülerseite</a> · 📖 Parallelo 8 S. 126 [BUCH: Nr. __]</p>
+    <div class="merk kompakt">
+      <h3>Merke</h3>
+      <div class="formel">u = 2 · a + 2 · b<br>A = a · b</div>
+      <p>Quadrat: u = 4 · a, A = a · a</p>
+      <div class="beispielaufgabe"><b>Beispiel:</b> a = 8 m, b = 2 m
+        <div class="schritte">u = 16 m + 4 m = 20 m<br>A = 16 m²</div>
+      </div>
+    </div>
+    <div class="hinweis">Lösungen einzeln aufdecken oder „Alle Lösungen zeigen“. Wer fertig ist: Zettel, Schülerseite oder Buch.</div>
+  </section>
+
+  <section class="folie" data-phase="Reflexion">
+    <div class="kennung">Zurück zum Problem · Reflexion</div>
+    <h2>Jetzt können wir es!</h2>
+    <div class="frage-gross">Wie viel Zaun und wie viele Säcke Sand brauchen wir für den Hühnerauslauf?</div>
+    <p class="schritt"><strong>Antwort:</strong> Wir brauchen 20 m Zaun (Umfang: 2 · 6 m + 2 · 4 m). Der Boden hat 24 m² (Flächeninhalt: 6 m · 4 m). 24 : 2 = 12 – also 12 Säcke Sand.</p>
+    <div class="exit-qr">
+      <div data-qr="../schueler/exit-01.html"></div>
+      <div>
+        <p style="margin-top:0;font-size:1.4rem"><strong>🎫 Exit-Ticket</strong></p>
+        <p>Scanne den Code. Gib dein <strong>Kürzel</strong> ein. Zeig mir am Ende deinen QR-Code.</p>
+        <p class="klein">Nächste Stunde: Wie viele Hektar hat die Wiese? – Flächeneinheiten umrechnen</p>
+      </div>
+    </div>
+    <div class="hinweis">Vermutung vom Anfang zeigen: Wer lag richtig? Dann 4 Min. Exit-Ticket. „Ticket an der Tür“: QR-Codes beim Rausgehen scannen → Auswertung.</div>
+  </section>
+
+</div>
+<script src="../../../../praesentation.js?v=15"></script>
+<script src="../../../../qr.js"></script>
+<script src="../modelle.js?v=15"></script>
+</body>
+</html>

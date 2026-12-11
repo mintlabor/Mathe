@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exit-Ticket: Der Giebel – Stunde 4</title>
+<link rel="stylesheet" href="../../../../schueler.css">
+<style>.frage svg { width: min(100%, 380px); height: auto; display: block; margin: .4rem 0; }</style>
+</head>
+<body>
+<header><div class="inner">
+  <div class="pfad"><a href="./">🗺️ Lernlandkarte</a> › <a href="stunde-04.html">Stunde 4</a> › Exit-Ticket</div>
+  <h1>🎫 Exit-Ticket</h1>
+  <p class="untertitel">Stunde 4 · Der Giebel</p>
+</div></header>
+<main>
+  <div id="exit"></div>
+</main>
+<script type="application/json" id="exit-daten">
+{
+  "lernziele": [
+    {
+      "text": "Ich kann erklären, warum ein Dreieck die Hälfte eines Rechtecks ist.",
+      "foerdern": "Zettel Nr. 3 + Schülerseite ● Basis",
+      "fordern": "Zettel Nr. 7"
+    },
+    {
+      "text": "Ich kann den Flächeninhalt eines Dreiecks mit A = g · h : 2 berechnen.",
+      "foerdern": "Zettel Nr. 2 + [BUCH: Parallelo 8, S. 128 Nr. __]",
+      "fordern": "Zettel Nr. 6 + [BUCH: Parallelo 8, S. 130 Nr. __]"
+    }
+  ],
+  "fehlertypen": {
+    "halb": "Vergessen, durch 2 zu teilen",
+    "doppelt": "Mal 2 statt durch 2 gerechnet",
+    "plus": "g und h addiert statt multipliziert"
+  },
+  "fragen": [
+    {
+      "lz": 0,
+      "typ": "auswahl",
+      "frage": "Ein Rechteck hat 30 cm². Ein Dreieck hat dieselbe Grundseite und dieselbe Höhe. Wie groß ist das Dreieck?",
+      "optionen": [
+        "15 cm²",
+        "30 cm²",
+        "60 cm²"
+      ],
+      "loesung": 0,
+      "erklaerung": "Das Dreieck ist die Hälfte: 30 : 2 = 15 cm²",
+      "fehler": {
+        "1": "halb",
+        "2": "doppelt"
+      }
+    },
+    {
+      "lz": 1,
+      "typ": "zahl",
+      "frage": "Dreieck mit g = 10 cm und h = 6 cm. Berechne A.",
+      "einheit": "cm²",
+      "loesung": 30,
+      "erklaerung": "A = 10 · 6 : 2 = 30 cm²",
+      "fehler": [
+        {
+          "wert": 60,
+          "id": "halb"
+        },
+        {
+          "wert": 16,
+          "id": "plus"
+        },
+        {
+          "wert": 8,
+          "id": "plus"
+        },
+        {
+          "wert": 120,
+          "id": "doppelt"
+        }
+      ]
+    },
+    {
+      "lz": 1,
+      "typ": "zahl",
+      "frage": "Dreieck mit g = 7 m und h = 4 m. Berechne A.",
+      "einheit": "m²",
+      "loesung": 14,
+      "erklaerung": "A = 7 · 4 : 2 = 14 m²",
+      "fehler": [
+        {
+          "wert": 28,
+          "id": "halb"
+        },
+        {
+          "wert": 11,
+          "id": "plus"
+        },
+        {
+          "wert": 56,
+          "id": "doppelt"
+        }
+      ]
+    }
+  ],
+  "titel": "Der Giebel",
+  "stunde": 4
+}
+</script>
+<script src="../../../../qr.js"></script>
+<script src="../../../../exit-ticket.js"></script>
+</body>
+</html>

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Üben: Der Giebel – Stunde 4</title>
+<link rel="stylesheet" href="../../../../schueler.css">
+<style>
+  .zref { display: inline-block; font-size: .8em; font-weight: 700; color: #1b3a8a; background: #eaf3fe; border: 1px solid #b9d5f5; border-radius: 8px; padding: 0 .45em; margin-bottom: .25em; }
+  .bild svg { width: min(100%, 420px); height: auto; display: block; margin: .4rem 0; }
+  .zettel-link { display: inline-block; background: #fff8d6; border: 1.5px solid #e0b000; border-radius: 10px; padding: .35rem .8rem; font-weight: 700; text-decoration: none; color: #4d3d00; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <div class="pfad"><a href="./">🗺️ Lernlandkarte</a> › Stunde 4</div>
+  <h1>Üben: Der Giebel</h1>
+  <p class="untertitel">Stunde 4 · Flächeninhalt des Dreiecks</p>
+</div></header>
+<main>
+  <div class="box">
+    <strong>📚 Wörter für heute:</strong> Dreieck · Grundseite g · Höhe h (steht senkrecht auf g) · senkrecht (im rechten Winkel, 90°) · die Hälfte · verdoppeln<br>
+    <span class="klein">💬 So kannst du es aufschreiben: „Gegeben ist …, gesucht ist … . Ich rechne …“</span>
+  </div>
+  <p><a class="zettel-link" href="../zettel/stunde-04.pdf" target="_blank">📄 Übungszettel zum Ausdrucken (PDF)</a>
+     <span class="klein">Auf dem Zettel stehen dieselben Aufgaben mit denselben Nummern – mit Platz zum Rechnen, Hilfekarten und Lösungen.</span></p>
+  <div id="ziele"></div>
+
+  <h2>✏️ Aufgaben</h2>
+  <div class="box merkkasten">
+    <h3>📘 Merke</h3>
+    <p>Ein Dreieck ist <b>halb so groß</b> wie das Rechteck mit derselben Grundseite g und derselben Höhe h.</p>
+    <div class="formel">A = <span class='bruch'><span>g · h</span><span>2</span></span> &nbsp;&nbsp;<small>(g mal h, dann durch 2)</small></div>
+    <div class="beispielaufgabe">
+      <strong>Beispiel:</strong> Giebel g = 10 m, h = 4 m
+      <div class="schritte">A = 10 m · 4 m : 2<br>A = 40 m² : 2 = 20 m²</div>
+    </div>
+  </div>
+  <p class="klein">Rechne jede Aufgabe zuerst im Heft oder auf dem Zettel. Trage dann dein Ergebnis ein und prüfe es. Nur die Zahl eintragen, die Einheit steht schon da.</p>
+  <div id="niveaus"></div>
+  <div id="fortschritt"></div>
+  <div id="aufgaben"></div>
+
+  <h2>📖 Weiterarbeit im Buch</h2>
+  <div class="box buch">
+    <h3>Parallelo 8</h3>
+    <ul><li>● Basis: [BUCH: Parallelo 8, S. 128 Nr. __]</li><li>●● Standard: [BUCH: Parallelo 8, S. 128–129 Nr. __]</li><li>●●● Profi: [BUCH: Parallelo 8, S. 130 Nr. __]</li></ul>
+    <p class="klein">Fertig mit den Aufgaben oben? Dann rechne im Buch weiter.</p>
+  </div>
+
+  <h2>Wie sicher bist du jetzt?</h2>
+  <div id="ampel"></div>
+  <p><a href="exit-04.html">🎫 Weiter zum Exit-Ticket →</a> · <a href="./">← Lernlandkarte</a></p>
+</main>
+<script>
+// Erzeugt mit _quelle/bauen.py – Aufgaben = Übungszettel stunde-04.pdf (gleiche Nummern)
+window.SEITE = {
+  "speicher": "mathe-k8-hs-fk",
+  "stunde": 4,
+  "lernziele": [
+    "erklären, warum ein Dreieck die Hälfte eines Rechtecks ist",
+    "den Flächeninhalt eines Dreiecks berechnen"
+  ],
+  "ichKann": [
+    "Ich kann erklären, warum ein Dreieck die Hälfte eines Rechtecks ist.",
+    "Ich kann den Flächeninhalt eines Dreiecks mit A = g · h : 2 berechnen."
+  ],
+  "aufgaben": [
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 1 · Fit bleiben</span><br>🔀 Fit bleiben: Ein Rechteck ist 7 cm lang und 4 cm breit. Berechne den Flächeninhalt. ",
+      "loesung": 28,
+      "tipps": [
+        "A = a · b"
+      ],
+      "erklaerung": "A = 7 cm · 4 cm = <b>28 cm²</b>",
+      "einheit": "cm²"
+    },
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 2a · Dreiecke berechnen</span><br>Dreieck mit g = 8 cm und h = 5 cm. Berechne A.",
+      "loesung": 20,
+      "tipps": [
+        "Setze ein: <span class='math'>A = g · h : 2</span>",
+        "Erst <b>g mal h</b> rechnen,",
+        "dann das Ergebnis <b>durch 2</b> teilen."
+      ],
+      "erklaerung": "A = 8 cm · 5 cm : 2 = 40 cm² : 2 = <b>20 cm²</b>",
+      "einheit": "cm²"
+    },
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 2b · Dreiecke berechnen</span><br>Dreieck mit g = 6 m und h = 7 m. Berechne A.",
+      "loesung": 21,
+      "tipps": [
+        "Setze ein: <span class='math'>A = g · h : 2</span>",
+        "Erst <b>g mal h</b> rechnen,",
+        "dann das Ergebnis <b>durch 2</b> teilen."
+      ],
+      "erklaerung": "A = 6 m · 7 m : 2 = 42 m² : 2 = <b>21 m²</b>",
+      "einheit": "m²"
+    },
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 2c · Dreiecke berechnen</span><br>Dreieck mit g = 12 cm und h = 3 cm. Berechne A.",
+      "loesung": 18,
+      "tipps": [
+        "Setze ein: <span class='math'>A = g · h : 2</span>",
+        "Erst <b>g mal h</b> rechnen,",
+        "dann das Ergebnis <b>durch 2</b> teilen."
+      ],
+      "erklaerung": "A = 12 cm · 3 cm : 2 = 36 cm² : 2 = <b>18 cm²</b>",
+      "einheit": "cm²"
+    },
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 3a · Halb so groß</span><br>Ein Dreieck liegt in einem Rechteck (6 cm × 4 cm). Berechne den Flächeninhalt des <b>Rechtecks</b>.<div class=\"bild\"><svg class=\"\" viewBox=\"0 0 208 156\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Inter, system-ui, sans-serif\"><rect width=\"208\" height=\"156\" fill=\"#fff\"/><g stroke=\"#d5dbe3\" stroke-width=\"1\"><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"156\"/><line x1=\"26\" y1=\"0\" x2=\"26\" y2=\"156\"/><line x1=\"52\" y1=\"0\" x2=\"52\" y2=\"156\"/><line x1=\"78\" y1=\"0\" x2=\"78\" y2=\"156\"/><line x1=\"104\" y1=\"0\" x2=\"104\" y2=\"156\"/><line x1=\"130\" y1=\"0\" x2=\"130\" y2=\"156\"/><line x1=\"156\" y1=\"0\" x2=\"156\" y2=\"156\"/><line x1=\"182\" y1=\"0\" x2=\"182\" y2=\"156\"/><line x1=\"208\" y1=\"0\" x2=\"208\" y2=\"156\"/><line x1=\"0\" y1=\"0\" x2=\"208\" y2=\"0\"/><line x1=\"0\" y1=\"26\" x2=\"208\" y2=\"26\"/><line x1=\"0\" y1=\"52\" x2=\"208\" y2=\"52\"/><line x1=\"0\" y1=\"78\" x2=\"208\" y2=\"78\"/><line x1=\"0\" y1=\"104\" x2=\"208\" y2=\"104\"/><line x1=\"0\" y1=\"130\" x2=\"208\" y2=\"130\"/><line x1=\"0\" y1=\"156\" x2=\"208\" y2=\"156\"/></g><polygon points=\"26,130 182,130 182,26 26,26\" fill=\"#fff\" stroke=\"#1b3a8a\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-dasharray=\"7 4\"/><polygon points=\"26,130 182,130 78,26\" fill=\"#eaf3fe\" stroke=\"#1f5fd1\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"104\" y=\"147.9\" font-size=\"14\" fill=\"#18222f\" text-anchor=\"middle\" font-weight=\"700\">6 cm</text><text x=\"184.6\" y=\"82.55\" font-size=\"13\" fill=\"#18222f\" text-anchor=\"start\" font-weight=\"700\">4 cm</text></svg></div>",
+      "loesung": 24,
+      "tipps": [
+        "Rechteck: <span class='math'>A = a · b</span>",
+        "Das Dreieck hat dieselbe Grundseite und dieselbe Höhe wie das Rechteck.",
+        "Es ist die <b>Hälfte</b>."
+      ],
+      "erklaerung": "A = 6 cm · 4 cm = <b>24 cm²</b>",
+      "einheit": "cm²"
+    },
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 3b · Halb so groß</span><br>Wie groß ist das <b>Dreieck</b> in diesem Rechteck?",
+      "loesung": 12,
+      "tipps": [
+        "Rechteck: <span class='math'>A = a · b</span>",
+        "Das Dreieck hat dieselbe Grundseite und dieselbe Höhe wie das Rechteck.",
+        "Es ist die <b>Hälfte</b>."
+      ],
+      "erklaerung": "Das Dreieck ist die Hälfte des Rechtecks: 24 cm² : 2 = <b>12 cm²</b>",
+      "einheit": "cm²"
+    },
+    {
+      "niveau": 2,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 4a · Das Segel</span><br>Ein Segel ist ein Dreieck mit g = 3 m und h = 5 m. Segelstoff kostet 20 € pro m². <b>a)</b> Wie groß ist das Segel?",
+      "loesung": 7.5,
+      "tipps": [
+        "Erst die Fläche des Segels (Dreieck!).",
+        "Dann: m² · 20 €.",
+        "7,5 · 20 = 7,5 · 10 · 2"
+      ],
+      "erklaerung": "A = 3 m · 5 m : 2 = 15 m² : 2 = <b>7,5 m²</b>",
+      "einheit": "m²"
+    },
+    {
+      "niveau": 2,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 4b · Das Segel</span><br>Ein Segel ist ein Dreieck mit g = 3 m und h = 5 m. Segelstoff kostet 20 € pro m². <b>b)</b> Was kostet der Stoff?",
+      "loesung": 150,
+      "tipps": [
+        "Erst die Fläche des Segels (Dreieck!).",
+        "Dann: m² · 20 €.",
+        "7,5 · 20 = 7,5 · 10 · 2"
+      ],
+      "erklaerung": "7,5 · 20 € = <b>150 €</b>",
+      "einheit": "€"
+    },
+    {
+      "niveau": 2,
+      "typ": "auswahl",
+      "frage": "<span class=\"zref\">📄 Zettel 5a · Fehlerdetektiv</span><br>Ben berechnet ein Dreieck mit g = 9 cm und h = 4 cm: <span class='math'>A = 9 cm · 4 cm = 36 cm²</span> <b>a)</b> Was hat Ben falsch gemacht?",
+      "loesung": 0,
+      "tipps": [
+        "Zeichne ein Rechteck 9 cm × 4 cm.",
+        "Zeichne das Dreieck hinein.",
+        "Ist das Dreieck so groß wie das ganze Rechteck?"
+      ],
+      "erklaerung": "Ben hat vergessen, durch 2 zu teilen. 36 cm² ist das ganze Rechteck.",
+      "optionen": [
+        "Er hat vergessen, durch 2 zu teilen.",
+        "Er hätte 9 + 4 rechnen müssen.",
+        "Alles ist richtig."
+      ]
+    },
+    {
+      "niveau": 2,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 5b · Fehlerdetektiv</span><br>Ben berechnet ein Dreieck mit g = 9 cm und h = 4 cm: <span class='math'>A = 9 cm · 4 cm = 36 cm²</span> <b>b)</b> Rechne richtig.",
+      "loesung": 18,
+      "tipps": [
+        "Zeichne ein Rechteck 9 cm × 4 cm.",
+        "Zeichne das Dreieck hinein.",
+        "Ist das Dreieck so groß wie das ganze Rechteck?"
+      ],
+      "erklaerung": "A = 9 cm · 4 cm : 2 = 36 cm² : 2 = <b>18 cm²</b>",
+      "einheit": "cm²"
+    },
+    {
+      "niveau": 3,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 6a · Der Stallgiebel</span><br>Ein anderer Giebel hat g = 12 m und h = 5 m. Eine Dose Farbe reicht für 8 m². <b>a)</b> Wie groß ist der Giebel?",
+      "loesung": 30,
+      "tipps": [
+        "Erst die Fläche: <span class='math'>12 · 5 : 2</span>",
+        "Dann: Wie viele Dosen für diese Fläche?",
+        "Halbe Dosen kann man nicht kaufen!"
+      ],
+      "erklaerung": "A = 12 m · 5 m : 2 = 60 m² : 2 = <b>30 m²</b>",
+      "einheit": "m²"
+    },
+    {
+      "niveau": 3,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 6b · Der Stallgiebel</span><br>Ein anderer Giebel hat g = 12 m und h = 5 m. Eine Dose Farbe reicht für 8 m². <b>b)</b> Wie viele Dosen musst du kaufen?",
+      "loesung": 4,
+      "tipps": [
+        "Erst die Fläche: <span class='math'>12 · 5 : 2</span>",
+        "Dann: Wie viele Dosen für diese Fläche?",
+        "Halbe Dosen kann man nicht kaufen!"
+      ],
+      "erklaerung": "30 : 8 = 3,75. 3 Dosen reichen nur für 24 m². Man muss <b>4 Dosen</b> kaufen.",
+      "einheit": "Dosen"
+    },
+    {
+      "niveau": 3,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 7 · Rückwärts gedacht</span><br>Ein Dreieck hat einen Flächeninhalt von 24 cm². Die Grundseite ist g = 8 cm. Wie hoch ist das Dreieck? ",
+      "loesung": 6,
+      "tipps": [
+        "Das Rechteck mit g = 8 cm ist doppelt so groß wie das Dreieck: <span class='math'>24 · 2</span>",
+        "Rechteck: <span class='math'>A = g · h</span> → <span class='math'>h = A : g</span>"
+      ],
+      "erklaerung": "Das Rechteck wäre doppelt so groß: 24 · 2 = 48 cm². 48 : 8 = <b>6 cm</b>. <span class='ok'>Probe: 8 · 6 : 2 = 24 ✔</span>",
+      "einheit": "cm"
+    }
+  ]
+};
+</script>
+<script src="../../../../schueler.js"></script>
+</body>
+</html>

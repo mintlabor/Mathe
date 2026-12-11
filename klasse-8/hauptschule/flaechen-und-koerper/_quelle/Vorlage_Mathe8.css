@@ -1,0 +1,189 @@
+/* =========================================================
+   DESIGN-VORLAGE „Mathe Klasse 8" – Mischversion – FESTGELEGT am 04.11.2026
+   A4, druckbar in Farbe und Schwarz-Weiß
+   ========================================================= */
+@page { size: A4; margin: 0; }
+:root {
+  --tinte: #18222f;        /* Haupttext */
+  --grau: #5b6675;         /* Nebentext */
+  --linie: #c5ccd5;        /* feine Linien */
+  --akzent: #1f5fd1;       /* Blau */
+  --akzent-dunkel: #1b3a8a; /* Navy */
+  --akzent-hell: #eaf3fe;  /* Flächen */
+  --akzent-mittel: #b9d5f5;
+  --gruen: #2e9b4f; --gruen-hell: #dcf3e1;
+  --orange: #ef7d1a; --orange-hell: #fff0e0;
+  --gelb: #ffe45c; --gelb-hell: #fff8d6; --gelb-rand: #e0b000;
+  --rosa: #ffc6d0; --rosa-hell: #ffeef1;
+  --warm: #fff8d6;         /* Hilfe/Tipps = Gelb */
+  --warm-rand: #e0b000;
+}
+* { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+html, body { margin: 0; padding: 0; }
+body { font-family: "Inter", "DejaVu Sans", sans-serif; color: var(--tinte); font-size: 11.3pt; line-height: 1.45; }
+
+/* ---------- Seite ---------- */
+.page { width: 210mm; height: 297mm; padding: 0 15mm 16mm; position: relative; overflow: hidden; page-break-after: always; }
+.page:last-child { page-break-after: auto; }
+
+/* Kopfband */
+.band { margin: 0 -15mm 8mm; padding: 6mm 15mm 4.5mm; background: var(--akzent-dunkel); color: #fff; display: flex; justify-content: space-between; align-items: center; position: relative; }
+.band::after { content: ""; position: absolute; left: 0; right: 0; bottom: -2.2mm; height: 2.2mm; background: linear-gradient(90deg, var(--gruen) 0 33.3%, var(--akzent) 33.3% 66.6%, var(--orange) 66.6%); }
+.band .links { display: flex; align-items: center; gap: 10px; }
+.band .logo { width: 30px; height: 30px; border-radius: 8px; background: var(--gelb); color: var(--akzent-dunkel); font-weight: 800; font-size: 15pt; display: flex; align-items: center; justify-content: center; font-family: "DejaVu Serif", serif; font-style: italic; }
+.band .fach { font-size: 8.5pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; opacity: .9; }
+.band .thema { font-size: 11pt; font-weight: 700; }
+.band .felder { font-size: 9pt; text-align: right; }
+.band .felder span { display: inline-block; border-bottom: 1.2px solid rgba(255,255,255,.85); min-width: 40mm; margin-left: 4px; }
+.band .felder .kurz { min-width: 20mm; }
+.band .felder div + div { margin-top: 5px; }
+
+/* Fußzeile */
+.foot { position: absolute; left: 15mm; right: 15mm; bottom: 7mm; display: flex; justify-content: space-between; align-items: center; font-size: 8.3pt; color: var(--grau); }
+.foot .seite { background: var(--akzent); color: #fff; font-weight: 700; border-radius: 10px; padding: 1px 9px; }
+
+/* ---------- Typografie ---------- */
+h1 { font-family: "Poppins", sans-serif; color: var(--akzent-dunkel); font-size: 23pt; line-height: 1.1; margin: 2px 0 4px; letter-spacing: -.015em; font-weight: 800; }
+.unter { color: var(--grau); font-size: 10.5pt; margin-bottom: 8px; }
+.unter b { color: var(--akzent-dunkel); }
+h2 { font-family: "Poppins", sans-serif; color: var(--akzent); font-size: 13.5pt; margin: 12px 0 6px; display: flex; align-items: center; gap: 8px; font-weight: 800; }
+h2 .ico { width: 26px; height: 26px; border-radius: 50%; background: var(--akzent-hell); border: 1.5px solid var(--akzent); display: inline-flex; align-items: center; justify-content: center; }
+p { margin: 0 0 6px; }
+.x { font-style: italic; font-weight: 700; font-family: "DejaVu Serif", serif; }
+.math { font-family: "DejaVu Sans", sans-serif; white-space: nowrap; }
+.hinweis { font-size: 9.8pt; color: var(--grau); }
+.zwei { display: flex; gap: 12px; }
+.zwei > div { flex: 1; }
+
+/* ---------- Bausteine Einführung ---------- */
+.ziel { border-radius: 12px; padding: 9px 14px; display: flex; gap: 12px; align-items: center; background: var(--akzent-hell); border: 1.5px solid var(--akzent); margin: 4px 0 8px; }
+.ziel .zico { flex: 0 0 34px; height: 34px; border-radius: 50%; background: var(--akzent); display: flex; align-items: center; justify-content: center; }
+.ziel b { color: var(--akzent-dunkel); }
+
+.merk { border: 2px solid var(--gruen); background: #f6fcf7; border-radius: 12px; margin: 12px 0 10px; position: relative; padding: 14px 14px 8px; }
+.merk .tab { position: absolute; top: -11px; left: 14px; background: var(--gruen); color: #fff; font-weight: 800; font-size: 9.5pt; letter-spacing: .1em; padding: 2px 12px; border-radius: 10px; }
+.schritte { list-style: none; padding: 0; margin: 0; }
+.schritte li { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 6px; }
+.schritte .k { flex: 0 0 24px; height: 24px; border-radius: 50%; background: var(--gruen); color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; font-size: 10pt; margin-top: 1px; }
+
+table { border-collapse: collapse; width: 100%; }
+.wort { border-radius: 10px; overflow: hidden; border: 1.5px solid var(--akzent); border-collapse: separate; border-spacing: 0; }
+.wort td, .wort th { padding: 4px 9px; font-size: 10.3pt; border-bottom: 1px solid var(--akzent-mittel); }
+.wort tr:last-child td { border-bottom: none; }
+.wort td:nth-child(2), .wort th:nth-child(2) { border-right: 1.5px solid var(--akzent-mittel); }
+.wort th { background: var(--akzent); color: #fff; text-align: left; font-size: 9.5pt; }
+.wort td.math { font-weight: 700; color: var(--akzent-dunkel); }
+.wort tr:nth-child(odd) td { background: #f5fafc; }
+
+/* ---------- Musterbeispiel ---------- */
+.bsp { border: 2px solid var(--akzent); border-radius: 12px; overflow: hidden; margin: 8px 0; }
+.bsp .aufg { background: var(--akzent-hell); padding: 9px 14px; border-bottom: 1.5px solid var(--akzent-mittel); }
+.bsp .aufg .lbl { font-size: 8.5pt; font-weight: 800; letter-spacing: .12em; color: var(--akzent-dunkel); text-transform: uppercase; }
+.bsp .koerper { padding: 10px 14px 4px; }
+.step { display: flex; gap: 12px; margin-bottom: 8px; align-items: flex-start; }
+.step .k { flex: 0 0 28px; height: 28px; border-radius: 50%; background: var(--akzent); color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+.step .t { flex: 1; }
+.step .t b.st { display: block; color: var(--akzent); font-family: "Poppins", sans-serif; }
+.rechnung { border-collapse: collapse; margin: 5px 0 2px; width: auto; background: #fff; }
+.rechnung td { padding: 2px 6px; font-family: "DejaVu Sans", sans-serif; font-size: 12pt; }
+.rechnung td.l { text-align: right; }
+.rechnung td.op { color: var(--akzent-dunkel); font-weight: 700; font-size: 11pt; border-left: 2px solid var(--akzent); padding-left: 8px; }
+.rechnung td.kom { font-family: "Inter", sans-serif; font-size: 9.3pt; color: var(--grau); padding-left: 10px; }
+.antwort { display: inline-block; background: var(--akzent-hell); border-radius: 6px; padding: 2px 8px; margin-top: 3px; }
+
+.tipps { background: var(--warm); border: 1.5px solid var(--warm-rand); border-radius: 12px; padding: 10px 14px 6px; position: relative; margin-top: 16px; }
+.tipps .tab { position: absolute; top: -11px; left: 14px; background: #c99a00; color: #fff; font-weight: 800; font-size: 9.5pt; letter-spacing: .1em; padding: 2px 12px; border-radius: 10px; }
+.tipps p { font-size: 10.3pt; margin-bottom: 4px; }
+
+.legende { display: flex; gap: 8px; font-size: 9.8pt; margin-top: 6px; }
+.legende > div { flex: 1; border-radius: 10px; padding: 6px 10px; }
+
+/* ---------- Stufen ---------- */
+.stufe { display: flex; align-items: center; gap: 10px; margin: 10px 0 7px; }
+.stufe .badge.s1 { background: var(--gruen); color:#fff; } .stufe .badge.s2 { background: var(--akzent); color:#fff; } .stufe .badge.s3 { background: var(--orange); color:#fff; }
+.stufe .badge { border-radius: 14px; padding: 3px 12px; font-weight: 800; font-size: 10pt; display: inline-flex; gap: 6px; align-items: center; }
+.stufe .txt { font-size: 9pt; color: var(--grau); }
+.stufe::after { content: ""; flex: 1; border-top: 1.5px dashed var(--akzent-mittel); }
+.s1 { background: var(--gruen-hell); color: #1d6b35; border: 1.5px solid var(--gruen); }
+.s2 { background: var(--akzent-hell); color: var(--akzent-dunkel); border: 1.5px solid var(--akzent); }
+.s3 { background: var(--orange-hell); color: #9a4a06; border: 1.5px solid var(--orange); }
+
+/* ---------- Aufgaben ---------- */
+.aufgabe { margin-bottom: 9px; page-break-inside: avoid; }
+.aufgabe .kopf { display: flex; gap: 9px; align-items: center; margin-bottom: 4px; }
+.aufgabe .nr { flex: 0 0 26px; height: 26px; border-radius: 4px; background: var(--akzent-dunkel); color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; font-size: 11pt; }
+.aufgabe .stern { color: var(--akzent); font-size: 10.5pt; letter-spacing: 1px; }
+.aufgabe .titel { font-family: "Poppins", sans-serif; font-weight: 700; color: var(--akzent); font-size: 12pt; }
+.aufgabe .hilfe { margin-left: auto; font-size: 8.3pt; background: var(--gelb); border: 1px solid var(--gelb-rand); color: #4d3d00; font-weight: 700; border-radius: 10px; padding: 1px 8px; white-space: nowrap; }
+.aufgabe > p, .aufgabe .sub, .aufgabe .zwei { margin-left: 35px; }
+.aufgabe > .karo, .aufgabe > .linie, .aufgabe > .zuordnung { margin-left: 35px; }
+.karo { background-color: #fff; background-image: linear-gradient(#dde2e8 1px, transparent 1px), linear-gradient(90deg, #dde2e8 1px, transparent 1px); background-size: 5mm 5mm; border: 1.2px solid var(--linie); border-radius: 8px; margin: 5px 0 2px; }
+.linie { border-bottom: 1px solid #9aa4b1; height: 8mm; }
+.sub { display: flex; gap: 8px; margin-bottom: 2px; }
+.sub .b { font-weight: 800; flex: 0 0 18px; color: var(--akzent-dunkel); }
+.luecke { display: inline-block; border-bottom: 1.2px solid var(--tinte); min-width: 26mm; }
+
+.zuordnung { display: flex; gap: 14px; margin: 4px 0; }
+.zuordnung .sp { flex: 1; }
+.zuordnung .kaertchen { border: 1.5px solid var(--akzent); border-radius: 8px; padding: 4px 9px; margin-bottom: 4px; font-size: 10.3pt; display: flex; gap: 8px; align-items: center; background: #fff; }
+.zuordnung .kaertchen .bz { font-weight: 800; color: #fff; background: var(--akzent); border-radius: 5px; min-width: 20px; text-align: center; font-size: 9.5pt; }
+.zuordnung .kaertchen .punkt { margin-left: auto; width: 9px; height: 9px; border-radius: 50%; border: 2px solid var(--akzent); }
+.zuordnung .rechts .kaertchen .punkt { margin-left: 0; margin-right: 2px; order: -1; }
+
+.kasten { border: 1.5px solid var(--akzent); border-radius: 8px; padding: 5px 9px; background: var(--akzent-hell); }
+
+/* ---------- Hilfekarten ---------- */
+.karten { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+.karte { border: 1.5px dashed var(--warm-rand); border-radius: 6px; height: 38mm; box-shadow: 2px 3px 0 rgba(0,0,0,.08); display: flex; flex-direction: column; overflow: hidden; }
+.karte .vorne { font-family: "Poppins", sans-serif; color: var(--akzent-dunkel); flex: 0 0 11mm; display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: 800; background: var(--warm); font-size: 11pt; }
+.karte .vorne .h { width: 22px; height: 22px; border-radius: 50%; background: var(--akzent-dunkel); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 11pt; }
+.karte .knick { border-top: 1.5px dotted var(--warm-rand); position: relative; height: 0; }
+.karte .knick span { position: absolute; right: 8px; top: -8px; background: #fff; font-size: 7.3pt; color: #7a5520; padding: 0 4px; }
+.karte .tipp { flex: 1; padding: 5px 12px; font-size: 10pt; line-height: 1.35; }
+
+/* ---------- Selbsteinschätzung ---------- */
+.selbst { border: 1.5px solid var(--akzent); border-radius: 10px; border-collapse: separate; border-spacing: 0; overflow: hidden; }
+.selbst td, .selbst th { padding: 6px 9px; font-size: 10.3pt; border-bottom: 1px solid var(--akzent-mittel); }
+.selbst tr:last-child td { border-bottom: none; }
+.selbst th { background: var(--akzent); color: #fff; text-align: left; }
+.selbst td.f, .selbst th.f { width: 15mm; text-align: center; }
+.selbst .kreis { display: inline-block; width: 14px; height: 14px; border: 1.6px solid var(--akzent); border-radius: 50%; }
+
+/* ---------- Lösungen ---------- */
+.loes .block { display: flex; gap: 10px; margin-bottom: 7px; page-break-inside: avoid; }
+.loes .block .nr { flex: 0 0 24px; height: 24px; border-radius: 6px; background: var(--akzent); color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; font-size: 10pt; }
+.loes .block .inh { flex: 1; border-left: 2px solid var(--akzent-mittel); padding-left: 10px; font-size: 10pt; }
+.loes .math { font-size: 10.3pt; }
+.loes .ok { color: var(--akzent-dunkel); font-weight: 700; }
+
+.karte:nth-child(even) { border-color: #ef9aab; }
+.karte:nth-child(even) .vorne { background: var(--rosa-hell); }
+.karte:nth-child(even) .knick { border-top-color: #ef9aab; }
+
+/* Lösungsblock: Nummern navy */
+.loes .block .nr { background: var(--akzent-dunkel); }
+.loes .ok { color: var(--gruen); }
+.foot .seite { background: var(--akzent-dunkel); }
+
+/* ---------- NEU: Einstiegs-Banner mit Notizzetteln ---------- */
+.banner { background: linear-gradient(135deg, #f8eedb, #f1e0c2); border: 1.5px solid #e2bf7a; border-radius: 12px; padding: 10px 14px; display: flex; gap: 14px; align-items: center; margin: 4px 0 8px; }
+.notiz { padding: 8px 12px; font-family: "Poppins", sans-serif; font-weight: 700; font-size: 11pt; line-height: 1.25; box-shadow: 2px 3px 0 rgba(0,0,0,.12); }
+.notiz.gelb { background: var(--gelb); transform: rotate(-2.5deg); }
+.notiz.rosa { background: var(--rosa); transform: rotate(2deg); }
+.notiz .klein { font-family: "Inter", sans-serif; font-weight: 500; font-size: 10pt; display: block; margin-top: 2px; }
+.karte-weiss { background: #fff; border-radius: 4px; padding: 6px 14px; box-shadow: 2px 3px 0 rgba(0,0,0,.12); text-align: center; }
+.karte-weiss .gl { font-family: "DejaVu Sans", sans-serif; font-weight: 700; font-size: 16pt; line-height: 1.35; }
+.karte-weiss .frage { font-family: "Poppins", sans-serif; font-weight: 700; color: var(--akzent-dunkel); font-size: 9.5pt; }
+
+/* ---------- NEU: Das habe ich heute gelernt ---------- */
+.gelernt { border: 2px solid var(--gelb-rand); background: #fffdf2; border-radius: 12px; padding: 8px 12px; display: flex; gap: 12px; align-items: flex-start; }
+.gelernt .ico { flex: 0 0 32px; }
+.gelernt h3 { font-family: "Poppins", sans-serif; color: var(--akzent-dunkel); margin: 0 0 4px; font-size: 12.5pt; }
+.gelernt .inner { background: var(--gruen-hell); border-radius: 6px; padding: 5px 10px; font-size: 10.2pt; }
+
+/* ---------- NEU: Fußzeilen-Spruch ---------- */
+.foot .spruch { font-family: "Poppins", sans-serif; font-weight: 700; font-style: italic; color: var(--akzent); font-size: 9.5pt; }
+
+/* Selbsteinschätzung: farbige Gesichter-Spalten */
+.selbst th.f1 { background: var(--gruen); } .selbst th.f2 { background: #d9a400; } .selbst th.f3 { background: #d9534f; }
+.selbst th { background: var(--akzent-dunkel); }

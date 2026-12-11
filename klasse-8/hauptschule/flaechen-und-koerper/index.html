@@ -6,20 +6,414 @@
   <title>Flächen- und Körperberechnung – Klasse 8 Hauptschule</title>
   <link rel="stylesheet" href="../../../style.css">
 </head>
+<!-- Erzeugt mit _quelle/bauen.py aus plan.py – Änderungen bitte dort machen. -->
 <body style="--accent: var(--k8)">
   <header>
     <div class="inner">
       <div class="pfad"><a href="../../../">Start</a> › <a href="../../">Klasse 8</a> › <a href="../">Hauptschule</a> › Flächen- und Körperberechnung</div>
       <h1>Flächen- und Körperberechnung</h1>
-      <p class="untertitel">Klasse 8 · Hauptschule · ca. 55 Stunden</p>
+      <p class="untertitel">Umfang, Flächen, Kreis, Prismen und Zylinder · Klasse 8 · Hauptschule · 55 Stunden</p>
     </div>
   </header>
 
   <main>
-    <h2>Stunden</h2>
-    <div class="kacheln">
+    <p class="legende">Jede Stunde folgt demselben Ablauf: <strong>Abrufen → Problem aus dem Alltag → eigene Lösung versuchen → Ideen vergleichen → Sichern nach dem EIS-Prinzip (E = handeln, I = Bild, S = Zeichen) → Üben → Reflexion</strong>.<br>
+    Zu jeder fertigen Stunde gibt es einen <strong>Übungszettel (PDF)</strong> und eine <strong>Schülerseite</strong> mit <strong>denselben Aufgaben und Nummern</strong> – auf der Schülerseite mit Selbstkontrolle.<br>
+    Farbige Kacheln sind fertig und können im Unterricht gestartet werden. Graue Kacheln sind in Planung.</p>
+
+    <div class="kacheln" style="margin-top:1rem">
+      <a class="kachel" href="schueler/" style="--farbe: var(--k7)">
+        <div class="nr">Für Schülerinnen und Schüler</div>
+        <div class="titel">🗺️ Lernlandkarte und Übungen</div>
+        <div class="info">Selbstständig üben mit Tipps, Selbstkontrolle und Ampel</div>
+      </a>
+      <a class="kachel" href="zettel/" style="--farbe: var(--k7)">
+        <div class="nr">Material zum Drucken</div>
+        <div class="titel">📄 Übungszettel (PDF)</div>
+        <div class="info">Je Stunde 6 Seiten: Einführung, Musterbeispiel, Aufgaben in 3 Stufen, Hilfekarten, Lösungen</div>
+      </a>
     </div>
-    <div class="leer">Hier sind noch keine Stunden angelegt.</div>
+
+    <section class="abschnitt">
+      <h2>A · Rechteck und Quadrat</h2>
+      <p class="beschreibung">Wiederholung: Umfang und Flächeninhalt · Flächeneinheiten umrechnen · Sachaufgaben in Teilaufgaben<br><small>Buch: Parallelo 8, S. 126–127</small></p>
+      <div class="kacheln">
+        <a class="kachel" href="stunde-01/" style="--farbe: var(--k8)">
+          <div class="nr">Stunde 1</div>
+          <div class="titel">Zaun oder Boden?</div>
+          <div class="info">Problem: Der neue Hühnerauslauf</div>
+        </a>
+        <a class="kachel" href="stunde-02/" style="--farbe: var(--k8)">
+          <div class="nr">Stunde 2</div>
+          <div class="titel">Wie viele Hektar?</div>
+          <div class="info">Problem: Was kostet das Mähen der Wiese?</div>
+        </a>
+        <a class="kachel" href="stunde-03/" style="--farbe: var(--k8)">
+          <div class="nr">Stunde 3</div>
+          <div class="titel">Reicht das Geld?</div>
+          <div class="info">Problem: Neuer Boden für den Jugendraum</div>
+        </a>
+      </div>
+    </section>
+
+    <section class="abschnitt">
+      <h2>B · Das Dreieck</h2>
+      <p class="beschreibung">Flächeninhalt und Umfang · Formel anschaulich begründen · Höhe zeichnerisch bestimmen · Problemfrage in Gruppen<br><small>Buch: Parallelo 8, S. 128–130</small></p>
+      <div class="kacheln">
+        <a class="kachel" href="stunde-04/" style="--farbe: var(--k8)">
+          <div class="nr">Stunde 4</div>
+          <div class="titel">Der Giebel</div>
+          <div class="info">Problem: Wie viel Farbe für den Stallgiebel?</div>
+        </a>
+        <a class="kachel" href="stunde-05/" style="--farbe: var(--k8)">
+          <div class="nr">Stunde 5</div>
+          <div class="titel">Wo ist die Höhe?</div>
+          <div class="info">Problem: Auf dem Plan fehlt die Höhe</div>
+        </a>
+        <a class="kachel" href="stunde-06/" style="--farbe: var(--k8)">
+          <div class="nr">Stunde 6</div>
+          <div class="titel">Zaun für die Schafweide</div>
+          <div class="info">Problem: Was kostet der Zaun für die dreieckige Weide?</div>
+        </a>
+        <a class="kachel" href="stunde-07/" style="--farbe: var(--k8)">
+          <div class="nr">Stunde 7</div>
+          <div class="titel">Wimpel für das Schulfest</div>
+          <div class="info">Problem: Reicht 1 m² Stoff für die Wimpelkette?</div>
+        </a>
+        <a class="kachel" href="stunde-08/" style="--farbe: var(--k8)">
+          <div class="nr">Stunde 8</div>
+          <div class="titel">Gleiche Fläche – gleiches Dreieck?</div>
+          <div class="info">Problemfrage (GA): Wie viele Dreiecke mit 12 m² gibt es?</div>
+        </a>
+      </div>
+    </section>
+
+    <section class="abschnitt">
+      <h2>C · Das Parallelogramm</h2>
+      <p class="beschreibung">Flächeninhalt durch Schneiden und Legen · Haus der Vierecke · Formen in der Umwelt<br><small>Buch: Parallelo 8, S. 131–133 und S. 44</small></p>
+      <div class="kacheln">
+        <div class="kachel geplant">
+          <div class="nr">Stunde 9</div>
+          <div class="titel">Parallelogramm: Schneiden und Legen</div>
+          <div class="info">Partnerarbeit mit Schere und Papier</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 10</div>
+          <div class="titel">Parallelogramm berechnen</div>
+          <div class="info">Flächeninhalt und Umfang</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 11</div>
+          <div class="titel">Das Haus der Vierecke</div>
+          <div class="info">Vierecke nach Eigenschaften ordnen · Formen in der Umwelt</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 12</div>
+          <div class="titel">Parallelogramm anwenden</div>
+          <div class="info">Anwendungsaufgaben</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="abschnitt">
+      <h2>D · Zusammengesetzte Flächen</h2>
+      <p class="beschreibung">Strategien: Zerlegen und Ergänzen · Flächen schätzen (Deutschlandkarte) · Präsentation<br><small>Buch: Parallelo 8, S. 139–143</small></p>
+      <div class="kacheln">
+        <div class="kachel geplant">
+          <div class="nr">Stunde 13</div>
+          <div class="titel">Zerlegen oder ergänzen?</div>
+          <div class="info">Strategien für zusammengesetzte Flächen</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 14</div>
+          <div class="titel">Flächen geschickt zerteilen</div>
+          <div class="info">Übungsaufgaben</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 15</div>
+          <div class="titel">Wie groß ist Deutschland?</div>
+          <div class="info">Fläche schätzen mit der Karte (Partnerarbeit)</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 16</div>
+          <div class="titel">Wir stellen vor</div>
+          <div class="info">Präsentation der Ergebnisse</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="abschnitt">
+      <h2>E · Das Trapez</h2>
+      <p class="beschreibung">Problemaufgabe in Gruppen · Formel A = (a + c)/2 · h · Übungs- und Anwendungsaufgaben<br><small>Buch: Parallelo 8, S. 136–138</small></p>
+      <div class="kacheln">
+        <div class="kachel geplant">
+          <div class="nr">Stunde 17</div>
+          <div class="titel">Trapez: Die Problemaufgabe</div>
+          <div class="info">Partner- und Gruppenarbeit</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 18</div>
+          <div class="titel">Die Trapezformel</div>
+          <div class="info">Präsentation und Sicherung</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 19</div>
+          <div class="titel">Trapez üben</div>
+          <div class="info">Übungsaufgaben</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 20</div>
+          <div class="titel">Trapez anwenden</div>
+          <div class="info">Anwendungsaufgaben</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="abschnitt">
+      <h2>F · Übung: Flächen</h2>
+      <p class="beschreibung">Vertiefung aller Flächen- und Umfangsformeln<br><small>Buch: Parallelo 8, S. 144–146</small></p>
+      <div class="kacheln">
+        <div class="kachel geplant">
+          <div class="nr">Stunde 21</div>
+          <div class="titel">Lerntheke: alle Flächenformeln</div>
+          <div class="info">Stationen mit Laufzettel</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 22</div>
+          <div class="titel">Vertiefung</div>
+          <div class="info">Übungsaufgaben</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="abschnitt">
+      <h2>G · Der Kreis: Umfang</h2>
+      <p class="beschreibung">Experiment mit der Drehscheibe · Umfang berechnen<br><small>Buch: ohne Buchbezug</small></p>
+      <div class="kacheln">
+        <div class="kachel geplant">
+          <div class="nr">Stunde 23</div>
+          <div class="titel">Das Drehscheiben-Experiment</div>
+          <div class="info">Partnerarbeit</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 24</div>
+          <div class="titel">Umfang des Kreises</div>
+          <div class="info">Formel und Übungsaufgaben</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 25</div>
+          <div class="titel">Kreisumfang anwenden</div>
+          <div class="info">Anwendungsaufgaben</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="abschnitt">
+      <h2>H · Der Kreis: Flächeninhalt</h2>
+      <p class="beschreibung">Flächeninhalt erarbeiten · Übungs- und Anwendungsaufgaben<br><small>Buch: ohne Buchbezug</small></p>
+      <div class="kacheln">
+        <div class="kachel geplant">
+          <div class="nr">Stunde 26</div>
+          <div class="titel">Kreisfläche: Erarbeitung</div>
+          <div class="info">Partner- und Gruppenarbeit</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 27</div>
+          <div class="titel">Flächeninhalt des Kreises</div>
+          <div class="info">Formel und Musterbeispiel</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 28</div>
+          <div class="titel">Kreisfläche üben</div>
+          <div class="info">Übungsaufgaben</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 29</div>
+          <div class="titel">Kreisfläche anwenden</div>
+          <div class="info">Anwendungsaufgaben</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="abschnitt">
+      <h2>I · Übung: Flächen und Kreis</h2>
+      <p class="beschreibung">Vertiefung aller Flächeninhalts- und Umfangsformeln<br><small>Buch: –</small></p>
+      <div class="kacheln">
+        <div class="kachel geplant">
+          <div class="nr">Stunde 30</div>
+          <div class="titel">Lerntheke: Flächen und Kreis</div>
+          <div class="info">Stationen mit Laufzettel</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 31</div>
+          <div class="titel">Vertiefung</div>
+          <div class="info">Übungsaufgaben</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="abschnitt">
+      <h2>J · Würfel und Quader</h2>
+      <p class="beschreibung">Wiederholung Volumen und Oberfläche · Volumeneinheiten · Volumen messen<br><small>Buch: –</small></p>
+      <div class="kacheln">
+        <div class="kachel geplant">
+          <div class="nr">Stunde 32</div>
+          <div class="titel">Volumeneinheiten</div>
+          <div class="info">Einheiten wählen und umrechnen</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 33</div>
+          <div class="titel">Volumen von Würfel und Quader</div>
+          <div class="info">Messen und berechnen</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 34</div>
+          <div class="titel">Oberfläche von Würfel und Quader</div>
+          <div class="info">Netz und Oberfläche</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 35</div>
+          <div class="titel">Würfel und Quader anwenden</div>
+          <div class="info">Anwendungsaufgaben (Partnerarbeit)</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="abschnitt">
+      <h2>K · Prismen</h2>
+      <p class="beschreibung">Prismen untersuchen · Netze und Schrägbilder · Oberfläche und Volumen · maßstäbliches Modell<br><small>Buch: Parallelo 8, S. 186–197</small></p>
+      <div class="kacheln">
+        <div class="kachel geplant">
+          <div class="nr">Stunde 36</div>
+          <div class="titel">Prismen untersuchen</div>
+          <div class="info">Prismen erkennen und beschreiben</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 37</div>
+          <div class="titel">Netze herstellen</div>
+          <div class="info">Netze zeichnen und falten</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 38</div>
+          <div class="titel">Schrägbilder zeichnen</div>
+          <div class="info">Methode Schrägbild</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 39</div>
+          <div class="titel">Oberfläche von Prismen</div>
+          <div class="info">Grund-, Mantel- und Oberfläche</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 40</div>
+          <div class="titel">Volumen von Prismen</div>
+          <div class="info">V = G · h</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 41</div>
+          <div class="titel">Prismen üben</div>
+          <div class="info">Maßstäbliches Modell · Übungsaufgaben</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="abschnitt">
+      <h2>L · Zusammengesetzte Körper</h2>
+      <p class="beschreibung">Körper zerlegen und berechnen<br><small>Buch: Parallelo 8, S. 199–200</small></p>
+      <div class="kacheln">
+        <div class="kachel geplant">
+          <div class="nr">Stunde 42</div>
+          <div class="titel">Körper zerlegen</div>
+          <div class="info">Partner- und Gruppenarbeit</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 43</div>
+          <div class="titel">Zusammengesetzte Körper berechnen</div>
+          <div class="info">Übungsaufgaben</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 44</div>
+          <div class="titel">Zusammengesetzte Körper üben</div>
+          <div class="info">Übungsaufgaben</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="abschnitt">
+      <h2>M · Der Zylinder</h2>
+      <p class="beschreibung">Zylinder untersuchen · Netz und Schrägbild · Oberfläche und Volumen<br><small>Buch: ohne Buchbezug</small></p>
+      <div class="kacheln">
+        <div class="kachel geplant">
+          <div class="nr">Stunde 45</div>
+          <div class="titel">Zylinder untersuchen</div>
+          <div class="info">Eigenschaften des Zylinders</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 46</div>
+          <div class="titel">Netz und Schrägbild</div>
+          <div class="info">Zylinder zeichnen</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 47</div>
+          <div class="titel">Oberfläche des Zylinders</div>
+          <div class="info">Formel und Übung</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 48</div>
+          <div class="titel">Volumen des Zylinders</div>
+          <div class="info">Formel und Übung</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 49</div>
+          <div class="titel">Zylinder üben</div>
+          <div class="info">Übungsaufgaben</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="abschnitt">
+      <h2>N · Zusammengesetzte Körper anwenden</h2>
+      <p class="beschreibung">Anwendungsaufgaben<br><small>Buch: Parallelo 8, S. 204–206</small></p>
+      <div class="kacheln">
+        <div class="kachel geplant">
+          <div class="nr">Stunde 50</div>
+          <div class="titel">Anwendungsaufgaben I</div>
+          <div class="info">Körper im Alltag</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 51</div>
+          <div class="titel">Anwendungsaufgaben II</div>
+          <div class="info">Körper im Alltag</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="abschnitt">
+      <h2>O · Abschluss</h2>
+      <p class="beschreibung">Übung, Klassenarbeit und Rückgabe<br><small>Buch: Parallelo 8, S. 152–153 und S. 210–211</small></p>
+      <div class="kacheln">
+        <div class="kachel geplant">
+          <div class="nr">Stunde 52</div>
+          <div class="titel">Lerntheke</div>
+          <div class="info">Bist-du-fit- und TÜV-Seiten</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 53</div>
+          <div class="titel">Fit für die Klassenarbeit</div>
+          <div class="info">Übung vor der Klassenarbeit</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 54</div>
+          <div class="titel">Klassenarbeit</div>
+          <div class="info">Flächen und Körper</div>
+        </div>
+        <div class="kachel geplant">
+          <div class="nr">Stunde 55</div>
+          <div class="titel">Rückgabe und Berichtigung</div>
+          <div class="info">Fehler verstehen und verbessern</div>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <footer>Mathematik · Klasse 8 · Hauptschule · Flächen- und Körperberechnung</footer>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stunde 8: Gleiche Fläche – gleiches Dreieck? – Flächen- und Körperberechnung</title>
+<link rel="stylesheet" href="../../../../praesentation.css?v=15">
+<style>
+  .exit-qr { display: flex; gap: 1.5rem; align-items: center; }
+  .exit-qr [data-qr] svg { width: 200px; height: 200px; display: block; border-radius: 8px; }
+  .skizze { width: min(100%, 560px); height: auto; max-height: 30vh; display: block; margin: .3rem auto; flex-shrink: 0; }
+  .skizze-gross { width: min(100%, 760px); height: auto; max-height: 42vh; display: block; margin: .3rem auto; }
+  .material-wiederholt .skizze { max-height: 19vh; }
+  ol.aufgaben .klein { font-size: .75em; color: #5b6475; }
+  .platzhalter { background: #fff3bf; border-radius: 4px; padding: 0 .3rem; font-family: ui-monospace, monospace; font-size: .9em; }
+</style>
+</head>
+<!-- Erzeugt mit _quelle/bauen.py aus inhalt_s08.py – Änderungen bitte dort machen. -->
+<body data-problemfrage="Wie viele verschiedene Dreiecke mit 12 m² gibt es?"
+      data-phasen='[["Abrufen", 3], ["Problem", 7], ["Erarbeitung", 13], ["Ideen vergleichen", 10], ["Sicherung", 5], ["Übung", 3], ["Reflexion", 4]]'>
+
+<div class="leiste">
+  <div class="pfad"><a href="../../../../">Start</a> › <a href="../../../">Klasse 8</a> › <a href="../../">Hauptschule</a> › <a href="../">Flächen- und Körperberechnung</a> › Stunde 8</div>
+</div>
+
+<aside class="wortspeicher"
+  data-woerter='["systematisch probieren (der Reihe nach)", "Tabelle", "Vermutung", "prüfen", "parallel (immer gleicher Abstand)", "verschieben", "Plakat"]'
+  data-saetze='["Ich vermute, dass …", "Ich habe so gerechnet: …", "Das sieht man daran, dass …", "Ich stimme zu / nicht zu, weil …"]'></aside>
+
+<div class="buehne">
+
+  <section class="folie" data-phase="Abrufen" data-sozialform="EA" data-ipad="rot">
+    <div class="kennung">Flächen- und Körperberechnung · Stunde 8 · Warm-up</div>
+    <h2>Was weißt du noch?</h2>
+    <p class="auftrag">Exit-Ticket von letzter Stunde: Ein Dreieck hat A = 30 cm² und g = 10 cm. Wie lang ist h?</p>
+    <div data-abstimmung='["3 cm", "6 cm", "15 cm", "300 cm"]' data-loesung="1"></div>
+    <div class="hinweis">Alle halten gleichzeitig die ABCD-Karte hoch. Begründungen per 🎲 einholen, nicht per Melden.</div>
+  </section>
+
+  <section class="folie" data-phase="Problem" data-minuten="2">
+    <div class="kennung">Problem<span class="leitmodell">Leitmodell: Rechteck-Trick</span></div>
+    <h2>Dreiecks-Beete im Schulgarten</h2>
+    <div class="problem">
+      <div class="label">Situation</div><br>
+      Die Klasse plant Dreiecks-Beete für den Schulgarten. Jedes Beet soll genau 12 m² groß werden. Lina sagt: „Dann sehen alle Beete gleich aus.“
+    </div>
+    <div class="frage-gross">Wie viele verschiedene Dreiecke mit 12 m² gibt es?</div>
+    <svg class="skizze" viewBox="0 0 420 210" xmlns="http://www.w3.org/2000/svg" font-family="Inter, system-ui, sans-serif"><rect width="420" height="210" fill="#fff"/><g stroke="#d5dbe3" stroke-width="1"><line x1="0" y1="0" x2="0" y2="210"/><line x1="30" y1="0" x2="30" y2="210"/><line x1="60" y1="0" x2="60" y2="210"/><line x1="90" y1="0" x2="90" y2="210"/><line x1="120" y1="0" x2="120" y2="210"/><line x1="150" y1="0" x2="150" y2="210"/><line x1="180" y1="0" x2="180" y2="210"/><line x1="210" y1="0" x2="210" y2="210"/><line x1="240" y1="0" x2="240" y2="210"/><line x1="270" y1="0" x2="270" y2="210"/><line x1="300" y1="0" x2="300" y2="210"/><line x1="330" y1="0" x2="330" y2="210"/><line x1="360" y1="0" x2="360" y2="210"/><line x1="390" y1="0" x2="390" y2="210"/><line x1="420" y1="0" x2="420" y2="210"/><line x1="0" y1="0" x2="420" y2="0"/><line x1="0" y1="30" x2="420" y2="30"/><line x1="0" y1="60" x2="420" y2="60"/><line x1="0" y1="90" x2="420" y2="90"/><line x1="0" y1="120" x2="420" y2="120"/><line x1="0" y1="150" x2="420" y2="150"/><line x1="0" y1="180" x2="420" y2="180"/><line x1="0" y1="210" x2="420" y2="210"/></g><polygon points="30,180 150,180 60,90" fill="#e6f4e0" stroke="#2e9b4f" stroke-width="3" stroke-linejoin="round"/><polygon points="180,180 360,180 270,60" fill="#fff4d6" stroke="#ef7d1a" stroke-width="3" stroke-linejoin="round"/><text x="90" y="157" font-size="20" fill="#18222f" text-anchor="middle" font-weight="700">?</text><text x="270" y="148" font-size="20" fill="#18222f" text-anchor="middle" font-weight="700">?</text><text x="210" y="46.9" font-size="14" fill="#1b3a8a" text-anchor="middle" font-weight="700">jedes Beet: 12 m²</text></svg>
+    <div class="hinweis">Frage vorlesen lassen. Vermutung per Handzeichen an der Tafel festhalten – Auflösung am Ende.</div>
+  </section>
+
+  <section class="folie" data-phase="Problem" data-minuten="2">
+    <div class="kennung">Problem · Was fehlt uns?</div>
+    <h2>Können wir das schon?</h2>
+    <div class="bekannt-gesucht">
+      <div class="bekannt">A = 12 m²</div>
+      <div class="gesucht">mögliche Grundseiten g und Höhen h · Wie viele Dreiecke gibt es?</div>
+    </div>
+    <div class="luecke schritt">Bisher kannten wir g und h und haben A berechnet. Jetzt kennen wir nur A. Wir müssen g und h suchen – am besten der Reihe nach.</div>
+    <div class="lernziele schritt">
+      <div class="titel">🎯 Heute lernst du …</div>
+      <ul><li>Ich kann systematisch probieren und eine Tabelle anlegen.</li><li>Ich kann eine Vermutung prüfen und mein Ergebnis erklären.</li></ul>
+    </div>
+    <div class="hinweis">„Was fehlt uns noch?“ erst von Schülern formulieren lassen (🎲), dann aufdecken.</div>
+  </section>
+
+  <section class="folie" data-phase="Problem" data-minuten="3" data-sozialform="PA">
+    <div class="kennung">Eigene Lösung</div>
+    <h2>Was meinst du?</h2>
+    <div class="auftrag aufgabe-wiederholt"><strong>Die Aufgabe:</strong> Die Klasse plant Dreiecks-Beete für den Schulgarten. Jedes Beet soll genau 12 m² groß werden. Lina sagt: „Dann sehen alle Beete gleich aus.“<br><strong>Frage:</strong> Wie viele verschiedene Dreiecke mit 12 m² gibt es?</div>
+    <div class="material-wiederholt"><svg class="skizze" viewBox="0 0 420 210" xmlns="http://www.w3.org/2000/svg" font-family="Inter, system-ui, sans-serif"><rect width="420" height="210" fill="#fff"/><g stroke="#d5dbe3" stroke-width="1"><line x1="0" y1="0" x2="0" y2="210"/><line x1="30" y1="0" x2="30" y2="210"/><line x1="60" y1="0" x2="60" y2="210"/><line x1="90" y1="0" x2="90" y2="210"/><line x1="120" y1="0" x2="120" y2="210"/><line x1="150" y1="0" x2="150" y2="210"/><line x1="180" y1="0" x2="180" y2="210"/><line x1="210" y1="0" x2="210" y2="210"/><line x1="240" y1="0" x2="240" y2="210"/><line x1="270" y1="0" x2="270" y2="210"/><line x1="300" y1="0" x2="300" y2="210"/><line x1="330" y1="0" x2="330" y2="210"/><line x1="360" y1="0" x2="360" y2="210"/><line x1="390" y1="0" x2="390" y2="210"/><line x1="420" y1="0" x2="420" y2="210"/><line x1="0" y1="0" x2="420" y2="0"/><line x1="0" y1="30" x2="420" y2="30"/><line x1="0" y1="60" x2="420" y2="60"/><line x1="0" y1="90" x2="420" y2="90"/><line x1="0" y1="120" x2="420" y2="120"/><line x1="0" y1="150" x2="420" y2="150"/><line x1="0" y1="180" x2="420" y2="180"/><line x1="0" y1="210" x2="420" y2="210"/></g><polygon points="30,180 150,180 60,90" fill="#e6f4e0" stroke="#2e9b4f" stroke-width="3" stroke-linejoin="round"/><polygon points="180,180 360,180 270,60" fill="#fff4d6" stroke="#ef7d1a" stroke-width="3" stroke-linejoin="round"/><text x="90" y="157" font-size="20" fill="#18222f" text-anchor="middle" font-weight="700">?</text><text x="270" y="148" font-size="20" fill="#18222f" text-anchor="middle" font-weight="700">?</text><text x="210" y="46.9" font-size="14" fill="#1b3a8a" text-anchor="middle" font-weight="700">jedes Beet: 12 m²</text></svg></div>
+    <div data-denkzeit="60" data-text="Hat Lina recht? Finde zwei verschiedene Dreiecke mit 12 m². Notiere g und h."></div>
+    <div data-methode="tps" data-minuten="1,1,1"></div>
+    <div data-tipps>
+      <div class="tipp">A = g · h : 2 = 12. Also muss g · h = 24 sein.</div>
+      <div class="tipp">Probiere der Reihe nach: g = 1, 2, 3, 4 … Welche Höhe passt?</div>
+    </div>
+    <div class="hinweis">Erwartet: g · h = 12 statt 24 · nur ein Dreieck gefunden. Vermutungen an der Tafel sammeln.</div>
+  </section>
+
+  <section class="folie" data-phase="Erarbeitung" data-minuten="6" data-sozialform="GA">
+    <div class="kennung">Erarbeitung · Gruppen<span class="eis" data-eis="E"></span></div>
+    <h2>Gruppenauftrag: Wir suchen alle!</h2>
+    <p class="auftrag">Zeichnet auf Karopapier (1 Kästchen = 1 m) möglichst viele <b>verschiedene</b> Dreiecke mit 12 m². Legt eine Tabelle an (g | h | Probe). Gestaltet ein Plakat: Wie viele Dreiecke gibt es? Begründet.</p>
+    <div data-methode="rollen"></div>
+    <div class="hinweis">Material: Karopapier, Plakat, Stifte, Lineal. Rollen: Zeichner/in, Rechner/in (Probe), Schreiber/in (Tabelle), Sprecher/in. Impuls für schnelle Gruppen: Darf die Spitze auch woanders sitzen?</div>
+  </section>
+
+  <section class="folie" data-phase="Erarbeitung" data-minuten="5">
+    <div class="kennung">Erarbeitung · Was passiert, wenn …?<span class="eis" data-eis="IS"></span></div>
+    <h2>Was passiert, wenn …?</h2>
+    <p class="auftrag">g = 6 und h = 4 sind fest. Schiebe nur die Spitze (v).</p>
+    <div data-figur='{"typ": "dreieck", "g": 6, "h": 4, "v": 3, "regler": ["v"], "bereich": {"v": [-3, 9]}, "zeige": ["hoehe", "flaeche", "umfang"], "an": ["hoehe", "flaeche", "umfang"]}'></div>
+    <div class="vernetzen schritt">A bleibt immer 12 – warum? Was passiert mit dem Umfang? Welches Beet braucht die wenigsten Randsteine?</div>
+  </section>
+
+  <section class="folie" data-sozialform="GA" data-phase="Ideen vergleichen" data-minuten="5">
+    <div class="kennung">Ideen vergleichen · Galeriegang</div>
+    <h2>Wir stellen vor</h2>
+    <p class="auftrag">Hängt eure Plakate auf. Geht herum. Vergleicht: Wer hat die meisten Dreiecke? Wer hat eine gute Begründung? Schreibt auf einen Klebezettel eine Frage oder ein Lob.</p>
+    <div data-methode="galeriegang" data-minuten="3,4,2,1"></div>
+    <p class="satzhilfe">Wir haben … Dreiecke gefunden, weil … · Uns ist aufgefallen, dass … · Bei eurem Plakat gefällt uns …</p>
+    <div class="hinweis">Zum Schluss 1–2 Sprecher/innen per 🎲: Wie viele Dreiecke gibt es? Ziel: „unendlich viele“ (Spitze verschieben) und die Paare mit g · h = 24.</div>
+  </section>
+
+  <section class="folie" data-sozialform="EA" data-phase="Sicherung">
+    <div class="kennung">Sicherung<span class="eis" data-eis="EIS"></span></div>
+    <h2>Gleiche Fläche – viele Dreiecke</h2>
+    <p class="auftrag">Schreibe den Merkkasten ins Heft. Löse dann das Lückenbeispiel.</p>
+    <div class="merk">
+      <h3>Merke</h3>
+      <ul><li>Für A = 12 m² muss <b>g · h = 24</b> sein: 2 · 12, 3 · 8, 4 · 6, 6 · 4, 8 · 3, 12 · 2 …</li><li>Verschiebt man die Spitze <b>parallel</b> zur Grundseite, bleiben g und h gleich – also bleibt <b>A gleich</b>. Der Umfang ändert sich.</li><li>Es gibt also <b>unendlich viele</b> Dreiecke mit 12 m².</li></ul>
+      <div class="formel">g · h = A · 2</div>
+      <div class="beispielaufgabe schritt"><b>Musterbeispiel:</b> A = 12 m², g = 4 m
+        <div class="schritte">g · h = 12 · 2 = 24<br>4 · h = 24 → h = 6 m<br>Probe: 4 · 6 : 2 = 12 ✔</div>
+      </div>
+    </div>
+    <div class="lueckenbeispiel schritt"><strong>Jetzt du:</strong> A = 10 m²: g · h = ___ · g = 5 m → h = ___ m</div>
+    <div class="hinweis">Lösung Lückenbeispiel: g · h = 20, h = 4 m.</div>
+  </section>
+
+  <section class="folie" data-ipad="gruen" data-phase="Übung">
+    <div class="kennung">Übung<span class="eis" data-eis="S"></span></div>
+    <h2>Jetzt rechnest du!</h2>
+    <p class="auftrag">Rechne auf dem Zettel oder im Heft – so weit du kommst. Die Nummern sind dieselben wie auf dem Zettel.</p>
+    <ol class="aufgaben">
+      <li data-niveau="mix" data-loesung="18 · 2 = 36; 36 : 6 = 6 cm"><span class="klein">Zettel 1:</span> A = 18 cm², g = 6 cm. Berechne h.</li>
+      <li data-niveau="1" data-loesung="24 : 4 = 6 cm Probe: 4 · 6 : 2 = 12 ✔"><span class="klein">Zettel 2b:</span> A = 12 cm². g = 4 cm. Wie lang muss h sein?</li>
+      <li data-niveau="2" data-loesung="g · h = 36. Mögliche Paare: 2 und 18 · 3 und 12 · 4 und 9 · 6 und 6 · 9 und 4 · 12 und 3 · 18 und 2 (Eure Lösungen können andere Paare sein.)"><span class="klein">Zettel 4a:</span> A = 18 cm², g = 9 cm. Wie lang muss h sein?</li>
+      <li data-niveau="3" data-loesung="6 · 8 : 2 = 24 cm² → doppelt so groß."><span class="klein">Zettel 5a:</span> Dreieck g = 6 cm, h = 4 cm (A = 12 cm²). Die Höhe wird verdoppelt. Wie groß ist A jetzt?</li>
+    </ol>
+    <p class="klein">Weiter: 📄 <a href="../zettel/stunde-08.pdf" target="_blank">Übungszettel (PDF)</a> · <a class="schuelerlink" href="../schueler/stunde-08.html" target="_blank">📱 Schülerseite</a> · 📖 Parallelo 8 S. 130 [BUCH: Nr. __]</p>
+    <div class="merk kompakt">
+      <h3>Merke</h3>
+      <div class="formel">g · h = A · 2</div>
+      <p>Spitze parallel verschieben → A bleibt gleich</p>
+      <div class="beispielaufgabe"><b>Beispiel:</b> A = 12 cm², g = 3 cm
+        <div class="schritte">g · h = 24<br>h = 24 : 3 = 8 cm</div>
+      </div>
+    </div>
+    <div class="hinweis">Lösungen einzeln aufdecken oder „Alle Lösungen zeigen“. Wer fertig ist: Zettel, Schülerseite oder Buch.</div>
+  </section>
+
+  <section class="folie" data-phase="Reflexion">
+    <div class="kennung">Zurück zum Problem · Reflexion</div>
+    <h2>Jetzt können wir es!</h2>
+    <div class="frage-gross">Wie viele verschiedene Dreiecke mit 12 m² gibt es?</div>
+    <p class="schritt"><strong>Antwort:</strong> Lina hat nicht recht: Es gibt unendlich viele Dreiecke mit 12 m². Viele Paare mit g · h = 24 – und bei jedem Paar kann man die Spitze verschieben. Der Umfang ist dann verschieden.</p>
+    <div class="exit-qr">
+      <div data-qr="../schueler/exit-08.html"></div>
+      <div>
+        <p style="margin-top:0;font-size:1.4rem"><strong>🎫 Exit-Ticket</strong></p>
+        <p>Scanne den Code. Gib dein <strong>Kürzel</strong> ein. Zeig mir am Ende deinen QR-Code.</p>
+        <p class="klein">Nächste Stunde: Das Parallelogramm – mit Schere und Papier</p>
+      </div>
+    </div>
+    <div class="hinweis">Vermutung vom Anfang zeigen: Wer lag richtig? Dann 4 Min. Exit-Ticket. „Ticket an der Tür“: QR-Codes beim Rausgehen scannen → Auswertung.</div>
+  </section>
+
+</div>
+<script src="../../../../praesentation.js?v=15"></script>
+<script src="../../../../qr.js"></script>
+<script src="../modelle.js?v=15"></script>
+</body>
+</html>

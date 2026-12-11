@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exit-Ticket: Zaun oder Boden? – Stunde 1</title>
+<link rel="stylesheet" href="../../../../schueler.css">
+<style>.frage svg { width: min(100%, 380px); height: auto; display: block; margin: .4rem 0; }</style>
+</head>
+<body>
+<header><div class="inner">
+  <div class="pfad"><a href="./">🗺️ Lernlandkarte</a> › <a href="stunde-01.html">Stunde 1</a> › Exit-Ticket</div>
+  <h1>🎫 Exit-Ticket</h1>
+  <p class="untertitel">Stunde 1 · Zaun oder Boden?</p>
+</div></header>
+<main>
+  <div id="exit"></div>
+</main>
+<script type="application/json" id="exit-daten">
+{
+  "lernziele": [
+    {
+      "text": "Ich kann Umfang und Flächeninhalt unterscheiden.",
+      "foerdern": "Zettel Nr. 3 + Schülerseite ● Basis",
+      "fordern": "Zettel Nr. 7 + [BUCH: Parallelo 8, S. 127 Nr. __]"
+    },
+    {
+      "text": "Ich kann Umfang und Flächeninhalt von Rechteck und Quadrat berechnen.",
+      "foerdern": "Zettel Nr. 1–2 + [BUCH: Parallelo 8, S. 126 Nr. __]",
+      "fordern": "Zettel Nr. 6 + Schülerseite ●●● Profi"
+    }
+  ],
+  "fehlertypen": {
+    "verwechselt": "Umfang und Flächeninhalt verwechselt",
+    "halb": "Beim Umfang nur zwei Seiten addiert",
+    "quadrat": "Beim Quadrat a · 2 statt a · a gerechnet"
+  },
+  "fragen": [
+    {
+      "lz": 0,
+      "typ": "auswahl",
+      "frage": "Du willst einen Garten einzäunen. Was musst du berechnen?",
+      "optionen": [
+        "den Umfang",
+        "den Flächeninhalt",
+        "beides"
+      ],
+      "loesung": 0,
+      "erklaerung": "Der Zaun ist der Rand → Umfang.",
+      "fehler": {
+        "1": "verwechselt",
+        "2": "verwechselt"
+      }
+    },
+    {
+      "lz": 1,
+      "typ": "zahl",
+      "frage": "Rechteck mit a = 9 cm und b = 4 cm. Berechne den <b>Umfang</b>.",
+      "einheit": "cm",
+      "loesung": 26,
+      "erklaerung": "u = 2 · 9 + 2 · 4 = 18 + 8 = 26 cm",
+      "fehler": [
+        {
+          "wert": 13,
+          "id": "halb"
+        },
+        {
+          "wert": 36,
+          "id": "verwechselt"
+        }
+      ]
+    },
+    {
+      "lz": 1,
+      "typ": "zahl",
+      "frage": "Rechteck mit a = 9 cm und b = 4 cm. Berechne den <b>Flächeninhalt</b>.",
+      "einheit": "cm²",
+      "loesung": 36,
+      "erklaerung": "A = 9 · 4 = 36 cm²",
+      "fehler": [
+        {
+          "wert": 26,
+          "id": "verwechselt"
+        },
+        {
+          "wert": 13,
+          "id": "verwechselt"
+        }
+      ]
+    },
+    {
+      "lz": 1,
+      "typ": "zahl",
+      "frage": "Quadrat mit a = 7 m. Berechne den <b>Flächeninhalt</b>.",
+      "einheit": "m²",
+      "loesung": 49,
+      "erklaerung": "A = 7 · 7 = 49 m²",
+      "fehler": [
+        {
+          "wert": 14,
+          "id": "quadrat"
+        },
+        {
+          "wert": 28,
+          "id": "verwechselt"
+        }
+      ]
+    }
+  ],
+  "titel": "Zaun oder Boden?",
+  "stunde": 1
+}
+</script>
+<script src="../../../../qr.js"></script>
+<script src="../../../../exit-ticket.js"></script>
+</body>
+</html>

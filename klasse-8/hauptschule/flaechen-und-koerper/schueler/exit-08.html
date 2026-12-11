@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exit-Ticket: Gleiche Fläche – gleiches Dreieck? – Stunde 8</title>
+<link rel="stylesheet" href="../../../../schueler.css">
+<style>.frage svg { width: min(100%, 380px); height: auto; display: block; margin: .4rem 0; }</style>
+</head>
+<body>
+<header><div class="inner">
+  <div class="pfad"><a href="./">🗺️ Lernlandkarte</a> › <a href="stunde-08.html">Stunde 8</a> › Exit-Ticket</div>
+  <h1>🎫 Exit-Ticket</h1>
+  <p class="untertitel">Stunde 8 · Gleiche Fläche – gleiches Dreieck?</p>
+</div></header>
+<main>
+  <div id="exit"></div>
+</main>
+<script type="application/json" id="exit-daten">
+{
+  "lernziele": [
+    {
+      "text": "Ich kann systematisch probieren und eine Tabelle anlegen.",
+      "foerdern": "Zettel Nr. 2 + Schülerseite ● Basis",
+      "fordern": "Zettel Nr. 4 + 6"
+    },
+    {
+      "text": "Ich kann eine Vermutung prüfen und mein Ergebnis erklären.",
+      "foerdern": "Zettel Nr. 3",
+      "fordern": "Zettel Nr. 5 + [BUCH: Parallelo 8, S. 130 Nr. __]"
+    }
+  ],
+  "fehlertypen": {
+    "mal2": "g · h = A statt g · h = A · 2 gerechnet",
+    "form": "Gedacht: andere Form = anderer Flächeninhalt",
+    "falsch": "Paar nicht mit der Probe geprüft"
+  },
+  "fragen": [
+    {
+      "lz": 0,
+      "typ": "zahl",
+      "frage": "Ein Dreieck soll A = 12 cm² haben. Die Grundseite ist g = 4 cm. Wie lang muss h sein?",
+      "einheit": "cm",
+      "loesung": 6,
+      "erklaerung": "g · h = 24; 24 : 4 = 6 cm",
+      "fehler": [
+        {
+          "wert": 3,
+          "id": "mal2"
+        }
+      ]
+    },
+    {
+      "lz": 0,
+      "typ": "auswahl",
+      "frage": "Welches Paar passt zu A = 10 cm²?",
+      "optionen": [
+        "g = 4 cm, h = 5 cm",
+        "g = 2 cm, h = 5 cm",
+        "g = 10 cm, h = 10 cm"
+      ],
+      "loesung": 0,
+      "erklaerung": "4 · 5 : 2 = 10 ✔",
+      "fehler": {
+        "1": "mal2",
+        "2": "falsch"
+      }
+    },
+    {
+      "lz": 1,
+      "typ": "auswahl",
+      "frage": "Die Spitze eines Dreiecks wird parallel zur Grundseite verschoben. Was passiert mit dem Flächeninhalt?",
+      "optionen": [
+        "Er bleibt gleich.",
+        "Er wird größer.",
+        "Er wird kleiner."
+      ],
+      "loesung": 0,
+      "erklaerung": "g und h bleiben gleich, also bleibt A gleich.",
+      "fehler": {
+        "1": "form",
+        "2": "form"
+      }
+    }
+  ],
+  "titel": "Gleiche Fläche – gleiches Dreieck?",
+  "stunde": 8
+}
+</script>
+<script src="../../../../qr.js"></script>
+<script src="../../../../exit-ticket.js"></script>
+</body>
+</html>

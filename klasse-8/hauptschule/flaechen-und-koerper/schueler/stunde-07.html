@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Üben: Wimpel für das Schulfest – Stunde 7</title>
+<link rel="stylesheet" href="../../../../schueler.css">
+<style>
+  .zref { display: inline-block; font-size: .8em; font-weight: 700; color: #1b3a8a; background: #eaf3fe; border: 1px solid #b9d5f5; border-radius: 8px; padding: 0 .45em; margin-bottom: .25em; }
+  .bild svg { width: min(100%, 420px); height: auto; display: block; margin: .4rem 0; }
+  .zettel-link { display: inline-block; background: #fff8d6; border: 1.5px solid #e0b000; border-radius: 10px; padding: .35rem .8rem; font-weight: 700; text-decoration: none; color: #4d3d00; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <div class="pfad"><a href="./">🗺️ Lernlandkarte</a> › Stunde 7</div>
+  <h1>Üben: Wimpel für das Schulfest</h1>
+  <p class="untertitel">Stunde 7 · Sachaufgaben mit Dreiecken · rückwärts rechnen</p>
+</div></header>
+<main>
+  <div class="box">
+    <strong>📚 Wörter für heute:</strong> Wimpel (kleine dreieckige Fahne) · Grundseite g · Höhe h · rückwärts rechnen · Umkehrrechnung · Probe · 1 m² = 10 000 cm²<br>
+    <span class="klein">💬 So kannst du es aufschreiben: „Gegeben ist …, gesucht ist … . Ich rechne …“</span>
+  </div>
+  <p><a class="zettel-link" href="../zettel/stunde-07.pdf" target="_blank">📄 Übungszettel zum Ausdrucken (PDF)</a>
+     <span class="klein">Auf dem Zettel stehen dieselben Aufgaben mit denselben Nummern – mit Platz zum Rechnen, Hilfekarten und Lösungen.</span></p>
+  <div id="ziele"></div>
+
+  <h2>✏️ Aufgaben</h2>
+  <div class="box merkkasten">
+    <h3>📘 Merke</h3>
+    <p>Rückwärts rechnen: Aus A und g findest du h. Erst <b>A mal 2</b> (das ganze Rechteck), dann <b>durch g</b>.</p>
+    <div class="formel">h = A · 2 : g &nbsp;&nbsp;|&nbsp;&nbsp; g = A · 2 : h</div>
+    <div class="beispielaufgabe">
+      <strong>Beispiel:</strong> A = 24 cm², g = 8 cm
+      <div class="schritte">24 · 2 = 48<br>48 : 8 = 6 → h = 6 cm<br>Probe: 8 · 6 : 2 = 24 ✔</div>
+    </div>
+  </div>
+  <p class="klein">Rechne jede Aufgabe zuerst im Heft oder auf dem Zettel. Trage dann dein Ergebnis ein und prüfe es. Nur die Zahl eintragen, die Einheit steht schon da.</p>
+  <div id="niveaus"></div>
+  <div id="fortschritt"></div>
+  <div id="aufgaben"></div>
+
+  <h2>📖 Weiterarbeit im Buch</h2>
+  <div class="box buch">
+    <h3>Parallelo 8</h3>
+    <ul><li>● Basis: [BUCH: Parallelo 8, S. 129 Nr. __]</li><li>●● Standard: [BUCH: Parallelo 8, S. 130 Nr. __]</li><li>●●● Profi: [BUCH: Parallelo 8, S. 130 Nr. __]</li></ul>
+    <p class="klein">Fertig mit den Aufgaben oben? Dann rechne im Buch weiter.</p>
+  </div>
+
+  <h2>Wie sicher bist du jetzt?</h2>
+  <div id="ampel"></div>
+  <p><a href="exit-07.html">🎫 Weiter zum Exit-Ticket →</a> · <a href="./">← Lernlandkarte</a></p>
+</main>
+<script>
+// Erzeugt mit _quelle/bauen.py – Aufgaben = Übungszettel stunde-07.pdf (gleiche Nummern)
+window.SEITE = {
+  "speicher": "mathe-k8-hs-fk",
+  "stunde": 7,
+  "lernziele": [
+    "Sachaufgaben mit Dreiecken in Schritten lösen",
+    "aus A und g die Höhe h berechnen"
+  ],
+  "ichKann": [
+    "Ich kann Sachaufgaben mit Dreiecken in Schritten lösen.",
+    "Ich kann aus A und g die Höhe h berechnen."
+  ],
+  "aufgaben": [
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 1 · Fit bleiben</span><br>🔀 Fit bleiben: Ein Dreieck hat die Seiten 7 cm, 8 cm und 9 cm. Berechne den Umfang. ",
+      "loesung": 24,
+      "tipps": [
+        "u = a + b + c"
+      ],
+      "erklaerung": "u = 7 + 8 + 9 = <b>24 cm</b>",
+      "einheit": "cm"
+    },
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 2a · Die Höhe rückwärts</span><br>Ein Dreieck hat A = 20 cm² und g = 5 cm. Berechne h.",
+      "loesung": 8,
+      "tipps": [
+        "Rückwärts in 2 Schritten:",
+        "① <span class='math'>A · 2</span> (das ganze Rechteck)",
+        "② durch die bekannte Seite teilen",
+        "Probe: <span class='math'>g · h : 2 = A</span>?"
+      ],
+      "erklaerung": "20 · 2 = 40; 40 : 5 = <b>8 cm</b> <span class='ok'>Probe: 5 · 8 : 2 = 20 ✔</span>",
+      "einheit": "cm"
+    },
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 2b · Die Höhe rückwärts</span><br>Ein Dreieck hat A = 18 m² und g = 6 m. Berechne h.",
+      "loesung": 6,
+      "tipps": [
+        "Rückwärts in 2 Schritten:",
+        "① <span class='math'>A · 2</span> (das ganze Rechteck)",
+        "② durch die bekannte Seite teilen",
+        "Probe: <span class='math'>g · h : 2 = A</span>?"
+      ],
+      "erklaerung": "18 · 2 = 36; 36 : 6 = <b>6 m</b> <span class='ok'>Probe: 6 · 6 : 2 = 18 ✔</span>",
+      "einheit": "m"
+    },
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 2c · Die Höhe rückwärts</span><br>Ein Dreieck hat A = 35 cm² und g = 10 cm. Berechne h.",
+      "loesung": 7,
+      "tipps": [
+        "Rückwärts in 2 Schritten:",
+        "① <span class='math'>A · 2</span> (das ganze Rechteck)",
+        "② durch die bekannte Seite teilen",
+        "Probe: <span class='math'>g · h : 2 = A</span>?"
+      ],
+      "erklaerung": "35 · 2 = 70; 70 : 10 = <b>7 cm</b> <span class='ok'>Probe: 10 · 7 : 2 = 35 ✔</span>",
+      "einheit": "cm"
+    },
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 3 · Die Grundseite rückwärts</span><br>Ein Dreieck hat A = 24 cm² und h = 4 cm. Berechne die Grundseite g. ",
+      "loesung": 12,
+      "tipps": [
+        "Rückwärts in 2 Schritten:",
+        "① <span class='math'>A · 2</span> (das ganze Rechteck)",
+        "② durch die bekannte Seite teilen",
+        "Probe: <span class='math'>g · h : 2 = A</span>?"
+      ],
+      "erklaerung": "24 · 2 = 48; 48 : 4 = <b>12 cm</b> <span class='ok'>Probe: 12 · 4 : 2 = 24 ✔</span>",
+      "einheit": "cm"
+    },
+    {
+      "niveau": 2,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 4a · Das Verkehrsschild</span><br>Ein dreieckiges Verkehrsschild hat die Grundseite g = 60 cm und die Höhe h = 52 cm. <b>a)</b> Wie groß ist das Schild in cm²?",
+      "loesung": 1560,
+      "tipps": [
+        "Erst <span class='math'>A = g · h : 2</span> in cm².",
+        "Dann eine Stufe nach links: cm² → dm² (: 100)."
+      ],
+      "erklaerung": "A = 60 cm · 52 cm : 2 = 3 120 cm² : 2 = <b>1 560 cm²</b>",
+      "einheit": "cm²"
+    },
+    {
+      "niveau": 2,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 4b · Das Verkehrsschild</span><br>Ein dreieckiges Verkehrsschild hat die Grundseite g = 60 cm und die Höhe h = 52 cm. <b>b)</b> Rechne in dm² um.",
+      "loesung": 15.6,
+      "tipps": [
+        "Erst <span class='math'>A = g · h : 2</span> in cm².",
+        "Dann eine Stufe nach links: cm² → dm² (: 100)."
+      ],
+      "erklaerung": "1 560 : 100 = <b>15,6 dm²</b>",
+      "einheit": "dm²"
+    },
+    {
+      "niveau": 2,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 5 · Das Zelt</span><br>Die Vorderseite und die Rückseite eines Zeltes sind Dreiecke: g = 2 m, h = 1,5 m. Wie viel Stoff braucht man für beide Seiten zusammen?",
+      "loesung": 3,
+      "tipps": [
+        "Erst <b>eine</b> Seite ausrechnen.",
+        "Dann: Wie viele Seiten gibt es?"
+      ],
+      "erklaerung": "Eine Seite: 2 m · 1,5 m : 2 = 1,5 m². Beide Seiten: 2 · 1,5 m² = <b>3 m²</b>",
+      "einheit": "m²"
+    },
+    {
+      "niveau": 2,
+      "typ": "auswahl",
+      "frage": "<span class=\"zref\">📄 Zettel 6a · Fehlerdetektiv</span><br>Paul soll h berechnen: A = 30 cm², g = 10 cm. Er rechnet: <span class='math'>h = 30 : 10 = 3 cm</span> <b>a)</b> Mache die Probe. Was hat Paul falsch gemacht?",
+      "loesung": 0,
+      "tipps": [
+        "Setze Pauls h in die Formel ein: <span class='math'>10 · 3 : 2 = ?</span>",
+        "Kommt 30 heraus?"
+      ],
+      "erklaerung": "Probe: 10 · 3 : 2 = 15 – nicht 30. Paul hat vergessen, A mal 2 zu rechnen.",
+      "optionen": [
+        "Er hat vergessen, A mal 2 zu rechnen.",
+        "Er hätte 30 − 10 rechnen müssen.",
+        "Alles ist richtig."
+      ]
+    },
+    {
+      "niveau": 2,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 6b · Fehlerdetektiv</span><br>Rechne richtig: A = 30 cm², g = 10 cm. h = ?",
+      "loesung": 6,
+      "tipps": [
+        "Setze Pauls h in die Formel ein: <span class='math'>10 · 3 : 2 = ?</span>",
+        "Kommt 30 heraus?"
+      ],
+      "erklaerung": "30 · 2 = 60; 60 : 10 = <b>6 cm</b> <span class='ok'>Probe: 10 · 6 : 2 = 30 ✔</span>",
+      "einheit": "cm"
+    },
+    {
+      "niveau": 3,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 7a · Der Giebel mit Fenster</span><br>Ein Giebel hat g = 8 m und h = 5 m. Darin ist ein Fenster: 2 m breit, 1 m hoch. Das Fenster wird nicht gestrichen. 1 Liter Farbe reicht für 6 m². <b>a)</b> Wie viele m² werden gestrichen?<div class=\"bild\"><svg class=\"\" viewBox=\"0 0 240 168\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Inter, system-ui, sans-serif\"><rect width=\"240\" height=\"168\" fill=\"#fff\"/><g stroke=\"#d5dbe3\" stroke-width=\"1\"><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"168\"/><line x1=\"24\" y1=\"0\" x2=\"24\" y2=\"168\"/><line x1=\"48\" y1=\"0\" x2=\"48\" y2=\"168\"/><line x1=\"72\" y1=\"0\" x2=\"72\" y2=\"168\"/><line x1=\"96\" y1=\"0\" x2=\"96\" y2=\"168\"/><line x1=\"120\" y1=\"0\" x2=\"120\" y2=\"168\"/><line x1=\"144\" y1=\"0\" x2=\"144\" y2=\"168\"/><line x1=\"168\" y1=\"0\" x2=\"168\" y2=\"168\"/><line x1=\"192\" y1=\"0\" x2=\"192\" y2=\"168\"/><line x1=\"216\" y1=\"0\" x2=\"216\" y2=\"168\"/><line x1=\"240\" y1=\"0\" x2=\"240\" y2=\"168\"/><line x1=\"0\" y1=\"0\" x2=\"240\" y2=\"0\"/><line x1=\"0\" y1=\"24\" x2=\"240\" y2=\"24\"/><line x1=\"0\" y1=\"48\" x2=\"240\" y2=\"48\"/><line x1=\"0\" y1=\"72\" x2=\"240\" y2=\"72\"/><line x1=\"0\" y1=\"96\" x2=\"240\" y2=\"96\"/><line x1=\"0\" y1=\"120\" x2=\"240\" y2=\"120\"/><line x1=\"0\" y1=\"144\" x2=\"240\" y2=\"144\"/><line x1=\"0\" y1=\"168\" x2=\"240\" y2=\"168\"/></g><polygon points=\"24,144 216,144 120,24\" fill=\"#ffe3c2\" stroke=\"#d9480f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polygon points=\"96,120 144,120 144,96 96,96\" fill=\"#fff\" stroke=\"#1b3a8a\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><text x=\"120\" y=\"160.9\" font-size=\"14\" fill=\"#18222f\" text-anchor=\"middle\" font-weight=\"700\">8 m</text><line x1=\"120\" y1=\"24\" x2=\"120\" y2=\"96\" stroke=\"#d9480f\" stroke-width=\"2\" stroke-dasharray=\"7 4\"/><text x=\"126\" y=\"66.95\" font-size=\"13\" fill=\"#d9480f\" text-anchor=\"start\" font-weight=\"700\">5 m</text></svg></div>",
+      "loesung": 18,
+      "tipps": [
+        "Ganzer Giebel minus Fenster.",
+        "Giebel: Dreieck · Fenster: Rechteck.",
+        "Dann: m² : 6 = Liter."
+      ],
+      "erklaerung": "Giebel: 8 · 5 : 2 = 20 m². Fenster: 2 · 1 = 2 m². 20 − 2 = <b>18 m²</b>",
+      "einheit": "m²"
+    },
+    {
+      "niveau": 3,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 7b · Der Giebel mit Fenster</span><br>Ein Giebel hat g = 8 m und h = 5 m. Darin ist ein Fenster: 2 m breit, 1 m hoch. Das Fenster wird nicht gestrichen. 1 Liter Farbe reicht für 6 m². <b>b)</b> Wie viele Liter Farbe braucht man?",
+      "loesung": 3,
+      "tipps": [
+        "Ganzer Giebel minus Fenster.",
+        "Giebel: Dreieck · Fenster: Rechteck.",
+        "Dann: m² : 6 = Liter."
+      ],
+      "erklaerung": "18 : 6 = <b>3 Liter</b>",
+      "einheit": "Liter"
+    },
+    {
+      "niveau": 3,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 8 · Gleich groß</span><br>Ein Rechteck ist 6 cm lang und 4 cm breit. Ein Dreieck mit g = 8 cm ist genauso groß wie das Rechteck. Wie hoch ist das Dreieck? ",
+      "loesung": 6,
+      "tipps": [
+        "Erst die Fläche des Rechtecks.",
+        "Das Dreieck hat dieselbe Fläche.",
+        "Dann rückwärts: <span class='math'>A · 2 : g</span>"
+      ],
+      "erklaerung": "Rechteck: 6 · 4 = 24 cm². Dreieck: 24 · 2 = 48; 48 : 8 = <b>6 cm</b> <span class='ok'>Probe: 8 · 6 : 2 = 24 ✔</span>",
+      "einheit": "cm"
+    }
+  ]
+};
+</script>
+<script src="../../../../schueler.js"></script>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stunde 7: Wimpel für das Schulfest – Flächen- und Körperberechnung</title>
+<link rel="stylesheet" href="../../../../praesentation.css?v=15">
+<style>
+  .exit-qr { display: flex; gap: 1.5rem; align-items: center; }
+  .exit-qr [data-qr] svg { width: 200px; height: 200px; display: block; border-radius: 8px; }
+  .skizze { width: min(100%, 560px); height: auto; max-height: 30vh; display: block; margin: .3rem auto; flex-shrink: 0; }
+  .skizze-gross { width: min(100%, 760px); height: auto; max-height: 42vh; display: block; margin: .3rem auto; }
+  .material-wiederholt .skizze { max-height: 19vh; }
+  ol.aufgaben .klein { font-size: .75em; color: #5b6475; }
+  .platzhalter { background: #fff3bf; border-radius: 4px; padding: 0 .3rem; font-family: ui-monospace, monospace; font-size: .9em; }
+</style>
+</head>
+<!-- Erzeugt mit _quelle/bauen.py aus inhalt_s07.py – Änderungen bitte dort machen. -->
+<body data-problemfrage="Reicht 1 m² Stoff für 20 Wimpel?"
+      data-phasen='[["Abrufen", 3], ["Problem", 7], ["Erarbeitung", 11], ["Ideen vergleichen", 5], ["Sicherung", 6], ["Übung", 7], ["Reflexion", 6]]'>
+
+<div class="leiste">
+  <div class="pfad"><a href="../../../../">Start</a> › <a href="../../../">Klasse 8</a> › <a href="../../">Hauptschule</a> › <a href="../">Flächen- und Körperberechnung</a> › Stunde 7</div>
+</div>
+
+<aside class="wortspeicher"
+  data-woerter='["Wimpel (kleine dreieckige Fahne)", "Grundseite g", "Höhe h", "rückwärts rechnen", "Umkehrrechnung", "Probe", "1 m² = 10 000 cm²"]'
+  data-saetze='["Ich vermute, dass …", "Ich habe so gerechnet: …", "Das sieht man daran, dass …", "Ich stimme zu / nicht zu, weil …"]'></aside>
+
+<div class="buehne">
+
+  <section class="folie" data-phase="Abrufen" data-sozialform="EA" data-ipad="rot">
+    <div class="kennung">Flächen- und Körperberechnung · Stunde 7 · Warm-up</div>
+    <h2>Was weißt du noch?</h2>
+    <p class="auftrag">Exit-Ticket von letzter Stunde: Dreieck mit den Seiten 5 cm, 5 cm und 6 cm, Höhe 4 cm. Wie groß ist der Umfang?</p>
+    <div data-abstimmung='["20 cm", "16 cm", "12 cm²", "150 cm"]' data-loesung="1"></div>
+    <div class="hinweis">Alle halten gleichzeitig die ABCD-Karte hoch. Begründungen per 🎲 einholen, nicht per Melden.</div>
+  </section>
+
+  <section class="folie" data-phase="Problem" data-minuten="2">
+    <div class="kennung">Problem<span class="leitmodell">Leitmodell: Rechteck-Trick</span></div>
+    <h2>Die Wimpelkette</h2>
+    <div class="problem">
+      <div class="label">Situation</div><br>
+      Für das Schulfest nähen wir eine Wimpelkette mit 20 Wimpeln. Jeder Wimpel ist ein Dreieck: oben 20 cm breit und 30 cm lang (das ist die Höhe). Wir haben 1 m² Stoff.
+    </div>
+    <div class="frage-gross">Reicht 1 m² Stoff für 20 Wimpel?</div>
+    <svg class="skizze" viewBox="0 0 600 160" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif"><path d="M10,22 Q300,58 590,22" fill="none" stroke="#18222f" stroke-width="2.5"/><polygon points="20,29 60,29 40,89" fill="#ef7d1a" stroke="#18222f" stroke-width="1.5"/><polygon points="88,41 128,41 108,101" fill="#1f5fd1" stroke="#18222f" stroke-width="1.5"/><polygon points="156,50 196,50 176,110" fill="#2e9b4f" stroke="#18222f" stroke-width="1.5"/><polygon points="224,55 264,55 244,115" fill="#ffd43b" stroke="#18222f" stroke-width="1.5"/><polygon points="292,56 332,56 312,116" fill="#d9480f" stroke="#18222f" stroke-width="1.5"/><polygon points="360,54 400,54 380,114" fill="#1f5fd1" stroke="#18222f" stroke-width="1.5"/><polygon points="428,47 468,47 448,107" fill="#ef7d1a" stroke="#18222f" stroke-width="1.5"/><polygon points="496,37 536,37 516,97" fill="#2e9b4f" stroke="#18222f" stroke-width="1.5"/><text x="300" y="150" font-size="16" font-weight="700" text-anchor="middle" fill="#18222f">ein Wimpel: oben 20 cm breit, 30 cm lang</text></svg>
+    <div class="hinweis">Frage vorlesen lassen. Vermutung per Handzeichen an der Tafel festhalten – Auflösung am Ende.</div>
+  </section>
+
+  <section class="folie" data-phase="Problem" data-minuten="2">
+    <div class="kennung">Problem · Was fehlt uns?</div>
+    <h2>Können wir das schon?</h2>
+    <div class="bekannt-gesucht">
+      <div class="bekannt">20 Wimpel · g = 20 cm · h = 30 cm<br>Stoff: 1 m²</div>
+      <div class="gesucht">Stoff für 20 Wimpel → mit 1 m² vergleichen</div>
+    </div>
+    <div class="luecke schritt">Einen Wimpel können wir ausrechnen. Aber dann 20 Wimpel in cm² – und wie vergleichen wir cm² mit m²?</div>
+    <div class="lernziele schritt">
+      <div class="titel">🎯 Heute lernst du …</div>
+      <ul><li>Ich kann Sachaufgaben mit Dreiecken in Schritten lösen.</li><li>Ich kann aus A und g die Höhe h berechnen.</li></ul>
+    </div>
+    <div class="hinweis">„Was fehlt uns noch?“ erst von Schülern formulieren lassen (🎲), dann aufdecken.</div>
+  </section>
+
+  <section class="folie" data-phase="Problem" data-minuten="3" data-sozialform="PA">
+    <div class="kennung">Eigene Lösung</div>
+    <h2>Was meinst du?</h2>
+    <div class="auftrag aufgabe-wiederholt"><strong>Die Aufgabe:</strong> Für das Schulfest nähen wir eine Wimpelkette mit 20 Wimpeln. Jeder Wimpel ist ein Dreieck: oben 20 cm breit und 30 cm lang (das ist die Höhe). Wir haben 1 m² Stoff.<br><strong>Frage:</strong> Reicht 1 m² Stoff für 20 Wimpel?</div>
+    <div class="material-wiederholt"><svg class="skizze" viewBox="0 0 600 160" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif"><path d="M10,22 Q300,58 590,22" fill="none" stroke="#18222f" stroke-width="2.5"/><polygon points="20,29 60,29 40,89" fill="#ef7d1a" stroke="#18222f" stroke-width="1.5"/><polygon points="88,41 128,41 108,101" fill="#1f5fd1" stroke="#18222f" stroke-width="1.5"/><polygon points="156,50 196,50 176,110" fill="#2e9b4f" stroke="#18222f" stroke-width="1.5"/><polygon points="224,55 264,55 244,115" fill="#ffd43b" stroke="#18222f" stroke-width="1.5"/><polygon points="292,56 332,56 312,116" fill="#d9480f" stroke="#18222f" stroke-width="1.5"/><polygon points="360,54 400,54 380,114" fill="#1f5fd1" stroke="#18222f" stroke-width="1.5"/><polygon points="428,47 468,47 448,107" fill="#ef7d1a" stroke="#18222f" stroke-width="1.5"/><polygon points="496,37 536,37 516,97" fill="#2e9b4f" stroke="#18222f" stroke-width="1.5"/><text x="300" y="150" font-size="16" font-weight="700" text-anchor="middle" fill="#18222f">ein Wimpel: oben 20 cm breit, 30 cm lang</text></svg></div>
+    <div data-denkzeit="60" data-text="Wie viel Stoff brauchen 20 Wimpel? Reicht 1 m²? Schreibe deinen Lösungsplan auf."></div>
+    <div data-methode="tps" data-minuten="1,1,1"></div>
+    <div data-tipps>
+      <div class="tipp">Rechne zuerst einen Wimpel aus.</div>
+      <div class="tipp">1 m² = 100 dm² = 10 000 cm².</div>
+    </div>
+    <div class="hinweis">Erwartet: Halbieren vergessen (12 000 cm² → reicht nicht) · Einheiten falsch umgerechnet. Beim Vergleichen aufgreifen.</div>
+  </section>
+
+  <section class="folie" data-phase="Erarbeitung" data-minuten="6" data-sozialform="GA">
+    <div class="kennung">Erarbeitung · Gruppen<span class="eis" data-eis="E"></span></div>
+    <h2>Das Schnittmuster</h2>
+    <p class="auftrag">Unser Stoff im Maßstab 1 : 10: ein Quadrat 10 cm × 10 cm (das sind 1 m × 1 m). Ein Wimpel ist dann 2 cm breit und 3 cm hoch. Zeichnet so viele Wimpel wie möglich hinein. Passen 20?</p>
+    
+    <div class="hinweis">Material: Karopapier, Lineal. Tipp für Gruppen, die feststecken: abwechselnd Spitze nach oben und nach unten legen. 2–4 Schnittmuster mit 📷 fotografieren.</div>
+  </section>
+
+  <section class="folie" data-phase="Erarbeitung" data-minuten="5">
+    <div class="kennung">Erarbeitung · Was passiert, wenn …?<span class="eis" data-eis="IS"></span></div>
+    <h2>Rückwärts: Was passiert, wenn …?</h2>
+    <p class="auftrag">Stelle das Modell so ein: g = 6 und A = 12. Wie groß muss h sein? Vermute zuerst.</p>
+    <div data-figur='{"typ": "dreieck", "g": 6, "h": 2, "v": 2, "regler": ["g", "h"], "zeige": ["hoehe", "trick", "flaeche"], "an": ["hoehe", "flaeche"]}'></div>
+    <div class="vernetzen schritt">Wie kommst du ohne Probieren auf h? Tipp: Das Rechteck (Trick einschalten) ist doppelt so groß wie das Dreieck.</div>
+  </section>
+
+  <section class="folie" data-phase="Ideen vergleichen" data-layout="einspaltig">
+    <div class="kennung">Ideen vergleichen · Eure Lösungen</div>
+    <h2>Was ist gleich, was ist anders?</h2>
+    <p class="auftrag">Wer sagt „reicht“, wer „reicht nicht“? Zeigt eure Rechnung und euer Schnittmuster.</p>
+    <div data-loesungswand="4"></div>
+    <p class="satzhilfe">Lösung … ist richtig, weil … · Bei Lösung … ist der Fehler …</p>
+    <div class="hinweis">„Freischalten“ erst hier. Gezielt zeigen: 20 · 20 · 30 = 12 000 cm² (Halbieren vergessen) · richtig 6 000 cm² = 0,6 m² · ein Schnittmuster, auf dem 20 Wimpel passen. Fotos werden nicht gespeichert.</div>
+  </section>
+
+  <section class="folie" data-sozialform="EA" data-phase="Sicherung">
+    <div class="kennung">Sicherung<span class="eis" data-eis="EIS"></span></div>
+    <h2>Rückwärts rechnen beim Dreieck</h2>
+    <p class="auftrag">Schreibe den Merkkasten ins Heft. Löse dann das Lückenbeispiel.</p>
+    <div class="merk">
+      <h3>Merke</h3>
+      <ul><li>Sachaufgabe: erst <b>ein</b> Dreieck, dann mal Anzahl, dann Einheiten vergleichen.</li><li>Rückwärts: Aus A und g findest du h. Erst <b>A · 2</b> (das Rechteck), dann <b>: g</b>.</li></ul>
+      <div class="formel">h = A · 2 : g &nbsp;&nbsp;|&nbsp;&nbsp; g = A · 2 : h</div>
+      <div class="beispielaufgabe schritt"><b>Musterbeispiel:</b> Wimpel g = 20 cm, h = 30 cm, 20 Stück · und: A = 24 cm², g = 8 cm, h = ?
+        <div class="schritte">Ein Wimpel: 20 · 30 : 2 = 300 cm² · 20 Wimpel: 6 000 cm² = 0,6 m² → reicht<br>Rückwärts: 24 · 2 = 48 · 48 : 8 = 6 → h = 6 cm (Probe: 8 · 6 : 2 = 24 ✔)</div>
+      </div>
+    </div>
+    <div class="lueckenbeispiel schritt"><strong>Jetzt du:</strong> A = 15 cm², g = 5 cm → h = ___ · 2 : ___ = ___ cm</div>
+    <div class="hinweis">Lösung Lückenbeispiel: 15 · 2 = 30, 30 : 5 = 6 cm.</div>
+  </section>
+
+  <section class="folie" data-ipad="gruen" data-phase="Übung">
+    <div class="kennung">Übung<span class="eis" data-eis="S"></span></div>
+    <h2>Jetzt rechnest du!</h2>
+    <p class="auftrag">Rechne auf dem Zettel oder im Heft – so weit du kommst. Die Nummern sind dieselben wie auf dem Zettel.</p>
+    <ol class="aufgaben">
+      <li data-niveau="1" data-loesung="20 · 2 = 40; 40 : 5 = 8 cm Probe: 5 · 8 : 2 = 20 ✔"><span class="klein">Zettel 2a:</span> A = 20 cm², g = 5 cm. Berechne h.</li>
+      <li data-niveau="1" data-loesung="18 · 2 = 36; 36 : 6 = 6 m Probe: 6 · 6 : 2 = 18 ✔"><span class="klein">Zettel 2b:</span> A = 18 m², g = 6 m. Berechne h.</li>
+      <li data-niveau="2" data-loesung="1 560 : 100 = 15,6 dm²"><span class="klein">Zettel 4b:</span> Ein Schild hat A = 1 560 cm². Rechne in dm² um.</li>
+      <li data-niveau="2" data-loesung="30 · 2 = 60; 60 : 10 = 6 cm Probe: 10 · 6 : 2 = 30 ✔"><span class="klein">Zettel 6b:</span> Paul: A = 30 cm², g = 10 cm, h = 30 : 10 = 3 cm. Rechne richtig.</li>
+      <li data-niveau="3" data-loesung="Rechteck: 6 · 4 = 24 cm². Dreieck: 24 · 2 = 48; 48 : 8 = 6 cm Probe: 8 · 6 : 2 = 24 ✔"><span class="klein">Zettel 8:</span> Ein Dreieck mit g = 8 cm ist so groß wie ein Rechteck 6 cm × 4 cm. Wie lang ist h?</li>
+    </ol>
+    <p class="klein">Weiter: 📄 <a href="../zettel/stunde-07.pdf" target="_blank">Übungszettel (PDF)</a> · <a class="schuelerlink" href="../schueler/stunde-07.html" target="_blank">📱 Schülerseite</a> · 📖 Parallelo 8 S. 130 [BUCH: Nr. __]</p>
+    <div class="merk kompakt">
+      <h3>Merke</h3>
+      <div class="formel">h = A · 2 : g</div>
+      <p>Probe: g · h : 2 = A?</p>
+      <div class="beispielaufgabe"><b>Beispiel:</b> A = 20 cm², g = 10 cm
+        <div class="schritte">20 · 2 = 40<br>40 : 10 = 4 → h = 4 cm</div>
+      </div>
+    </div>
+    <div class="hinweis">Lösungen einzeln aufdecken oder „Alle Lösungen zeigen“. Wer fertig ist: Zettel, Schülerseite oder Buch.</div>
+  </section>
+
+  <section class="folie" data-phase="Reflexion">
+    <div class="kennung">Zurück zum Problem · Reflexion</div>
+    <h2>Jetzt können wir es!</h2>
+    <div class="frage-gross">Reicht 1 m² Stoff für 20 Wimpel?</div>
+    <p class="schritt"><strong>Antwort:</strong> Ja. Ein Wimpel: 20 cm · 30 cm : 2 = 300 cm². 20 Wimpel: 6 000 cm² = 0,6 m². 1 m² reicht – auch mit etwas Verschnitt.</p>
+    <div class="exit-qr">
+      <div data-qr="../schueler/exit-07.html"></div>
+      <div>
+        <p style="margin-top:0;font-size:1.4rem"><strong>🎫 Exit-Ticket</strong></p>
+        <p>Scanne den Code. Gib dein <strong>Kürzel</strong> ein. Zeig mir am Ende deinen QR-Code.</p>
+        <p class="klein">Nächste Stunde: Gleiche Fläche – gleiches Dreieck? Wir knobeln und stellen vor.</p>
+      </div>
+    </div>
+    <div class="hinweis">Vermutung vom Anfang zeigen: Wer lag richtig? Dann 4 Min. Exit-Ticket. „Ticket an der Tür“: QR-Codes beim Rausgehen scannen → Auswertung.</div>
+  </section>
+
+</div>
+<script src="../../../../praesentation.js?v=15"></script>
+<script src="../../../../qr.js"></script>
+<script src="../modelle.js?v=15"></script>
+</body>
+</html>

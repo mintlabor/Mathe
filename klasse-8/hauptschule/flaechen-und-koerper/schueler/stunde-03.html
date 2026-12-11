@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Üben: Reicht das Geld? – Stunde 3</title>
+<link rel="stylesheet" href="../../../../schueler.css">
+<style>
+  .zref { display: inline-block; font-size: .8em; font-weight: 700; color: #1b3a8a; background: #eaf3fe; border: 1px solid #b9d5f5; border-radius: 8px; padding: 0 .45em; margin-bottom: .25em; }
+  .bild svg { width: min(100%, 420px); height: auto; display: block; margin: .4rem 0; }
+  .zettel-link { display: inline-block; background: #fff8d6; border: 1.5px solid #e0b000; border-radius: 10px; padding: .35rem .8rem; font-weight: 700; text-decoration: none; color: #4d3d00; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <div class="pfad"><a href="./">🗺️ Lernlandkarte</a> › Stunde 3</div>
+  <h1>Üben: Reicht das Geld?</h1>
+  <p class="untertitel">Stunde 3 · Sachaufgaben mit Rechteck und Quadrat in Teilaufgaben lösen</p>
+</div></header>
+<main>
+  <div class="box">
+    <strong>📚 Wörter für heute:</strong> Teilaufgabe · Sockelleiste (Leiste unten an der Wand) · Laminat (Fußboden) · pro m² · pro Meter · insgesamt · Umfang oder Fläche?<br>
+    <span class="klein">💬 So kannst du es aufschreiben: „Gegeben ist …, gesucht ist … . Ich rechne …“</span>
+  </div>
+  <p><a class="zettel-link" href="../zettel/stunde-03.pdf" target="_blank">📄 Übungszettel zum Ausdrucken (PDF)</a>
+     <span class="klein">Auf dem Zettel stehen dieselben Aufgaben mit denselben Nummern – mit Platz zum Rechnen, Hilfekarten und Lösungen.</span></p>
+  <div id="ziele"></div>
+
+  <h2>✏️ Aufgaben</h2>
+  <div class="box merkkasten">
+    <h3>📘 Merke</h3>
+    <p>Lange Aufgaben löst du in <b>Teilaufgaben</b>: 1. Skizze · 2. Teilfragen aufschreiben · 3. Rechnen (Rand oder Fläche?) · 4. Antwortsatz.</p>
+    <div class="formel">Boden, Teppich, Farbe → A (m²)<br>Leiste, Zaun, Rand → u (m)</div>
+    <div class="beispielaufgabe">
+      <strong>Beispiel:</strong> Zimmer 4 m × 3 m, Teppich 10 € pro m²
+      <div class="schritte">A = 4 m · 3 m = 12 m²<br>12 · 10 € = 120 €</div>
+    </div>
+  </div>
+  <p class="klein">Rechne jede Aufgabe zuerst im Heft oder auf dem Zettel. Trage dann dein Ergebnis ein und prüfe es. Nur die Zahl eintragen, die Einheit steht schon da.</p>
+  <div id="niveaus"></div>
+  <div id="fortschritt"></div>
+  <div id="aufgaben"></div>
+
+  <h2>📖 Weiterarbeit im Buch</h2>
+  <div class="box buch">
+    <h3>Parallelo 8</h3>
+    <ul><li>● Basis: [BUCH: Parallelo 8, S. 127 Nr. __]</li><li>●● Standard: [BUCH: Parallelo 8, S. 127 Nr. __]</li><li>●●● Profi: [BUCH: Parallelo 8, S. 127 Nr. __]</li></ul>
+    <p class="klein">Fertig mit den Aufgaben oben? Dann rechne im Buch weiter.</p>
+  </div>
+
+  <h2>Wie sicher bist du jetzt?</h2>
+  <div id="ampel"></div>
+  <p><a href="exit-03.html">🎫 Weiter zum Exit-Ticket →</a> · <a href="./">← Lernlandkarte</a></p>
+</main>
+<script>
+// Erzeugt mit _quelle/bauen.py – Aufgaben = Übungszettel stunde-03.pdf (gleiche Nummern)
+window.SEITE = {
+  "speicher": "mathe-k8-hs-fk",
+  "stunde": 3,
+  "lernziele": [
+    "eine lange Sachaufgabe in Teilaufgaben zerlegen",
+    "entscheiden, ob man Umfang oder Flächeninhalt braucht"
+  ],
+  "ichKann": [
+    "Ich kann eine lange Sachaufgabe in Teilaufgaben zerlegen.",
+    "Ich kann entscheiden, ob ich Umfang oder Flächeninhalt brauche."
+  ],
+  "aufgaben": [
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 1 · Fit bleiben</span><br>🔀 Fit bleiben: Rechne um: 5 ha = ? a ",
+      "loesung": 500,
+      "tipps": [
+        "ha → a ist ein Schritt zur kleineren Einheit: · 100"
+      ],
+      "erklaerung": "5 · 100 = <b>500 a</b>",
+      "einheit": "a"
+    },
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 2a · Das Kinderzimmer</span><br>Ein Kinderzimmer ist 4 m lang und 3 m breit. Ein Teppich kostet 15 € pro m². <b>a)</b> Wie groß ist der Boden?",
+      "loesung": 12,
+      "tipps": [
+        "Erst die Fläche: <span class='math'>A = a · b</span>",
+        "Dann: m² · Preis pro m².",
+        "Schau ins Musterbeispiel (Schritt 2)."
+      ],
+      "erklaerung": "A = 4 m · 3 m = <b>12 m²</b>",
+      "einheit": "m²"
+    },
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 2b · Das Kinderzimmer</span><br>Ein Kinderzimmer ist 4 m lang und 3 m breit. Ein Teppich kostet 15 € pro m². <b>b)</b> Was kostet der Teppich für den ganzen Boden?",
+      "loesung": 180,
+      "tipps": [
+        "Erst die Fläche: <span class='math'>A = a · b</span>",
+        "Dann: m² · Preis pro m².",
+        "Schau ins Musterbeispiel (Schritt 2)."
+      ],
+      "erklaerung": "12 · 15 € = <b>180 €</b>",
+      "einheit": "€"
+    },
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 3a · Der Gemüsegarten</span><br>Ein Gemüsegarten ist quadratisch. Eine Seite ist 8 m lang. Rundherum kommt ein Zaun für 5 € pro Meter. <b>a)</b> Wie lang wird der Zaun?",
+      "loesung": 32,
+      "tipps": [
+        "Zaun = Rand → Umfang.",
+        "Quadrat: <span class='math'>u = 4 · a</span>",
+        "Dann: Meter · Preis pro Meter."
+      ],
+      "erklaerung": "u = 4 · 8 m = <b>32 m</b>",
+      "einheit": "m"
+    },
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 3b · Der Gemüsegarten</span><br>Ein Gemüsegarten ist quadratisch. Eine Seite ist 8 m lang. Rundherum kommt ein Zaun für 5 € pro Meter. <b>b)</b> Was kostet der Zaun?",
+      "loesung": 160,
+      "tipps": [
+        "Zaun = Rand → Umfang.",
+        "Quadrat: <span class='math'>u = 4 · a</span>",
+        "Dann: Meter · Preis pro Meter."
+      ],
+      "erklaerung": "32 · 5 € = <b>160 €</b>",
+      "einheit": "€"
+    },
+    {
+      "niveau": 2,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 4 · Fliesen im Bad</span><br>Der Boden im Bad ist 3 m lang und 2 m breit. Eine Fliese ist quadratisch: 50 cm × 50 cm. Wie viele Fliesen braucht man für den ganzen Boden?",
+      "loesung": 24,
+      "tipps": [
+        "Rechne die Längen in cm um: 3 m = 300 cm, 2 m = 200 cm.",
+        "Wie viele Fliesen passen in eine Reihe? Wie viele Reihen gibt es?"
+      ],
+      "erklaerung": "In 3 m (300 cm) passen 300 : 50 = 6 Fliesen. In 2 m (200 cm) passen 200 : 50 = 4 Fliesen. 6 · 4 = <b>24 Fliesen</b>.",
+      "einheit": "Fliesen"
+    },
+    {
+      "niveau": 2,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 5a · Rückwärts rechnen</span><br>Hier fehlt eine Seite. <b>a)</b> Ein rechteckiges Beet hat einen Flächeninhalt von 24 m². Es ist 6 m lang. Wie breit ist es?",
+      "loesung": 4,
+      "tipps": [
+        "Rückwärts: Die Umkehrrechnung von „mal“ ist „geteilt“.",
+        "<span class='math'>A = a · b</span> → <span class='math'>b = A : a</span>",
+        "<span class='math'>u = 4 · a</span> → <span class='math'>a = u : 4</span>"
+      ],
+      "erklaerung": "24 : 6 = <b>4 m</b> &nbsp; <span class='ok'>Probe: 6 · 4 = 24 ✔</span>",
+      "einheit": "m"
+    },
+    {
+      "niveau": 2,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 5b · Rückwärts rechnen</span><br>Hier fehlt eine Seite. <b>b)</b> Ein Quadrat hat einen Umfang von 36 cm. Wie lang ist eine Seite?",
+      "loesung": 9,
+      "tipps": [
+        "Rückwärts: Die Umkehrrechnung von „mal“ ist „geteilt“.",
+        "<span class='math'>A = a · b</span> → <span class='math'>b = A : a</span>",
+        "<span class='math'>u = 4 · a</span> → <span class='math'>a = u : 4</span>"
+      ],
+      "erklaerung": "36 : 4 = <b>9 cm</b> &nbsp; <span class='ok'>Probe: 4 · 9 = 36 ✔</span>",
+      "einheit": "cm"
+    },
+    {
+      "niveau": 3,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 6a · Die Reithalle</span><br>Eine Reithalle ist 40 m lang und 20 m breit. Sie bekommt neuen Sand. Eine Tonne (t) Sand reicht für 20 m². Eine Tonne kostet 30 €. <b>a)</b> Wie groß ist der Boden der Halle?",
+      "loesung": 800,
+      "tipps": [
+        "Drei Teilaufgaben:",
+        "1. Fläche · 2. Fläche : 20 = Tonnen",
+        "3. Tonnen · 30 €"
+      ],
+      "erklaerung": "A = 40 m · 20 m = <b>800 m²</b>",
+      "einheit": "m²"
+    },
+    {
+      "niveau": 3,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 6b · Die Reithalle</span><br>Eine Reithalle ist 40 m lang und 20 m breit. Sie bekommt neuen Sand. Eine Tonne (t) Sand reicht für 20 m². Eine Tonne kostet 30 €. <b>b)</b> Wie viele Tonnen Sand braucht man?",
+      "loesung": 40,
+      "tipps": [
+        "Drei Teilaufgaben:",
+        "1. Fläche · 2. Fläche : 20 = Tonnen",
+        "3. Tonnen · 30 €"
+      ],
+      "erklaerung": "800 : 20 = <b>40 t</b>",
+      "einheit": "t"
+    },
+    {
+      "niveau": 3,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 6c · Die Reithalle</span><br>Eine Reithalle ist 40 m lang und 20 m breit. Sie bekommt neuen Sand. Eine Tonne (t) Sand reicht für 20 m². Eine Tonne kostet 30 €. <b>c)</b> Was kostet der Sand?",
+      "loesung": 1200,
+      "tipps": [
+        "Drei Teilaufgaben:",
+        "1. Fläche · 2. Fläche : 20 = Tonnen",
+        "3. Tonnen · 30 €"
+      ],
+      "erklaerung": "40 · 30 € = <b>1 200 €</b>. Antwort: Der Sand kostet 1 200 €.",
+      "einheit": "€"
+    },
+    {
+      "niveau": 3,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 7a · Die Wand mit Fenster</span><br>Eine Wand ist 5 m breit und 3 m hoch. In der Wand ist ein Fenster: 2 m breit und 1 m hoch. Das Fenster wird nicht gestrichen. Eine Dose Farbe reicht für 6 m². <b>a)</b> Wie viele m² müssen gestrichen werden?",
+      "loesung": 13,
+      "tipps": [
+        "Ganze Wand minus Fenster.",
+        "Dann: Wie viele m² schaffen 2 Dosen? Reicht das?",
+        "Achtung: Halbe Dosen kann man nicht kaufen!"
+      ],
+      "erklaerung": "Wand: 5 · 3 = 15 m². Fenster: 2 · 1 = 2 m². 15 − 2 = <b>13 m²</b>",
+      "einheit": "m²"
+    },
+    {
+      "niveau": 3,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 7b · Die Wand mit Fenster</span><br>Eine Wand ist 5 m breit und 3 m hoch. In der Wand ist ein Fenster: 2 m breit und 1 m hoch. Das Fenster wird nicht gestrichen. Eine Dose Farbe reicht für 6 m². <b>b)</b> Wie viele Dosen musst du kaufen?",
+      "loesung": 3,
+      "tipps": [
+        "Ganze Wand minus Fenster.",
+        "Dann: Wie viele m² schaffen 2 Dosen? Reicht das?",
+        "Achtung: Halbe Dosen kann man nicht kaufen!"
+      ],
+      "erklaerung": "2 Dosen reichen für 12 m² – das ist zu wenig. Man muss <b>3 Dosen</b> kaufen.",
+      "einheit": "Dosen"
+    }
+  ]
+};
+</script>
+<script src="../../../../schueler.js"></script>
+</body>
+</html>

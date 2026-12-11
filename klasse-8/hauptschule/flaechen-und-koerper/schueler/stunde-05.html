@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Üben: Wo ist die Höhe? – Stunde 5</title>
+<link rel="stylesheet" href="../../../../schueler.css">
+<style>
+  .zref { display: inline-block; font-size: .8em; font-weight: 700; color: #1b3a8a; background: #eaf3fe; border: 1px solid #b9d5f5; border-radius: 8px; padding: 0 .45em; margin-bottom: .25em; }
+  .bild svg { width: min(100%, 420px); height: auto; display: block; margin: .4rem 0; }
+  .zettel-link { display: inline-block; background: #fff8d6; border: 1.5px solid #e0b000; border-radius: 10px; padding: .35rem .8rem; font-weight: 700; text-decoration: none; color: #4d3d00; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <div class="pfad"><a href="./">🗺️ Lernlandkarte</a> › Stunde 5</div>
+  <h1>Üben: Wo ist die Höhe?</h1>
+  <p class="untertitel">Stunde 5 · Höhen einzeichnen, messen und den Flächeninhalt berechnen</p>
+</div></header>
+<main>
+  <div class="box">
+    <strong>📚 Wörter für heute:</strong> Höhe h · senkrecht (90°) · Geodreieck · Mittellinie · Lot (senkrechte Linie) · Maßstab: 1 Kästchen = 10 m · verlängern<br>
+    <span class="klein">💬 So kannst du es aufschreiben: „Gegeben ist …, gesucht ist … . Ich rechne …“</span>
+  </div>
+  <p><a class="zettel-link" href="../zettel/stunde-05.pdf" target="_blank">📄 Übungszettel zum Ausdrucken (PDF)</a>
+     <span class="klein">Auf dem Zettel stehen dieselben Aufgaben mit denselben Nummern – mit Platz zum Rechnen, Hilfekarten und Lösungen.</span></p>
+  <div id="ziele"></div>
+
+  <h2>✏️ Aufgaben</h2>
+  <div class="box merkkasten">
+    <h3>📘 Merke</h3>
+    <p>Die <b>Höhe h</b> geht von der Spitze <b>senkrecht</b> (90°) zur Grundseite g. Sie ist der kürzeste Weg. Die schräge Seite ist <b>nicht</b> die Höhe.</p>
+    <div class="formel">h ⟂ g &nbsp;&nbsp;<small>(h steht senkrecht auf g)</small></div>
+    <div class="beispielaufgabe">
+      <strong>Beispiel:</strong> Plan: g = 8 Kästchen, h = 5 Kästchen, 1 Kästchen = 10 m
+      <div class="schritte">g = 80 m, h = 50 m<br>A = 80 m · 50 m : 2 = 2 000 m²</div>
+    </div>
+  </div>
+  <p class="klein">Rechne jede Aufgabe zuerst im Heft oder auf dem Zettel. Trage dann dein Ergebnis ein und prüfe es. Nur die Zahl eintragen, die Einheit steht schon da.</p>
+  <div id="niveaus"></div>
+  <div id="fortschritt"></div>
+  <div id="aufgaben"></div>
+
+  <h2>📖 Weiterarbeit im Buch</h2>
+  <div class="box buch">
+    <h3>Parallelo 8</h3>
+    <ul><li>● Basis: [BUCH: Parallelo 8, S. 128 Nr. __]</li><li>●● Standard: [BUCH: Parallelo 8, S. 129 Nr. __]</li><li>●●● Profi: [BUCH: Parallelo 8, S. 130 Nr. __]</li></ul>
+    <p class="klein">Fertig mit den Aufgaben oben? Dann rechne im Buch weiter.</p>
+  </div>
+
+  <h2>Wie sicher bist du jetzt?</h2>
+  <div id="ampel"></div>
+  <p><a href="exit-05.html">🎫 Weiter zum Exit-Ticket →</a> · <a href="./">← Lernlandkarte</a></p>
+</main>
+<script>
+// Erzeugt mit _quelle/bauen.py – Aufgaben = Übungszettel stunde-05.pdf (gleiche Nummern)
+window.SEITE = {
+  "speicher": "mathe-k8-hs-fk",
+  "stunde": 5,
+  "lernziele": [
+    "die Höhe zu einer Grundseite einzeichnen",
+    "die Höhe messen und damit den Flächeninhalt berechnen"
+  ],
+  "ichKann": [
+    "Ich kann die Höhe zu einer Grundseite mit dem Geodreieck einzeichnen.",
+    "Ich kann die Höhe messen und damit den Flächeninhalt berechnen."
+  ],
+  "aufgaben": [
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 1 · Fit bleiben</span><br>🔀 Fit bleiben: Dreieck mit g = 10 cm und h = 3 cm. Berechne A. ",
+      "loesung": 15,
+      "tipps": [
+        "A = g · h : 2"
+      ],
+      "erklaerung": "A = 10 · 3 : 2 = 30 : 2 = <b>15 cm²</b>",
+      "einheit": "cm²"
+    },
+    {
+      "niveau": 1,
+      "typ": "auswahl",
+      "frage": "<span class=\"zref\">📄 Zettel 2 · Welche Linie ist die Höhe?</span><br>Von der Spitze gehen drei Linien zur Grundseite. Welche Linie ist die Höhe?<div class=\"bild\"><svg class=\"\" viewBox=\"0 0 260 182\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Inter, system-ui, sans-serif\"><rect width=\"260\" height=\"182\" fill=\"#fff\"/><g stroke=\"#d5dbe3\" stroke-width=\"1\"><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"182\"/><line x1=\"26\" y1=\"0\" x2=\"26\" y2=\"182\"/><line x1=\"52\" y1=\"0\" x2=\"52\" y2=\"182\"/><line x1=\"78\" y1=\"0\" x2=\"78\" y2=\"182\"/><line x1=\"104\" y1=\"0\" x2=\"104\" y2=\"182\"/><line x1=\"130\" y1=\"0\" x2=\"130\" y2=\"182\"/><line x1=\"156\" y1=\"0\" x2=\"156\" y2=\"182\"/><line x1=\"182\" y1=\"0\" x2=\"182\" y2=\"182\"/><line x1=\"208\" y1=\"0\" x2=\"208\" y2=\"182\"/><line x1=\"234\" y1=\"0\" x2=\"234\" y2=\"182\"/><line x1=\"260\" y1=\"0\" x2=\"260\" y2=\"182\"/><line x1=\"0\" y1=\"0\" x2=\"260\" y2=\"0\"/><line x1=\"0\" y1=\"26\" x2=\"260\" y2=\"26\"/><line x1=\"0\" y1=\"52\" x2=\"260\" y2=\"52\"/><line x1=\"0\" y1=\"78\" x2=\"260\" y2=\"78\"/><line x1=\"0\" y1=\"104\" x2=\"260\" y2=\"104\"/><line x1=\"0\" y1=\"130\" x2=\"260\" y2=\"130\"/><line x1=\"0\" y1=\"156\" x2=\"260\" y2=\"156\"/><line x1=\"0\" y1=\"182\" x2=\"260\" y2=\"182\"/></g><polygon points=\"26,156 234,156 182,26\" fill=\"#eaf3fe\" stroke=\"#1f5fd1\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"182\" y1=\"26\" x2=\"78\" y2=\"156\" stroke=\"#ef7d1a\" stroke-width=\"2.5\" stroke-dasharray=\"7 4\"/><line x1=\"182\" y1=\"26\" x2=\"130\" y2=\"156\" stroke=\"#ef7d1a\" stroke-width=\"2.5\" stroke-dasharray=\"7 4\"/><line x1=\"182\" y1=\"26\" x2=\"182\" y2=\"156\" stroke=\"#ef7d1a\" stroke-width=\"2.5\" stroke-dasharray=\"7 4\"/><text x=\"78\" y=\"174.6\" font-size=\"16\" fill=\"#ef7d1a\" text-anchor=\"middle\" font-weight=\"700\">1</text><text x=\"130\" y=\"174.6\" font-size=\"16\" fill=\"#ef7d1a\" text-anchor=\"middle\" font-weight=\"700\">2</text><text x=\"182\" y=\"174.6\" font-size=\"16\" fill=\"#ef7d1a\" text-anchor=\"middle\" font-weight=\"700\">3</text></svg></div>",
+      "loesung": 2,
+      "tipps": [
+        "Die Höhe trifft die Grundseite im <b>rechten Winkel</b>.",
+        "Lege dein Geodreieck an: Welche Linie passt genau zur Mittellinie?"
+      ],
+      "erklaerung": "<b>Linie 3</b>. Sie trifft die Grundseite senkrecht (90°). Linie 1 und 2 sind schräg.",
+      "optionen": [
+        "Linie 1",
+        "Linie 2",
+        "Linie 3"
+      ]
+    },
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 3a · Höhe einzeichnen und messen</span><br>1 Kästchen = 1 cm. Die Grundseite ist g = 7 cm. Zähle: Wie lang ist die Höhe h?<div class=\"bild\"><svg class=\"\" viewBox=\"0 0 234 156\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Inter, system-ui, sans-serif\"><rect width=\"234\" height=\"156\" fill=\"#fff\"/><g stroke=\"#d5dbe3\" stroke-width=\"1\"><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"156\"/><line x1=\"26\" y1=\"0\" x2=\"26\" y2=\"156\"/><line x1=\"52\" y1=\"0\" x2=\"52\" y2=\"156\"/><line x1=\"78\" y1=\"0\" x2=\"78\" y2=\"156\"/><line x1=\"104\" y1=\"0\" x2=\"104\" y2=\"156\"/><line x1=\"130\" y1=\"0\" x2=\"130\" y2=\"156\"/><line x1=\"156\" y1=\"0\" x2=\"156\" y2=\"156\"/><line x1=\"182\" y1=\"0\" x2=\"182\" y2=\"156\"/><line x1=\"208\" y1=\"0\" x2=\"208\" y2=\"156\"/><line x1=\"234\" y1=\"0\" x2=\"234\" y2=\"156\"/><line x1=\"0\" y1=\"0\" x2=\"234\" y2=\"0\"/><line x1=\"0\" y1=\"26\" x2=\"234\" y2=\"26\"/><line x1=\"0\" y1=\"52\" x2=\"234\" y2=\"52\"/><line x1=\"0\" y1=\"78\" x2=\"234\" y2=\"78\"/><line x1=\"0\" y1=\"104\" x2=\"234\" y2=\"104\"/><line x1=\"0\" y1=\"130\" x2=\"234\" y2=\"130\"/><line x1=\"0\" y1=\"156\" x2=\"234\" y2=\"156\"/></g><polygon points=\"26,130 208,130 78,26\" fill=\"#eaf3fe\" stroke=\"#1f5fd1\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"117\" y=\"148.25\" font-size=\"15\" fill=\"#18222f\" text-anchor=\"middle\" font-weight=\"700\">g</text></svg></div>",
+      "loesung": 4,
+      "tipps": [
+        "Mittellinie des Geodreiecks <b>auf g</b> legen.",
+        "Schieben, bis die Kante durch die Spitze geht.",
+        "Von der Spitze bis g zeichnen."
+      ],
+      "erklaerung": "Gemessen: <b>h = 4 cm</b>",
+      "einheit": "cm"
+    },
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 3b · Höhe einzeichnen und messen</span><br>Berechne den Flächeninhalt dieses Dreiecks (g = 7 cm).",
+      "loesung": 14,
+      "tipps": [
+        "Mittellinie des Geodreiecks <b>auf g</b> legen.",
+        "Schieben, bis die Kante durch die Spitze geht.",
+        "Von der Spitze bis g zeichnen."
+      ],
+      "erklaerung": "A = 7 cm · 4 cm : 2 = 28 cm² : 2 = <b>14 cm²</b>",
+      "einheit": "cm²"
+    },
+    {
+      "niveau": 2,
+      "typ": "auswahl",
+      "frage": "<span class=\"zref\">📄 Zettel 4a · Das rechtwinklige Dreieck</span><br>Das Dreieck hat einen rechten Winkel. Wo ist hier die Höhe zu g?<div class=\"bild\"><svg class=\"\" viewBox=\"0 0 208 130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Inter, system-ui, sans-serif\"><rect width=\"208\" height=\"130\" fill=\"#fff\"/><g stroke=\"#d5dbe3\" stroke-width=\"1\"><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"130\"/><line x1=\"26\" y1=\"0\" x2=\"26\" y2=\"130\"/><line x1=\"52\" y1=\"0\" x2=\"52\" y2=\"130\"/><line x1=\"78\" y1=\"0\" x2=\"78\" y2=\"130\"/><line x1=\"104\" y1=\"0\" x2=\"104\" y2=\"130\"/><line x1=\"130\" y1=\"0\" x2=\"130\" y2=\"130\"/><line x1=\"156\" y1=\"0\" x2=\"156\" y2=\"130\"/><line x1=\"182\" y1=\"0\" x2=\"182\" y2=\"130\"/><line x1=\"208\" y1=\"0\" x2=\"208\" y2=\"130\"/><line x1=\"0\" y1=\"0\" x2=\"208\" y2=\"0\"/><line x1=\"0\" y1=\"26\" x2=\"208\" y2=\"26\"/><line x1=\"0\" y1=\"52\" x2=\"208\" y2=\"52\"/><line x1=\"0\" y1=\"78\" x2=\"208\" y2=\"78\"/><line x1=\"0\" y1=\"104\" x2=\"208\" y2=\"104\"/><line x1=\"0\" y1=\"130\" x2=\"208\" y2=\"130\"/></g><polygon points=\"26,104 182,104 26,26\" fill=\"#eaf3fe\" stroke=\"#1f5fd1\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polyline points=\"39,104 39,91 26,91\" fill=\"none\" stroke=\"#d9480f\" stroke-width=\"2\"/><text x=\"104\" y=\"122.25\" font-size=\"15\" fill=\"#18222f\" text-anchor=\"middle\" font-weight=\"700\">g</text></svg></div>",
+      "loesung": 0,
+      "tipps": [
+        "Schau auf den rechten Winkel.",
+        "Die Seite, die <b>senkrecht</b> auf g steht, ist schon die Höhe."
+      ],
+      "erklaerung": "Die linke Seite steht senkrecht auf g. Sie ist schon die Höhe: <b>h = 3 cm</b>.",
+      "optionen": [
+        "Die Seite am rechten Winkel ist schon die Höhe.",
+        "Die Höhe liegt außerhalb des Dreiecks.",
+        "Dieses Dreieck hat keine Höhe."
+      ]
+    },
+    {
+      "niveau": 2,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 4b · Das rechtwinklige Dreieck</span><br>1 Kästchen = 1 cm. Berechne den Flächeninhalt.",
+      "loesung": 9,
+      "tipps": [
+        "Schau auf den rechten Winkel.",
+        "Die Seite, die <b>senkrecht</b> auf g steht, ist schon die Höhe."
+      ],
+      "erklaerung": "A = 6 cm · 3 cm : 2 = 18 cm² : 2 = <b>9 cm²</b>",
+      "einheit": "cm²"
+    },
+    {
+      "niveau": 2,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 5a · Der Plan</span><br>Auf dem Plan ist 1 Kästchen = 10 m. Wie lang ist die Grundseite g in echt?<div class=\"bild\"><svg class=\"\" viewBox=\"0 0 216 144\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Inter, system-ui, sans-serif\"><rect width=\"216\" height=\"144\" fill=\"#fff\"/><g stroke=\"#d5dbe3\" stroke-width=\"1\"><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"144\"/><line x1=\"24\" y1=\"0\" x2=\"24\" y2=\"144\"/><line x1=\"48\" y1=\"0\" x2=\"48\" y2=\"144\"/><line x1=\"72\" y1=\"0\" x2=\"72\" y2=\"144\"/><line x1=\"96\" y1=\"0\" x2=\"96\" y2=\"144\"/><line x1=\"120\" y1=\"0\" x2=\"120\" y2=\"144\"/><line x1=\"144\" y1=\"0\" x2=\"144\" y2=\"144\"/><line x1=\"168\" y1=\"0\" x2=\"168\" y2=\"144\"/><line x1=\"192\" y1=\"0\" x2=\"192\" y2=\"144\"/><line x1=\"216\" y1=\"0\" x2=\"216\" y2=\"144\"/><line x1=\"0\" y1=\"0\" x2=\"216\" y2=\"0\"/><line x1=\"0\" y1=\"24\" x2=\"216\" y2=\"24\"/><line x1=\"0\" y1=\"48\" x2=\"216\" y2=\"48\"/><line x1=\"0\" y1=\"72\" x2=\"216\" y2=\"72\"/><line x1=\"0\" y1=\"96\" x2=\"216\" y2=\"96\"/><line x1=\"0\" y1=\"120\" x2=\"216\" y2=\"120\"/><line x1=\"0\" y1=\"144\" x2=\"216\" y2=\"144\"/></g><polygon points=\"24,120 192,120 144,24\" fill=\"#e6f4e0\" stroke=\"#2e9b4f\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"108\" y=\"137.25\" font-size=\"15\" fill=\"#18222f\" text-anchor=\"middle\" font-weight=\"700\">g</text><text x=\"62.4\" y=\"40.2\" font-size=\"12\" fill=\"#1b3a8a\" text-anchor=\"middle\" font-weight=\"700\">1 Kästchen = 10 m</text></svg></div>",
+      "loesung": 70,
+      "tipps": [
+        "Zähle die Kästchen.",
+        "Dann jede Länge mal 10 m.",
+        "Erst dann <span class='math'>A = g · h : 2</span> rechnen."
+      ],
+      "erklaerung": "7 Kästchen · 10 m = <b>70 m</b>",
+      "einheit": "m"
+    },
+    {
+      "niveau": 2,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 5b · Der Plan</span><br>Wie lang ist die Höhe h in echt? (1 Kästchen = 10 m)",
+      "loesung": 40,
+      "tipps": [
+        "Zähle die Kästchen.",
+        "Dann jede Länge mal 10 m.",
+        "Erst dann <span class='math'>A = g · h : 2</span> rechnen."
+      ],
+      "erklaerung": "4 Kästchen · 10 m = <b>40 m</b>",
+      "einheit": "m"
+    },
+    {
+      "niveau": 2,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 5c · Der Plan</span><br>Berechne den Flächeninhalt des Feldes in m².",
+      "loesung": 1400,
+      "tipps": [
+        "Zähle die Kästchen.",
+        "Dann jede Länge mal 10 m.",
+        "Erst dann <span class='math'>A = g · h : 2</span> rechnen."
+      ],
+      "erklaerung": "A = 70 m · 40 m : 2 = 2 800 m² : 2 = <b>1 400 m²</b>",
+      "einheit": "m²"
+    },
+    {
+      "niveau": 3,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 6a · Das stumpfe Dreieck</span><br>1 Kästchen = 1 cm. Die Grundseite g = 4 cm ist gestrichelt verlängert. Wie lang ist die Höhe h?<div class=\"bild\"><svg class=\"\" viewBox=\"0 0 234 130\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Inter, system-ui, sans-serif\"><rect width=\"234\" height=\"130\" fill=\"#fff\"/><g stroke=\"#d5dbe3\" stroke-width=\"1\"><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"130\"/><line x1=\"26\" y1=\"0\" x2=\"26\" y2=\"130\"/><line x1=\"52\" y1=\"0\" x2=\"52\" y2=\"130\"/><line x1=\"78\" y1=\"0\" x2=\"78\" y2=\"130\"/><line x1=\"104\" y1=\"0\" x2=\"104\" y2=\"130\"/><line x1=\"130\" y1=\"0\" x2=\"130\" y2=\"130\"/><line x1=\"156\" y1=\"0\" x2=\"156\" y2=\"130\"/><line x1=\"182\" y1=\"0\" x2=\"182\" y2=\"130\"/><line x1=\"208\" y1=\"0\" x2=\"208\" y2=\"130\"/><line x1=\"234\" y1=\"0\" x2=\"234\" y2=\"130\"/><line x1=\"0\" y1=\"0\" x2=\"234\" y2=\"0\"/><line x1=\"0\" y1=\"26\" x2=\"234\" y2=\"26\"/><line x1=\"0\" y1=\"52\" x2=\"234\" y2=\"52\"/><line x1=\"0\" y1=\"78\" x2=\"234\" y2=\"78\"/><line x1=\"0\" y1=\"104\" x2=\"234\" y2=\"104\"/><line x1=\"0\" y1=\"130\" x2=\"234\" y2=\"130\"/></g><line x1=\"13\" y1=\"104\" x2=\"208\" y2=\"104\" stroke=\"#18222f\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><polygon points=\"26,104 130,104 182,26\" fill=\"#eaf3fe\" stroke=\"#1f5fd1\" stroke-width=\"3\" stroke-linejoin=\"round\"/><text x=\"78\" y=\"122.25\" font-size=\"15\" fill=\"#18222f\" text-anchor=\"middle\" font-weight=\"700\">g</text></svg></div>",
+      "loesung": 3,
+      "tipps": [
+        "Verlängere g nach rechts (gestrichelt).",
+        "Zeichne von der Spitze senkrecht nach unten auf die Verlängerung.",
+        "Für g nimmst du nur 4 cm."
+      ],
+      "erklaerung": "Die Höhe trifft die <b>Verlängerung</b> von g. Gemessen: <b>h = 3 cm</b>",
+      "einheit": "cm"
+    },
+    {
+      "niveau": 3,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 6b · Das stumpfe Dreieck</span><br>Berechne den Flächeninhalt dieses Dreiecks (g = 4 cm).",
+      "loesung": 6,
+      "tipps": [
+        "Verlängere g nach rechts (gestrichelt).",
+        "Zeichne von der Spitze senkrecht nach unten auf die Verlängerung.",
+        "Für g nimmst du nur 4 cm."
+      ],
+      "erklaerung": "A = 4 cm · 3 cm : 2 = 12 cm² : 2 = <b>6 cm²</b> (Für g zählt nur die echte Seite, nicht die Verlängerung.)",
+      "einheit": "cm²"
+    }
+  ]
+};
+</script>
+<script src="../../../../schueler.js"></script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+from figuren import *
+
+def wimpelkette(klasse="skizze"):
+    s = ['<path d="M10,22 Q300,58 590,22" fill="none" stroke="#18222f" stroke-width="2.5"/>']
+    farben = [ORANGE, BLAU, GRUEN, "#ffd43b", ROT, BLAU, ORANGE, GRUEN]
+    for i in range(8):
+        x = 40 + i * 68
+        y = 22 + 36 * (1 - ((x - 300) / 290) ** 2) * 0.95
+        s.append(f'<polygon points="{x-20:.0f},{y:.0f} {x+20:.0f},{y:.0f} {x:.0f},{y+60:.0f}" fill="{farben[i]}" stroke="#18222f" stroke-width="1.5"/>')
+    s.append('<text x="300" y="150" font-size="16" font-weight="700" text-anchor="middle" fill="#18222f">ein Wimpel: oben 20 cm breit, 30 cm lang</text>')
+    return f'<svg class="{klasse}" viewBox="0 0 600 160" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">{"".join(s)}</svg>'
+
+GIEBEL_FENSTER = gitter(8, 5, [poly([(0,0),(8,0),(4,5)], fill="#ffe3c2", stroke=ROT, sw=3), poly([(3,1),(5,1),(5,2),(3,2)], fill="#fff", stroke=NAVY, sw=2.5),
+                               txt((4,-0.5), "8 m", gr=14), linie((4,5),(4,2), sw=2), txt((4.25,3.4), "5 m", farbe=ROT, gr=13, anker="start")], k=24)
+
+S = {
+  "nr": 7,
+  "titel": "Wimpel für das Schulfest",
+  "untertitel": "Sachaufgaben mit Dreiecken · rückwärts rechnen",
+  "problem_kurz": "Problem: Reicht 1 m² Stoff für die Wimpelkette?",
+  "problemfrage": "Reicht 1 m² Stoff für 20 Wimpel?",
+  "woerter": ["Wimpel (kleine dreieckige Fahne)", "Grundseite g", "Höhe h", "rückwärts rechnen", "Umkehrrechnung", "Probe", "1 m² = 10 000 cm²"],
+  "lernziele_kurz": ["Sachaufgaben mit Dreiecken in Schritten lösen", "aus A und g die Höhe h berechnen"],
+  "buch": ["● Basis: [BUCH: Parallelo 8, S. 129 Nr. __]", "●● Standard: [BUCH: Parallelo 8, S. 130 Nr. __]", "●●● Profi: [BUCH: Parallelo 8, S. 130 Nr. __]"],
+  "merk_online": {
+    "satz": "Rückwärts rechnen: Aus A und g findest du h. Erst <b>A mal 2</b> (das ganze Rechteck), dann <b>durch g</b>.",
+    "formel": "h = A · 2 : g &nbsp;&nbsp;|&nbsp;&nbsp; g = A · 2 : h",
+    "bsp": "A = 24 cm², g = 8 cm",
+    "schritte": ["24 · 2 = 48", "48 : 8 = 6 → h = 6 cm", "Probe: 8 · 6 : 2 = 24 ✔"],
+  },
+  "folien": {
+    "abrufen": {"frage": "Exit-Ticket von letzter Stunde: Dreieck mit den Seiten 5 cm, 5 cm und 6 cm, Höhe 4 cm. Wie groß ist der Umfang?", "optionen": ["20 cm", "16 cm", "12 cm²", "150 cm"], "loesung": 1},
+    "situation": {"titel": "Die Wimpelkette",
+      "text": "Für das Schulfest nähen wir eine Wimpelkette mit 20 Wimpeln. Jeder Wimpel ist ein Dreieck: oben 20 cm breit und 30 cm lang (das ist die Höhe). Wir haben 1 m² Stoff.",
+      "bild": wimpelkette()},
+    "problem_b": {"bekannt": "20 Wimpel · g = 20 cm · h = 30 cm<br>Stoff: 1 m²",
+      "gesucht": "Stoff für 20 Wimpel → mit 1 m² vergleichen",
+      "luecke": "Einen Wimpel können wir ausrechnen. Aber dann 20 Wimpel in cm² – und wie vergleichen wir cm² mit m²?"},
+    "eigene": {"auftrag": "Wie viel Stoff brauchen 20 Wimpel? Reicht 1 m²? Schreibe deinen Lösungsplan auf.",
+      "tipps": ["Rechne zuerst einen Wimpel aus.", "1 m² = 100 dm² = 10 000 cm²."],
+      "hinweis": "Erwartet: Halbieren vergessen (12 000 cm² → reicht nicht) · Einheiten falsch umgerechnet. Beim Vergleichen aufgreifen."},
+    "erarbeitung_e": {"titel": "Das Schnittmuster",
+      "auftrag": "Unser Stoff im Maßstab 1 : 10: ein Quadrat 10 cm × 10 cm (das sind 1 m × 1 m). Ein Wimpel ist dann 2 cm breit und 3 cm hoch. Zeichnet so viele Wimpel wie möglich hinein. Passen 20?",
+      "hinweis": "Material: Karopapier, Lineal. Tipp für Gruppen, die feststecken: abwechselnd Spitze nach oben und nach unten legen. 2–4 Schnittmuster mit 📷 fotografieren."},
+    "erarbeitung_is": {"titel": "Rückwärts: Was passiert, wenn …?",
+      "auftrag": "Stelle das Modell so ein: g = 6 und A = 12. Wie groß muss h sein? Vermute zuerst.",
+      "modell": {"typ": "dreieck", "g": 6, "h": 2, "v": 2, "regler": ["g", "h"], "zeige": ["hoehe", "trick", "flaeche"], "an": ["hoehe", "flaeche"]},
+      "vernetzen": "Wie kommst du ohne Probieren auf h? Tipp: Das Rechteck (Trick einschalten) ist doppelt so groß wie das Dreieck."},
+    "vergleichen": {"auftrag": "Wer sagt „reicht“, wer „reicht nicht“? Zeigt eure Rechnung und euer Schnittmuster.",
+      "hinweis": "Gezielt zeigen: 20 · 20 · 30 = 12 000 cm² (Halbieren vergessen) · richtig 6 000 cm² = 0,6 m² · ein Schnittmuster, auf dem 20 Wimpel passen."},
+    "sicherung": {"titel": "Rückwärts rechnen beim Dreieck",
+      "merksaetze": ["Sachaufgabe: erst <b>ein</b> Dreieck, dann mal Anzahl, dann Einheiten vergleichen.",
+                     "Rückwärts: Aus A und g findest du h. Erst <b>A · 2</b> (das Rechteck), dann <b>: g</b>."],
+      "formel": "h = A · 2 : g &nbsp;&nbsp;|&nbsp;&nbsp; g = A · 2 : h",
+      "bsp": "Wimpel g = 20 cm, h = 30 cm, 20 Stück · und: A = 24 cm², g = 8 cm, h = ?",
+      "schritte": ["Ein Wimpel: 20 · 30 : 2 = 300 cm² · 20 Wimpel: 6 000 cm² = 0,6 m² → reicht", "Rückwärts: 24 · 2 = 48 · 48 : 8 = 6 → h = 6 cm (Probe: 8 · 6 : 2 = 24 ✔)"],
+      "luecke": "A = 15 cm², g = 5 cm → h = ___ · 2 : ___ = ___ cm",
+      "hinweis": "Lösung Lückenbeispiel: 15 · 2 = 30, 30 : 5 = 6 cm."},
+    "uebung": {"buch": "S. 130 [BUCH: Nr. __]", "formel": "h = A · 2 : g", "zusatz": "<p>Probe: g · h : 2 = A?</p>",
+      "bsp": "A = 20 cm², g = 10 cm", "schritte": ["20 · 2 = 40", "40 : 10 = 4 → h = 4 cm"]},
+    "reflexion": {"antwort": "Ja. Ein Wimpel: 20 cm · 30 cm : 2 = 300 cm². 20 Wimpel: 6 000 cm² = 0,6 m². 1 m² reicht – auch mit etwas Verschnitt.",
+      "naechste": "Gleiche Fläche – gleiches Dreieck? Wir knobeln und stellen vor."},
+  },
+  "folie_aufgaben": ["2a", "2b", "4b", "6b", "8"],
+  "aufgaben": [
+    {"nr": 1, "titel": "Fit bleiben", "mix": True, "stufe": 1, "hilfe": None, "seite": 3, "karo": 9,
+     "text": "Ein Dreieck hat die Seiten 7 cm, 8 cm und 9 cm. Berechne den Umfang.",
+     "subs": [{"zettel": "", "typ": "zahl", "loesung": 24, "einheit": "cm", "weg": "u = 7 + 8 + 9 = <b>24 cm</b>", "tipps": ["u = a + b + c"]}]},
+    {"nr": 2, "titel": "Die Höhe rückwärts", "stufe": 1, "hilfe": "A", "seite": 3, "karo": 18,
+     "text": "Berechne die Höhe h. Mache die Probe.",
+     "subs": [
+       {"zettel": "A = 20 cm², g = 5 cm", "online": "Ein Dreieck hat A = 20 cm² und g = 5 cm. Berechne h.", "folie": "A = 20 cm², g = 5 cm. Berechne h.",
+        "typ": "zahl", "loesung": 8, "einheit": "cm", "weg": "20 · 2 = 40; 40 : 5 = <b>8 cm</b> <span class='ok'>Probe: 5 · 8 : 2 = 20 ✔</span>"},
+       {"zettel": "A = 18 m², g = 6 m", "online": "Ein Dreieck hat A = 18 m² und g = 6 m. Berechne h.", "folie": "A = 18 m², g = 6 m. Berechne h.",
+        "typ": "zahl", "loesung": 6, "einheit": "m", "weg": "18 · 2 = 36; 36 : 6 = <b>6 m</b> <span class='ok'>Probe: 6 · 6 : 2 = 18 ✔</span>"},
+       {"zettel": "A = 35 cm², g = 10 cm", "online": "Ein Dreieck hat A = 35 cm² und g = 10 cm. Berechne h.",
+        "typ": "zahl", "loesung": 7, "einheit": "cm", "weg": "35 · 2 = 70; 70 : 10 = <b>7 cm</b> <span class='ok'>Probe: 10 · 7 : 2 = 35 ✔</span>"},
+     ]},
+    {"nr": 3, "titel": "Die Grundseite rückwärts", "stufe": 1, "hilfe": "A", "seite": 3, "karo": 10,
+     "text": "Ein Dreieck hat A = 24 cm² und h = 4 cm. Berechne die Grundseite g.",
+     "subs": [{"zettel": "", "typ": "zahl", "loesung": 12, "einheit": "cm", "weg": "24 · 2 = 48; 48 : 4 = <b>12 cm</b> <span class='ok'>Probe: 12 · 4 : 2 = 24 ✔</span>"}]},
+    {"nr": 4, "titel": "Das Verkehrsschild", "stufe": 2, "hilfe": "B", "seite": 3, "karo": 14,
+     "text": "Ein dreieckiges Verkehrsschild hat die Grundseite g = 60 cm und die Höhe h = 52 cm.",
+     "subs": [
+       {"zettel": "Wie groß ist das Schild in cm²?", "typ": "zahl", "loesung": 1560, "einheit": "cm²", "weg": "A = 60 cm · 52 cm : 2 = 3 120 cm² : 2 = <b>1 560 cm²</b>"},
+       {"zettel": "Rechne in dm² um.", "typ": "zahl", "loesung": 15.6, "einheit": "dm²",
+        "folie": "Ein Schild hat A = 1 560 cm². Rechne in dm² um.", "weg": "1 560 : 100 = <b>15,6 dm²</b>"},
+     ]},
+    {"nr": 5, "titel": "Das Zelt", "stufe": 2, "hilfe": "C", "seite": 4, "karo": 14,
+     "text": "Die Vorderseite und die Rückseite eines Zeltes sind Dreiecke: g = 2 m, h = 1,5 m.",
+     "subs": [{"zettel": "Wie viel Stoff braucht man für beide Seiten zusammen?", "typ": "zahl", "loesung": 3, "einheit": "m²",
+               "weg": "Eine Seite: 2 m · 1,5 m : 2 = 1,5 m². Beide Seiten: 2 · 1,5 m² = <b>3 m²</b>"}]},
+    {"nr": 6, "titel": "Fehlerdetektiv", "stufe": 2, "hilfe": "D", "seite": 4, "karo": 12,
+     "text": "Paul soll h berechnen: A = 30 cm², g = 10 cm. Er rechnet: <span class='math'>h = 30 : 10 = 3 cm</span>",
+     "subs": [
+       {"zettel": "Mache die Probe. Was hat Paul falsch gemacht?", "typ": "auswahl", "optionen": ["Er hat vergessen, A mal 2 zu rechnen.", "Er hätte 30 − 10 rechnen müssen.", "Alles ist richtig."], "loesung": 0,
+        "weg": "Probe: 10 · 3 : 2 = 15 – nicht 30. Paul hat vergessen, A mal 2 zu rechnen."},
+       {"zettel": "Rechne richtig.", "online": "Rechne richtig: A = 30 cm², g = 10 cm. h = ?", "folie": "Paul: A = 30 cm², g = 10 cm, h = 30 : 10 = 3 cm. Rechne richtig.",
+        "typ": "zahl", "loesung": 6, "einheit": "cm", "weg": "30 · 2 = 60; 60 : 10 = <b>6 cm</b> <span class='ok'>Probe: 10 · 6 : 2 = 30 ✔</span>"},
+     ]},
+    {"nr": 7, "titel": "Der Giebel mit Fenster", "stufe": 3, "hilfe": "E", "seite": 4, "karo": 14, "bild": GIEBEL_FENSTER, "bild_breite": "56mm", "antwortzeile": True,
+     "text": "Ein Giebel hat g = 8 m und h = 5 m. Darin ist ein Fenster: 2 m breit, 1 m hoch. Das Fenster wird nicht gestrichen. 1 Liter Farbe reicht für 6 m².",
+     "subs": [
+       {"zettel": "Wie viele m² werden gestrichen?", "typ": "zahl", "loesung": 18, "einheit": "m²", "weg": "Giebel: 8 · 5 : 2 = 20 m². Fenster: 2 · 1 = 2 m². 20 − 2 = <b>18 m²</b>"},
+       {"zettel": "Wie viele Liter Farbe braucht man?", "typ": "zahl", "loesung": 3, "einheit": "Liter", "weg": "18 : 6 = <b>3 Liter</b>"},
+     ]},
+    {"nr": 8, "titel": "Gleich groß", "stufe": 3, "hilfe": "F", "seite": 4, "karo": 12,
+     "text": "Ein Rechteck ist 6 cm lang und 4 cm breit. Ein Dreieck mit g = 8 cm ist genauso groß wie das Rechteck. Wie hoch ist das Dreieck?",
+     "subs": [{"zettel": "", "folie": "Ein Dreieck mit g = 8 cm ist so groß wie ein Rechteck 6 cm × 4 cm. Wie lang ist h?",
+               "typ": "zahl", "loesung": 6, "einheit": "cm", "weg": "Rechteck: 6 · 4 = 24 cm². Dreieck: 24 · 2 = 48; 48 : 8 = <b>6 cm</b> <span class='ok'>Probe: 8 · 6 : 2 = 24 ✔</span>"}]},
+  ],
+  "hilfekarten": {
+    "A": "Rückwärts in 2 Schritten:<br>① <span class='math'>A · 2</span> (das ganze Rechteck)<br>② durch die bekannte Seite teilen<br>Probe: <span class='math'>g · h : 2 = A</span>?",
+    "B": "Erst <span class='math'>A = g · h : 2</span> in cm².<br>Dann eine Stufe nach links: cm² → dm² (: 100).",
+    "C": "Erst <b>eine</b> Seite ausrechnen.<br>Dann: Wie viele Seiten gibt es?",
+    "D": "Setze Pauls h in die Formel ein: <span class='math'>10 · 3 : 2 = ?</span><br>Kommt 30 heraus?",
+    "E": "Ganzer Giebel minus Fenster.<br>Giebel: Dreieck · Fenster: Rechteck.<br>Dann: m² : 6 = Liter.",
+    "F": "Erst die Fläche des Rechtecks.<br>Das Dreieck hat dieselbe Fläche.<br>Dann rückwärts: <span class='math'>A · 2 : g</span>",
+  },
+  "zettel": {
+    "titel": "Dreiecke: Sachaufgaben und rückwärts rechnen",
+    "kurztitel": "Dreiecke anwenden",
+    "unter": "Anwendung · passt zu Parallelo 8, <b>S. 128–130</b> (Flächeninhalt und Umfang vom Dreieck)",
+    "banner": {"ziel": "Du löst Sachaufgaben mit Dreiecken und rechnest rückwärts.",
+               "karte": '<div class="frage">A = 24 cm², g = 8 cm</div><div class="gl">h = ?</div><div class="frage">Rückwärts gedacht!</div>',
+               "rosa": "Rückwärts ist auch nur ein Trick!"},
+    "worum": f'''<div style="margin:0 0 4px;">{wimpelkette(klasse="").replace('<svg ', '<svg style="width:100%;max-height:34mm" ')}</div>
+      <p>Bei Sachaufgaben rechnest du zuerst <b>ein</b> Dreieck aus. Dann rechnest du weiter: mal Anzahl, Einheiten umrechnen, vergleichen.</p>
+      <p>Manchmal kennst du den <b>Flächeninhalt</b> und eine Seite – und suchst die Höhe. Dann rechnest du <b>rückwärts</b>: Das Rechteck ist doppelt so groß wie das Dreieck.</p>''',
+    "merk_tab": "MERKE · Rückwärts rechnen",
+    "merk": '''<div class="formelzeile"><span class="f">h = A · 2 : g</span><span class="f">g = A · 2 : h</span></div>
+      <p style="margin-top:4px;">① <b>A · 2</b> → das ganze Rechteck &nbsp; ② <b>durch</b> die bekannte Seite &nbsp; ③ <b>Probe:</b> g · h : 2 = A ?</p>''',
+    "wortspeicher": [["rückwärts rechnen", "von A aus die Seite finden", "Probe", "Ergebnis zur Kontrolle einsetzen"],
+                     ["1 m²", "= 100 dm² = 10 000 cm²", "Verschnitt", "Stoffreste, die man nicht nutzen kann"]],
+    "beispiel": {"lbl": "Die Wimpelkette",
+      "aufgabe": "Für das Schulfest braucht die Klasse 20 Wimpel. Jeder Wimpel ist ein Dreieck: g = 20 cm, h = 30 cm. Es gibt 1 m² Stoff. <b>Reicht der Stoff?</b>",
+      "schritte": [
+        ("Ein Wimpel", '<table class="rechnung"><tr><td class="l">A</td><td>=</td><td>20 cm · 30 cm : 2 = <b>300 cm²</b></td><td class="kom">Dreieck: g · h : 2</td></tr></table>'),
+        ("Alle 20 Wimpel", '<table class="rechnung"><tr><td class="l">20 · 300 cm²</td><td>=</td><td><b>6 000 cm²</b></td><td class="kom">mal Anzahl</td></tr></table>'),
+        ("Einheiten vergleichen", '1 m² = 100 dm² = 10 000 cm². &nbsp; <span class="math">6 000 cm² &lt; 10 000 cm²</span>'),
+        ("Antwortsatz", '<span class="antwort"><b>Antwort:</b> Ja, 1 m² Stoff reicht für 20 Wimpel.</span><br><span class="hinweis">Rückwärts geht so: A = 24 cm², g = 8 cm → 24 · 2 = 48 → 48 : 8 = 6 → h = 6 cm.</span>'),
+      ]},
+    "tipps": ["Rechne immer zuerst <b>ein</b> Dreieck aus.",
+              "Rückwärts: <b>Erst · 2, dann geteilt.</b> Nicht vergessen!",
+              "Mache bei Rückwärts-Aufgaben immer die <b>Probe</b>.",
+              "Du kommst nicht weiter? Nimm die <b>Hilfekarte</b> zur Aufgabe (Seite 5)."],
+    "aufgaben_hinweis": "Vorwärts: <b>A = g · h : 2</b> · Rückwärts: <b>h = A · 2 : g</b> · immer mit Probe",
+    "gelernt": "Sachaufgaben: erst ein Dreieck, dann weiterrechnen. Rückwärts: <b>h = A · 2 : g</b> und <b>g = A · 2 : h</b>. Mit der Probe kontrolliere ich mich selbst.",
+    "selbst": ["eine Sachaufgabe mit Dreiecken in Schritten lösen.", "die Höhe aus A und g berechnen.",
+               "die Grundseite aus A und h berechnen.", "mit der Probe mein Ergebnis kontrollieren."],
+  },
+  "exit": {
+    "lernziele": [
+      {"text": "Ich kann Sachaufgaben mit Dreiecken in Schritten lösen.", "foerdern": "Zettel Nr. 4–5 + Schülerseite ● Basis", "fordern": "Zettel Nr. 7 + [BUCH: Parallelo 8, S. 130 Nr. __]"},
+      {"text": "Ich kann aus A und g die Höhe h berechnen.", "foerdern": "Zettel Nr. 2–3", "fordern": "Zettel Nr. 8 + Schülerseite ●●● Profi"},
+    ],
+    "fehlertypen": {"halb": "Vergessen, durch 2 zu teilen", "anzahl": "Nur ein Dreieck berechnet (Anzahl vergessen)", "mal2": "Beim Rückwärtsrechnen das · 2 vergessen"},
+    "fragen": [
+      {"lz": 0, "typ": "zahl", "frage": "Ein Wimpel hat g = 10 cm und h = 20 cm. Wie viel cm² Stoff brauchen 10 Wimpel?", "einheit": "cm²", "loesung": 1000,
+       "erklaerung": "Ein Wimpel: 10 · 20 : 2 = 100 cm²; 10 Wimpel: 1 000 cm²", "fehler": [{"wert": 2000, "id": "halb"}, {"wert": 100, "id": "anzahl"}, {"wert": 200, "id": "anzahl"}]},
+      {"lz": 1, "typ": "zahl", "frage": "Ein Dreieck hat A = 28 cm² und g = 7 cm. Berechne h.", "einheit": "cm", "loesung": 8,
+       "erklaerung": "28 · 2 = 56; 56 : 7 = 8 cm", "fehler": [{"wert": 4, "id": "mal2"}]},
+      {"lz": 1, "typ": "zahl", "frage": "Ein Dreieck hat A = 40 m² und h = 8 m. Berechne g.", "einheit": "m", "loesung": 10,
+       "erklaerung": "40 · 2 = 80; 80 : 8 = 10 m", "fehler": [{"wert": 5, "id": "mal2"}]},
+    ],
+  },
+}

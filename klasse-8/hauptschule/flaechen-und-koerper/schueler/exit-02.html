@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exit-Ticket: Wie viele Hektar? – Stunde 2</title>
+<link rel="stylesheet" href="../../../../schueler.css">
+<style>.frage svg { width: min(100%, 380px); height: auto; display: block; margin: .4rem 0; }</style>
+</head>
+<body>
+<header><div class="inner">
+  <div class="pfad"><a href="./">🗺️ Lernlandkarte</a> › <a href="stunde-02.html">Stunde 2</a> › Exit-Ticket</div>
+  <h1>🎫 Exit-Ticket</h1>
+  <p class="untertitel">Stunde 2 · Wie viele Hektar?</p>
+</div></header>
+<main>
+  <div id="exit"></div>
+</main>
+<script type="application/json" id="exit-daten">
+{
+  "lernziele": [
+    {
+      "text": "Ich kenne die Flächeneinheiten von mm² bis km².",
+      "foerdern": "Zettel Nr. 4 + Schülerseite ● Basis",
+      "fordern": "Zettel Nr. 8"
+    },
+    {
+      "text": "Ich kann eine Fläche in die benachbarte Einheit umrechnen.",
+      "foerdern": "Zettel Nr. 2–3 + [BUCH: Parallelo 8, S. 126 Nr. __]",
+      "fordern": "Zettel Nr. 7 + Schülerseite ●●● Profi"
+    }
+  ],
+  "fehlertypen": {
+    "zahl": "Falsche Umrechnungszahl (10 oder 1000 statt 100)",
+    "richtung": "In die falsche Richtung umgerechnet (· statt : oder umgekehrt)",
+    "schritt": "Nur einen Schritt umgerechnet (m² → a statt ha)",
+    "groesse": "Einheit passt nicht zur Größe der Fläche"
+  },
+  "fragen": [
+    {
+      "lz": 0,
+      "typ": "auswahl",
+      "frage": "Welche Einheit passt zur Fläche eines Fußballfeldes?",
+      "optionen": [
+        "m²",
+        "mm²",
+        "km²"
+      ],
+      "loesung": 0,
+      "erklaerung": "Ein Fußballfeld hat etwa 7 000 m².",
+      "fehler": {
+        "1": "groesse",
+        "2": "groesse"
+      }
+    },
+    {
+      "lz": 1,
+      "typ": "zahl",
+      "frage": "3 m² = ? dm²",
+      "einheit": "dm²",
+      "loesung": 300,
+      "erklaerung": "3 · 100 = 300 dm²",
+      "fehler": [
+        {
+          "wert": 30,
+          "id": "zahl"
+        },
+        {
+          "wert": 0.03,
+          "id": "richtung"
+        },
+        {
+          "wert": 3000,
+          "id": "zahl"
+        }
+      ]
+    },
+    {
+      "lz": 1,
+      "typ": "zahl",
+      "frage": "800 cm² = ? dm²",
+      "einheit": "dm²",
+      "loesung": 8,
+      "erklaerung": "800 : 100 = 8 dm²",
+      "fehler": [
+        {
+          "wert": 80,
+          "id": "zahl"
+        },
+        {
+          "wert": 80000,
+          "id": "richtung"
+        }
+      ]
+    },
+    {
+      "lz": 1,
+      "typ": "zahl",
+      "frage": "20 000 m² = ? ha",
+      "einheit": "ha",
+      "loesung": 2,
+      "erklaerung": "20 000 : 100 = 200 a; 200 : 100 = 2 ha",
+      "fehler": [
+        {
+          "wert": 200,
+          "id": "schritt"
+        },
+        {
+          "wert": 20,
+          "id": "zahl"
+        }
+      ]
+    }
+  ],
+  "titel": "Wie viele Hektar?",
+  "stunde": 2
+}
+</script>
+<script src="../../../../qr.js"></script>
+<script src="../../../../exit-ticket.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exit-Ticket: Reicht das Geld? – Stunde 3</title>
+<link rel="stylesheet" href="../../../../schueler.css">
+<style>.frage svg { width: min(100%, 380px); height: auto; display: block; margin: .4rem 0; }</style>
+</head>
+<body>
+<header><div class="inner">
+  <div class="pfad"><a href="./">🗺️ Lernlandkarte</a> › <a href="stunde-03.html">Stunde 3</a> › Exit-Ticket</div>
+  <h1>🎫 Exit-Ticket</h1>
+  <p class="untertitel">Stunde 3 · Reicht das Geld?</p>
+</div></header>
+<main>
+  <div id="exit"></div>
+</main>
+<script type="application/json" id="exit-daten">
+{
+  "lernziele": [
+    {
+      "text": "Ich kann eine lange Sachaufgabe in Teilaufgaben zerlegen.",
+      "foerdern": "Zettel Nr. 2–3 + Schülerseite ● Basis",
+      "fordern": "Zettel Nr. 6–7 + [BUCH: Parallelo 8, S. 127 Nr. __]"
+    },
+    {
+      "text": "Ich kann entscheiden, ob ich Umfang oder Flächeninhalt brauche.",
+      "foerdern": "Zettel Stunde 1 Nr. 3 + Schülerseite ● Basis",
+      "fordern": "Zettel Nr. 7"
+    }
+  ],
+  "fehlertypen": {
+    "verwechselt": "Umfang und Flächeninhalt verwechselt",
+    "teil": "Rechnung nicht zu Ende geführt (nur ein Teilschritt)",
+    "rueck": "Beim Rückwärtsrechnen falsch gerechnet (mal oder minus statt geteilt)"
+  },
+  "fragen": [
+    {
+      "lz": 1,
+      "typ": "auswahl",
+      "frage": "Um einen Tisch kommt eine Kante aus Holz. Was brauchst du?",
+      "optionen": [
+        "den Umfang",
+        "den Flächeninhalt"
+      ],
+      "loesung": 0,
+      "erklaerung": "Die Kante liegt am Rand → Umfang.",
+      "fehler": {
+        "1": "verwechselt"
+      }
+    },
+    {
+      "lz": 1,
+      "typ": "auswahl",
+      "frage": "Auf die Tischplatte kommt eine Folie. Was brauchst du?",
+      "optionen": [
+        "den Umfang",
+        "den Flächeninhalt"
+      ],
+      "loesung": 1,
+      "erklaerung": "Die Folie bedeckt die Fläche → Flächeninhalt.",
+      "fehler": {
+        "0": "verwechselt"
+      }
+    },
+    {
+      "lz": 0,
+      "typ": "zahl",
+      "frage": "Ein Zimmer ist 5 m lang und 4 m breit. Teppich kostet 10 € pro m². Was kostet der Teppich?",
+      "einheit": "€",
+      "loesung": 200,
+      "erklaerung": "A = 5 · 4 = 20 m²; 20 · 10 € = 200 €",
+      "fehler": [
+        {
+          "wert": 180,
+          "id": "verwechselt"
+        },
+        {
+          "wert": 20,
+          "id": "teil"
+        },
+        {
+          "wert": 18,
+          "id": "verwechselt"
+        }
+      ]
+    },
+    {
+      "lz": 0,
+      "typ": "zahl",
+      "frage": "Ein Beet hat 30 m² und ist 6 m lang. Wie breit ist es?",
+      "einheit": "m",
+      "loesung": 5,
+      "erklaerung": "30 : 6 = 5 m",
+      "fehler": [
+        {
+          "wert": 180,
+          "id": "rueck"
+        },
+        {
+          "wert": 24,
+          "id": "rueck"
+        }
+      ]
+    }
+  ],
+  "titel": "Reicht das Geld?",
+  "stunde": 3
+}
+</script>
+<script src="../../../../qr.js"></script>
+<script src="../../../../exit-ticket.js"></script>
+</body>
+</html>

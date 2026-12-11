@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exit-Ticket: Zaun für die Schafweide – Stunde 6</title>
+<link rel="stylesheet" href="../../../../schueler.css">
+<style>.frage svg { width: min(100%, 380px); height: auto; display: block; margin: .4rem 0; }</style>
+</head>
+<body>
+<header><div class="inner">
+  <div class="pfad"><a href="./">🗺️ Lernlandkarte</a> › <a href="stunde-06.html">Stunde 6</a> › Exit-Ticket</div>
+  <h1>🎫 Exit-Ticket</h1>
+  <p class="untertitel">Stunde 6 · Zaun für die Schafweide</p>
+</div></header>
+<main>
+  <div id="exit"></div>
+</main>
+<script type="application/json" id="exit-daten">
+{
+  "lernziele": [
+    {
+      "text": "Ich kann den Umfang eines Dreiecks berechnen.",
+      "foerdern": "Zettel Nr. 2 + [BUCH: Parallelo 8, S. 129 Nr. __]",
+      "fordern": "Zettel Nr. 6–7"
+    },
+    {
+      "text": "Ich kann im rechtwinkligen Dreieck g und h finden und A berechnen.",
+      "foerdern": "Zettel Nr. 3 + Schülerseite ● Basis",
+      "fordern": "Zettel Nr. 4 + [BUCH: Parallelo 8, S. 130 Nr. __]"
+    }
+  ],
+  "fehlertypen": {
+    "vergessen": "Eine Seite vergessen",
+    "mal": "Seiten multipliziert statt addiert",
+    "hoehe": "Höhe zum Umfang addiert",
+    "halb": "Vergessen, durch 2 zu teilen",
+    "plus": "Beim Flächeninhalt addiert statt multipliziert"
+  },
+  "fragen": [
+    {
+      "lz": 0,
+      "typ": "zahl",
+      "frage": "Dreieck mit a = 6 cm, b = 8 cm und c = 9 cm. Berechne den Umfang.",
+      "einheit": "cm",
+      "loesung": 23,
+      "erklaerung": "u = 6 + 8 + 9 = 23 cm",
+      "fehler": [
+        {
+          "wert": 14,
+          "id": "vergessen"
+        },
+        {
+          "wert": 17,
+          "id": "vergessen"
+        },
+        {
+          "wert": 15,
+          "id": "vergessen"
+        },
+        {
+          "wert": 432,
+          "id": "mal"
+        }
+      ]
+    },
+    {
+      "lz": 0,
+      "typ": "zahl",
+      "frage": "Ein Dreieck hat die Seiten 5 cm, 5 cm und 6 cm. Die Höhe ist 4 cm. Berechne den Umfang.",
+      "einheit": "cm",
+      "loesung": 16,
+      "erklaerung": "u = 5 + 5 + 6 = 16 cm (ohne Höhe)",
+      "fehler": [
+        {
+          "wert": 20,
+          "id": "hoehe"
+        },
+        {
+          "wert": 11,
+          "id": "vergessen"
+        }
+      ]
+    },
+    {
+      "lz": 1,
+      "typ": "zahl",
+      "frage": "Rechtwinkliges Dreieck: Die Seiten am rechten Winkel sind 6 m und 10 m lang. Berechne A.",
+      "einheit": "m²",
+      "loesung": 30,
+      "erklaerung": "A = 10 · 6 : 2 = 30 m²",
+      "fehler": [
+        {
+          "wert": 60,
+          "id": "halb"
+        },
+        {
+          "wert": 16,
+          "id": "plus"
+        },
+        {
+          "wert": 8,
+          "id": "plus"
+        }
+      ]
+    }
+  ],
+  "titel": "Zaun für die Schafweide",
+  "stunde": 6
+}
+</script>
+<script src="../../../../qr.js"></script>
+<script src="../../../../exit-ticket.js"></script>
+</body>
+</html>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Üben: Zaun für die Schafweide – Stunde 6</title>
+<link rel="stylesheet" href="../../../../schueler.css">
+<style>
+  .zref { display: inline-block; font-size: .8em; font-weight: 700; color: #1b3a8a; background: #eaf3fe; border: 1px solid #b9d5f5; border-radius: 8px; padding: 0 .45em; margin-bottom: .25em; }
+  .bild svg { width: min(100%, 420px); height: auto; display: block; margin: .4rem 0; }
+  .zettel-link { display: inline-block; background: #fff8d6; border: 1.5px solid #e0b000; border-radius: 10px; padding: .35rem .8rem; font-weight: 700; text-decoration: none; color: #4d3d00; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <div class="pfad"><a href="./">🗺️ Lernlandkarte</a> › Stunde 6</div>
+  <h1>Üben: Zaun für die Schafweide</h1>
+  <p class="untertitel">Stunde 6 · Umfang des Dreiecks · Flächeninhalt im rechtwinkligen Dreieck</p>
+</div></header>
+<main>
+  <div class="box">
+    <strong>📚 Wörter für heute:</strong> Umfang u · Seiten a, b, c · rechtwinklig (mit einem 90°-Winkel) · addieren · Grundseite g · Höhe h<br>
+    <span class="klein">💬 So kannst du es aufschreiben: „Gegeben ist …, gesucht ist … . Ich rechne …“</span>
+  </div>
+  <p><a class="zettel-link" href="../zettel/stunde-06.pdf" target="_blank">📄 Übungszettel zum Ausdrucken (PDF)</a>
+     <span class="klein">Auf dem Zettel stehen dieselben Aufgaben mit denselben Nummern – mit Platz zum Rechnen, Hilfekarten und Lösungen.</span></p>
+  <div id="ziele"></div>
+
+  <h2>✏️ Aufgaben</h2>
+  <div class="box merkkasten">
+    <h3>📘 Merke</h3>
+    <p>Den <b>Umfang</b> eines Dreiecks findest du, wenn du alle drei Seiten addierst. Die Höhe gehört <b>nicht</b> zum Umfang.</p>
+    <div class="formel">u = a + b + c</div>
+    <div class="beispielaufgabe">
+      <strong>Beispiel:</strong> Seiten 30 m, 40 m, 50 m
+      <div class="schritte">u = 30 m + 40 m + 50 m = 120 m</div>
+    </div>
+  </div>
+  <p class="klein">Rechne jede Aufgabe zuerst im Heft oder auf dem Zettel. Trage dann dein Ergebnis ein und prüfe es. Nur die Zahl eintragen, die Einheit steht schon da.</p>
+  <div id="niveaus"></div>
+  <div id="fortschritt"></div>
+  <div id="aufgaben"></div>
+
+  <h2>📖 Weiterarbeit im Buch</h2>
+  <div class="box buch">
+    <h3>Parallelo 8</h3>
+    <ul><li>● Basis: [BUCH: Parallelo 8, S. 129 Nr. __] (Methode Umfang)</li><li>●● Standard: [BUCH: Parallelo 8, S. 129 Nr. __]</li><li>●●● Profi: [BUCH: Parallelo 8, S. 130 Nr. __]</li></ul>
+    <p class="klein">Fertig mit den Aufgaben oben? Dann rechne im Buch weiter.</p>
+  </div>
+
+  <h2>Wie sicher bist du jetzt?</h2>
+  <div id="ampel"></div>
+  <p><a href="exit-06.html">🎫 Weiter zum Exit-Ticket →</a> · <a href="./">← Lernlandkarte</a></p>
+</main>
+<script>
+// Erzeugt mit _quelle/bauen.py – Aufgaben = Übungszettel stunde-06.pdf (gleiche Nummern)
+window.SEITE = {
+  "speicher": "mathe-k8-hs-fk",
+  "stunde": 6,
+  "lernziele": [
+    "den Umfang eines Dreiecks berechnen",
+    "im rechtwinkligen Dreieck g und h finden und A berechnen"
+  ],
+  "ichKann": [
+    "Ich kann den Umfang eines Dreiecks berechnen.",
+    "Ich kann im rechtwinkligen Dreieck g und h finden und A berechnen."
+  ],
+  "aufgaben": [
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 1 · Fit bleiben</span><br>🔀 Fit bleiben: Ein Quadrat hat die Seite a = 8 cm. Berechne den Umfang. ",
+      "loesung": 32,
+      "tipps": [
+        "Quadrat: u = 4 · a"
+      ],
+      "erklaerung": "u = 4 · 8 cm = <b>32 cm</b>",
+      "einheit": "cm"
+    },
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 2a · Umfang berechnen</span><br>Dreieck mit a = 4 cm, b = 5 cm, c = 6 cm. Berechne den Umfang.",
+      "loesung": 15,
+      "tipps": [
+        "Umfang = einmal ganz herum.",
+        "Addiere alle drei Seiten:",
+        "<span class='math'>u = a + b + c</span>"
+      ],
+      "erklaerung": "u = 4 cm + 5 cm + 6 cm = <b>15 cm</b>",
+      "einheit": "cm"
+    },
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 2b · Umfang berechnen</span><br>Dreieck mit a = 7 m, b = 7 m, c = 7 m. Berechne den Umfang.",
+      "loesung": 21,
+      "tipps": [
+        "Umfang = einmal ganz herum.",
+        "Addiere alle drei Seiten:",
+        "<span class='math'>u = a + b + c</span>"
+      ],
+      "erklaerung": "u = 7 m + 7 m + 7 m = <b>21 m</b>",
+      "einheit": "m"
+    },
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 2c · Umfang berechnen</span><br>Dreieck mit a = 2,5 cm, b = 4 cm, c = 3,5 cm. Berechne den Umfang.",
+      "loesung": 10,
+      "tipps": [
+        "Umfang = einmal ganz herum.",
+        "Addiere alle drei Seiten:",
+        "<span class='math'>u = a + b + c</span>"
+      ],
+      "erklaerung": "u = 2,5 cm + 4 cm + 3,5 cm = <b>10 cm</b>",
+      "einheit": "cm"
+    },
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 3a · Das rechtwinklige Dreieck</span><br>Rechtwinkliges Dreieck mit den Seiten 6 cm, 8 cm und 10 cm. Berechne den <b>Umfang</b>.<div class=\"bild\"><svg class=\"\" viewBox=\"0 0 220 176\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Inter, system-ui, sans-serif\"><rect width=\"220\" height=\"176\" fill=\"#fff\"/><g stroke=\"#d5dbe3\" stroke-width=\"1\"><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"176\"/><line x1=\"22\" y1=\"0\" x2=\"22\" y2=\"176\"/><line x1=\"44\" y1=\"0\" x2=\"44\" y2=\"176\"/><line x1=\"66\" y1=\"0\" x2=\"66\" y2=\"176\"/><line x1=\"88\" y1=\"0\" x2=\"88\" y2=\"176\"/><line x1=\"110\" y1=\"0\" x2=\"110\" y2=\"176\"/><line x1=\"132\" y1=\"0\" x2=\"132\" y2=\"176\"/><line x1=\"154\" y1=\"0\" x2=\"154\" y2=\"176\"/><line x1=\"176\" y1=\"0\" x2=\"176\" y2=\"176\"/><line x1=\"198\" y1=\"0\" x2=\"198\" y2=\"176\"/><line x1=\"220\" y1=\"0\" x2=\"220\" y2=\"176\"/><line x1=\"0\" y1=\"0\" x2=\"220\" y2=\"0\"/><line x1=\"0\" y1=\"22\" x2=\"220\" y2=\"22\"/><line x1=\"0\" y1=\"44\" x2=\"220\" y2=\"44\"/><line x1=\"0\" y1=\"66\" x2=\"220\" y2=\"66\"/><line x1=\"0\" y1=\"88\" x2=\"220\" y2=\"88\"/><line x1=\"0\" y1=\"110\" x2=\"220\" y2=\"110\"/><line x1=\"0\" y1=\"132\" x2=\"220\" y2=\"132\"/><line x1=\"0\" y1=\"154\" x2=\"220\" y2=\"154\"/><line x1=\"0\" y1=\"176\" x2=\"220\" y2=\"176\"/></g><polygon points=\"22,154 198,154 22,22\" fill=\"#eaf3fe\" stroke=\"#1f5fd1\" stroke-width=\"3\" stroke-linejoin=\"round\"/><polyline points=\"33,154 33,143 22,143\" fill=\"none\" stroke=\"#d9480f\" stroke-width=\"2\"/><text x=\"110\" y=\"169.9\" font-size=\"14\" fill=\"#18222f\" text-anchor=\"middle\" font-weight=\"700\">8 cm</text><text x=\"26.4\" y=\"79.35\" font-size=\"13\" fill=\"#18222f\" text-anchor=\"start\" font-weight=\"700\">6 cm</text><text x=\"118.8\" y=\"84.1\" font-size=\"14\" fill=\"#18222f\" text-anchor=\"start\" font-weight=\"700\">10 cm</text></svg></div>",
+      "loesung": 24,
+      "tipps": [
+        "Umfang: alle drei Seiten addieren.",
+        "Fläche: Die zwei Seiten am rechten Winkel sind g und h.",
+        "<span class='math'>A = 8 · 6 : 2</span>"
+      ],
+      "erklaerung": "u = 6 cm + 8 cm + 10 cm = <b>24 cm</b>",
+      "einheit": "cm"
+    },
+    {
+      "niveau": 1,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 3b · Das rechtwinklige Dreieck</span><br>Rechtwinkliges Dreieck mit den Seiten 6 cm, 8 cm und 10 cm. Berechne den <b>Flächeninhalt</b>.",
+      "loesung": 24,
+      "tipps": [
+        "Umfang: alle drei Seiten addieren.",
+        "Fläche: Die zwei Seiten am rechten Winkel sind g und h.",
+        "<span class='math'>A = 8 · 6 : 2</span>"
+      ],
+      "erklaerung": "g = 8 cm, h = 6 cm (Seiten am rechten Winkel): A = 8 · 6 : 2 = <b>24 cm²</b>. Achtung: 24 cm und 24 cm² sind nicht dasselbe!",
+      "einheit": "cm²"
+    },
+    {
+      "niveau": 2,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 4a · Das Dreiecksbeet</span><br>Ein Beet ist ein rechtwinkliges Dreieck. Die Seiten sind 3 m, 4 m und 5 m lang. Der rechte Winkel liegt zwischen 3 m und 4 m. Rundherum kommen Randsteine für 10 € pro Meter. <b>a)</b> Wie lang wird der Rand?",
+      "loesung": 12,
+      "tipps": [
+        "Rand → Umfang → Randsteine.",
+        "Fläche → A = g · h : 2.",
+        "g und h: die Seiten am rechten Winkel (3 m und 4 m)."
+      ],
+      "erklaerung": "u = 3 m + 4 m + 5 m = <b>12 m</b>",
+      "einheit": "m"
+    },
+    {
+      "niveau": 2,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 4b · Das Dreiecksbeet</span><br>Ein Beet ist ein rechtwinkliges Dreieck. Die Seiten sind 3 m, 4 m und 5 m lang. Der rechte Winkel liegt zwischen 3 m und 4 m. Rundherum kommen Randsteine für 10 € pro Meter. <b>b)</b> Was kosten die Randsteine?",
+      "loesung": 120,
+      "tipps": [
+        "Rand → Umfang → Randsteine.",
+        "Fläche → A = g · h : 2.",
+        "g und h: die Seiten am rechten Winkel (3 m und 4 m)."
+      ],
+      "erklaerung": "12 · 10 € = <b>120 €</b>",
+      "einheit": "€"
+    },
+    {
+      "niveau": 2,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 4c · Das Dreiecksbeet</span><br>Ein Beet ist ein rechtwinkliges Dreieck. Die Seiten sind 3 m, 4 m und 5 m lang. Der rechte Winkel liegt zwischen 3 m und 4 m. Rundherum kommen Randsteine für 10 € pro Meter. <b>c)</b> Wie groß ist das Beet?",
+      "loesung": 6,
+      "tipps": [
+        "Rand → Umfang → Randsteine.",
+        "Fläche → A = g · h : 2.",
+        "g und h: die Seiten am rechten Winkel (3 m und 4 m)."
+      ],
+      "erklaerung": "A = 4 m · 3 m : 2 = <b>6 m²</b>",
+      "einheit": "m²"
+    },
+    {
+      "niveau": 2,
+      "typ": "auswahl",
+      "frage": "<span class=\"zref\">📄 Zettel 5a · Fehlerdetektiv</span><br>Lea berechnet den Umfang: <span class='math'>u = 6 cm + 5 cm + 5 cm + 4 cm = 20 cm</span> <b>a)</b> Was hat Lea falsch gemacht?<div class=\"bild\"><svg class=\"\" viewBox=\"0 0 192 144\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Inter, system-ui, sans-serif\"><rect width=\"192\" height=\"144\" fill=\"#fff\"/><g stroke=\"#d5dbe3\" stroke-width=\"1\"><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"144\"/><line x1=\"24\" y1=\"0\" x2=\"24\" y2=\"144\"/><line x1=\"48\" y1=\"0\" x2=\"48\" y2=\"144\"/><line x1=\"72\" y1=\"0\" x2=\"72\" y2=\"144\"/><line x1=\"96\" y1=\"0\" x2=\"96\" y2=\"144\"/><line x1=\"120\" y1=\"0\" x2=\"120\" y2=\"144\"/><line x1=\"144\" y1=\"0\" x2=\"144\" y2=\"144\"/><line x1=\"168\" y1=\"0\" x2=\"168\" y2=\"144\"/><line x1=\"192\" y1=\"0\" x2=\"192\" y2=\"144\"/><line x1=\"0\" y1=\"0\" x2=\"192\" y2=\"0\"/><line x1=\"0\" y1=\"24\" x2=\"192\" y2=\"24\"/><line x1=\"0\" y1=\"48\" x2=\"192\" y2=\"48\"/><line x1=\"0\" y1=\"72\" x2=\"192\" y2=\"72\"/><line x1=\"0\" y1=\"96\" x2=\"192\" y2=\"96\"/><line x1=\"0\" y1=\"120\" x2=\"192\" y2=\"120\"/><line x1=\"0\" y1=\"144\" x2=\"192\" y2=\"144\"/></g><polygon points=\"24,120 168,120 96,24\" fill=\"#eaf3fe\" stroke=\"#1f5fd1\" stroke-width=\"3\" stroke-linejoin=\"round\"/><line x1=\"96\" y1=\"24\" x2=\"96\" y2=\"120\" stroke=\"#d9480f\" stroke-width=\"3\" stroke-dasharray=\"7 4\"/><polyline points=\"108,120 108,108 96,108\" fill=\"none\" stroke=\"#d9480f\" stroke-width=\"2\"/><text x=\"96\" y=\"136.55\" font-size=\"13\" fill=\"#18222f\" text-anchor=\"middle\" font-weight=\"700\">6 cm</text><text x=\"48\" y=\"66.95\" font-size=\"13\" fill=\"#18222f\" text-anchor=\"end\" font-weight=\"700\">5 cm</text><text x=\"144\" y=\"66.95\" font-size=\"13\" fill=\"#18222f\" text-anchor=\"start\" font-weight=\"700\">5 cm</text><text x=\"100.8\" y=\"88.55\" font-size=\"13\" fill=\"#d9480f\" text-anchor=\"start\" font-weight=\"700\">4 cm</text></svg></div>",
+      "loesung": 0,
+      "tipps": [
+        "Fahre mit dem Finger einmal am Rand entlang.",
+        "Kommst du dabei an der roten Linie vorbei?"
+      ],
+      "erklaerung": "Lea hat die Höhe (4 cm) mit addiert. Die Höhe ist kein Teil des Randes.",
+      "optionen": [
+        "Sie hat die Höhe mit addiert.",
+        "Sie hat eine Seite vergessen.",
+        "Alles ist richtig."
+      ]
+    },
+    {
+      "niveau": 2,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 5b · Fehlerdetektiv</span><br>Berechne den Umfang richtig (Seiten 6 cm, 5 cm, 5 cm, Höhe 4 cm).",
+      "loesung": 16,
+      "tipps": [
+        "Fahre mit dem Finger einmal am Rand entlang.",
+        "Kommst du dabei an der roten Linie vorbei?"
+      ],
+      "erklaerung": "u = 6 cm + 5 cm + 5 cm = <b>16 cm</b>",
+      "einheit": "cm"
+    },
+    {
+      "niveau": 3,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 6 · Die fehlende Seite</span><br>Ein Dreieck hat einen Umfang von 30 cm. Zwei Seiten sind a = 8 cm und b = 12 cm lang. Wie lang ist die dritte Seite c? ",
+      "loesung": 10,
+      "tipps": [
+        "Wie lang sind a und b zusammen?",
+        "Wie viel fehlt dann noch bis 30 cm?"
+      ],
+      "erklaerung": "8 + 12 = 20 cm. 30 − 20 = <b>10 cm</b>. <span class='ok'>Probe: 8 + 12 + 10 = 30 ✔</span>",
+      "einheit": "cm"
+    },
+    {
+      "niveau": 3,
+      "typ": "zahl",
+      "frage": "<span class=\"zref\">📄 Zettel 7 · Das gleichseitige Dreieck</span><br>Bei einem <b>gleichseitigen</b> Dreieck sind alle drei Seiten gleich lang. Ein gleichseitiges Dreieck hat einen Umfang von 27 m. Wie lang ist eine Seite? ",
+      "loesung": 9,
+      "tipps": [
+        "Alle drei Seiten sind gleich lang.",
+        "Der Umfang wird also in 3 gleiche Teile geteilt."
+      ],
+      "erklaerung": "27 : 3 = <b>9 m</b>. <span class='ok'>Probe: 9 + 9 + 9 = 27 ✔</span>",
+      "einheit": "m"
+    }
+  ]
+};
+</script>
+<script src="../../../../schueler.js"></script>
+</body>
+</html>
