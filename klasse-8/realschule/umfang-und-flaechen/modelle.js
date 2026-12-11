@@ -212,7 +212,9 @@
           s += `<text x="${lx}" y="${ly}" font-size="20" font-weight="700" fill="#ae3ec9" stroke="#fff" stroke-width="5" paint-order="stroke">${n} = ${z(n === "e" ? w.e : w.f)} cm</text>`;
         });
         const [sx, sy] = g.diag.s;
-        s += `<path d="M${X(sx) + 12},${Y(sy)} v-12 h-12" fill="none" stroke="#ae3ec9" stroke-width="2"/>`;
+        // rechter Winkel: Kreisbogen mit Punkt
+        s += `<path d="M${X(sx) + 16},${Y(sy)} A16,16 0 0 0 ${X(sx)},${Y(sy) - 16}" fill="none" stroke="#ae3ec9" stroke-width="2"/>`;
+        s += `<circle cx="${X(sx) + 6.5}" cy="${Y(sy) - 6.5}" r="2.4" fill="#ae3ec9"/>`;
       }
       // Höhe
       if (g.hoehe && an.has("hoehe")) {
@@ -223,7 +225,9 @@
         }
         s += `<line x1="${X(von[0])}" y1="${Y(von[1])}" x2="${X(fuss[0])}" y2="${Y(fuss[1])}" stroke="#e03131" stroke-width="3" stroke-dasharray="7 4"/>`;
         const d = fuss[0] + 0.4 <= Math.max(...g.ecken.map(p => p[0])) ? 1 : -1;
-        s += `<path d="M${X(fuss[0]) + d * 12},${Y(0)} v-12 h${-d * 12}" fill="none" stroke="#e03131" stroke-width="2"/>`;
+        // rechter Winkel: Kreisbogen mit Punkt
+        s += `<path d="M${X(fuss[0]) + d * 16},${Y(0)} A16,16 0 0 ${d > 0 ? 0 : 1} ${X(fuss[0])},${Y(0) - 16}" fill="none" stroke="#e03131" stroke-width="2"/>`;
+        s += `<circle cx="${X(fuss[0]) + d * 6.5}" cy="${Y(0) - 6.5}" r="2.4" fill="#e03131"/>`;
         s += `<text x="${X(von[0]) + 8}" y="${(Y(von[1]) + Y(0)) / 2}" font-size="20" font-weight="700" fill="#e03131" stroke="#fff" stroke-width="5" paint-order="stroke">h = ${z(w.h)} cm</text>`;
       }
       // Seitenbeschriftung

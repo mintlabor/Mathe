@@ -212,7 +212,9 @@
           s += `<text x="${lx}" y="${ly}" font-size="20" font-weight="700" fill="#ae3ec9" stroke="#fff" stroke-width="5" paint-order="stroke">${n} = ${z(n === "e" ? w.e : w.f)} cm</text>`;
         });
         const [sx, sy] = g.diag.s;
-        s += `<path d="M${X(sx) + 12},${Y(sy)} v-12 h-12" fill="none" stroke="#ae3ec9" stroke-width="2"/>`;
+        // rechter Winkel: Kreisbogen mit Punkt
+        s += `<path d="M${X(sx) + 16},${Y(sy)} A16,16 0 0 0 ${X(sx)},${Y(sy) - 16}" fill="none" stroke="#ae3ec9" stroke-width="2"/>`;
+        s += `<circle cx="${X(sx) + 6.5}" cy="${Y(sy) - 6.5}" r="2.4" fill="#ae3ec9"/>`;
       }
       // Höhe
       if (g.hoehe && an.has("hoehe")) {

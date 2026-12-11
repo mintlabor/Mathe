@@ -390,7 +390,7 @@ def praesentation(S):
 </div>
 <script src="{WURZEL}praesentation.js?v=15"></script>
 <script src="{WURZEL}qr.js"></script>
-<script src="../modelle.js?v=15"></script>
+<script src="../modelle.js?v=16"></script>
 </body>
 </html>
 '''
