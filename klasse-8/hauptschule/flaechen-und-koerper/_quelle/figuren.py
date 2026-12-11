@@ -41,13 +41,24 @@ def txt(p, s, farbe="#18222f", gr=15, fett=True, anker="middle"):
         return f'<text x="{_z(x)}" y="{_z(y+gr*0.35)}" font-size="{gr}" fill="{farbe}" text-anchor="{anker}" font-weight="{700 if fett else 400}">{s}</text>'
     return f
 
-def winkel(ecke, richtung_x=1, richtung_y=1, gr=0.5, farbe=ROT):
-    """Rechter-Winkel-Zeichen an ecke (Kästchen-Koordinaten)."""
+def winkel(ecke, richtung_x=1, richtung_y=1, gr=0.55, farbe=ROT):
+    """Rechter Winkel an ecke (Kästchen-Koordinaten): Kreisbogen mit Punkt."""
     def f(P, k):
         x, y = ecke
-        a = P(x + richtung_x * gr, y); b = P(x + richtung_x * gr, y + richtung_y * gr); c = P(x, y + richtung_y * gr)
-        return f'<polyline points="{_z(a[0])},{_z(a[1])} {_z(b[0])},{_z(b[1])} {_z(c[0])},{_z(c[1])}" fill="none" stroke="{farbe}" stroke-width="2"/>'
+        c = P(x, y); a = P(x + richtung_x * gr, y); b = P(x, y + richtung_y * gr)
+        r = gr * k
+        kreuz = (a[0]-c[0])*(b[1]-c[1]) - (a[1]-c[1])*(b[0]-c[0])
+        d = P(x + richtung_x * gr * 0.4, y + richtung_y * gr * 0.4)
+        return (f'<path d="M{_z(a[0])},{_z(a[1])} A{_z(r)},{_z(r)} 0 0 {1 if kreuz > 0 else 0} {_z(b[0])},{_z(b[1])}" fill="none" stroke="{farbe}" stroke-width="2"/>'
+                f'<circle cx="{_z(d[0])}" cy="{_z(d[1])}" r="{_z(max(2, k*0.09))}" fill="{farbe}"/>')
     return f
+
+def winkel_mm(cx, cy, rx=1, ry=-1, r=4, farbe="#18222f"):
+    """Rechter Winkel für Figuren in echter Größe (mm, y nach unten): Kreisbogen mit Punkt."""
+    ax, ay, bx, by = cx + rx * r, cy, cx, cy + ry * r
+    kreuz = (ax-cx)*(by-cy) - (ay-cy)*(bx-cx)
+    return (f'<path d="M{_z(ax)},{_z(ay)} A{_z(r)},{_z(r)} 0 0 {1 if kreuz > 0 else 0} {_z(bx)},{_z(by)}" fill="none" stroke="{farbe}" stroke-width="0.4"/>'
+            f'<circle cx="{_z(cx + rx*r*0.4)}" cy="{_z(cy + ry*r*0.4)}" r="0.45" fill="{farbe}"/>')
 
 # ---------- Figuren in echter Größe (mm) für den Zettel: zum Nachmessen mit dem Geodreieck ----------
 def dreieck_mm(g, h, v, beschr=None, hoehe=False, verlaengern=False, rand=6, extra=""):

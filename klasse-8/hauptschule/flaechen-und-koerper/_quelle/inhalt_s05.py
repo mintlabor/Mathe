@@ -13,7 +13,7 @@ PLAN = gitter(7, 4, [poly([(0,0),(7,0),(5,4)], fill="#e6f4e0", stroke=GRUEN, sw=
 STUMPF_ONLINE = gitter(7, 3, [linie((-0.5,0),(7,0), stroke="#18222f", sw=1.5, dash="5 4"), poly([(0,0),(4,0),(6,3)], fill=FLAECHE, stroke=BLAU, sw=3), txt((2,-0.5), "g", gr=15)], k=26)
 
 SPITZ_MM, _ = dreieck_mm(7, 4, 2, beschr=[((41, 53), "g")])
-RECHT_MM, _ = dreieck_mm(6, 3, 0, beschr=[((36, 43), "g")], extra='<polyline points="6,32 10,32 10,36" fill="none" stroke="#18222f" stroke-width="0.4"/>')
+RECHT_MM, _ = dreieck_mm(6, 3, 0, beschr=[((36, 43), "g")], extra=winkel_mm(6, 36))
 STUMPF_MM, _ = dreieck_mm(4, 3, 6, verlaengern=True, beschr=[((26, 43), "g")])
 
 GEO = gitter(8, 5, [poly([(0,0),(8,0),(3,5)], fill=FLAECHE, stroke=BLAU, sw=3), linie((3,5),(3,0)), winkel((3,0)),
@@ -47,7 +47,7 @@ S = {
       "tipps": ["Die Höhe ist der kürzeste Weg von der Spitze zur Grundseite.", "Die Höhe trifft die Grundseite im rechten Winkel (90°)."],
       "hinweis": "Erwartet: schräge Seite als Höhe gezählt · Maßstab vergessen (8 · 5 : 2 = 20). Beim Vergleichen aufgreifen."},
     "erarbeitung_e": {"titel": "Die Höhe mit dem Geodreieck", "sozialform": "PA",
-      "auftrag": "1. Lege die <b>Mittellinie</b> des Geodreiecks genau auf die Grundseite g. 2. Schiebe das Geodreieck, bis die lange Kante durch die Spitze geht. 3. Zeichne von der Spitze bis zu g. 4. Markiere den rechten Winkel.",
+      "auftrag": "1. Lege die <b>Mittellinie</b> des Geodreiecks genau auf die Grundseite g. 2. Schiebe das Geodreieck, bis die lange Kante durch die Spitze geht. 3. Zeichne von der Spitze bis zu g. 4. Markiere den rechten Winkel (Bogen mit Punkt).",
       "extra": GEO.replace('style="max-width:100%"', 'class="skizze"'),
       "hinweis": "Material: Geodreieck, Übungszettel Seite 3 (Dreiecke in echter Größe). Partner kontrolliert: Steht die Höhe senkrecht? Typische Fehler mit 📷 fotografieren."},
     "erarbeitung_is": {"titel": "Was passiert, wenn …?",
@@ -149,7 +149,7 @@ S = {
     "merk": '''<ol class="schritte">
       <li><span class="k">1</span><div>Lege die <b>Mittellinie</b> des Geodreiecks genau auf die Grundseite g.</div></li>
       <li><span class="k">2</span><div>Schiebe das Geodreieck, bis die Kante durch die <b>Spitze</b> geht.</div></li>
-      <li><span class="k">3</span><div>Zeichne von der Spitze bis zu g. Markiere den rechten Winkel ⦜.</div></li>
+      <li><span class="k">3</span><div>Zeichne von der Spitze bis zu g. Markiere den rechten Winkel mit Bogen und Punkt.</div></li>
       <li><span class="k">4</span><div><b>Sonderfälle:</b> Rechtwinkliges Dreieck → die Seite am rechten Winkel ist die Höhe. Stumpfes Dreieck → g verlängern, die Höhe liegt außerhalb.</div></li></ol>''',
     "wortspeicher": [["senkrecht", "im rechten Winkel (90°)", "Mittellinie", "die Linie in der Mitte des Geodreiecks"],
                      ["verlängern", "eine Linie länger zeichnen", "Maßstab", "1 Kästchen auf dem Plan = 10 m in echt"]],
